@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raporty miesięczne — parkrun</title>
+<meta name="description" content="Comiesięczne statystyki parkrun wg miesiąca dla tego roku.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%85%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body data-level="year" data-manifest-path="../../manifest.json">
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../../index.html">
+      <span class="brand-badge">📅</span>
+      <span>parkrun — raporty miesięczne</span>
+    </a>
+    <nav class="site-nav">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Przełącz motyw jasny/ciemny">🌙</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="container" style="padding-top: var(--space-4);">
+    <nav class="breadcrumb" aria-label="Okruszki">
+      <a href="../../index.html">Lokalizacje</a>
+      <span class="sep">/</span>
+      <a href="../index.html">Lokalizacja</a>
+    </nav>
+  </div>
+
+  <section class="page-section" id="catalog">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Katalog</span>
+        <h2 id="page-heading">…</h2>
+        <p id="page-subheading"></p>
+      </div>
+      <div class="hub-grid" id="hub-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Dane pochodzą z publicznych wyników parkrun.pl, zebranych i zagregowanych lokalnie.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/catalog.js"></script>
+</body>
+</html>

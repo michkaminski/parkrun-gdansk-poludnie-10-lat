@@ -1,0 +1,159 @@
+STATYSTYKI MIESIĄCA — LIPIEC 2026
+parkrun Gdańsk Południe (edycje #465–#468)
+
+====================================================
+1. PODSUMOWANIE MIESIĄCA
+====================================================
+Liczba edycji: 4
+Terminy: 04.07, 11.07, 18.07, 25.07.2026
+Uczestnicy łącznie: 617
+Średnio na edycję: 154,2
+Kobiety: 187 (30%)
+Mężczyźni: 425 (69%)
+Wolontariusze łącznie: 109
+Najlepszy czas mężczyzn: 17:33 — Damian DINO
+Najlepszy czas kobiet: 20:29 — Dorota ŻMUDA-TRZEBIATOWSKA
+Najlepszy współczynnik wieku (age-grading): 82,72% — Damian DINO
+
+====================================================
+2. EDYCJE W LIPCU — SZCZEGÓŁY
+====================================================
+| Nr edycji | Data       | Uczestnicy | Kobiety | Mężczyźni | Śr. czas M | Śr. czas K | Najlepszy M | Najlepszy K | Mediana | Wsp. wieku | Wolontariusze |
+|-----------|------------|------------|---------|-----------|------------|------------|-------------|-------------|---------|------------|---------------|
+| 465       | 2026-07-04 | 148        | 49      | 99        | 26:22      | 32:43      | 17:33       | 20:58       | 26:29   | 82,72      | 34            |
+| 466       | 2026-07-11 | 158        | 42      | 113       | 28:14      | 33:35      | 17:54       | 20:29       | 28:27   | 81,02      | 22            |
+| 467       | 2026-07-18 | 149        | 49      | 99        | 27:13      | 32:46      | 18:35       | 22:03       | 27:54   | 76,76      | 25            |
+| 468       | 2026-07-25 | 162        | 47      | 114       | 26:42      | 31:59      | 18:08       | 22:08       | 26:46   | 77,89      | 28            |
+
+====================================================
+3. TEN SAM MIESIĄC (LIPIEC), ROK PO ROKU
+====================================================
+| Rok  | Edycje | Uczestnicy | Śr. na edycję | Śr. czas | Mediana | Najlepsza kobieta                        | Najlepszy mężczyzna              |
+|------|--------|------------|---------------|----------|---------|-------------------------------------------|-----------------------------------|
+| 2026 | 4      | 617        | 154,2         | 28:52    | 27:11   | Dorota ŻMUDA-TRZEBIATOWSKA — 20:29         | Damian DINO — 17:33               |
+| 2025 | 4      | 538        | 134,5         | 28:23    | 26:50   | Aleksandra Ewa GRABIAS — 22:45             | Damian DINO — 17:35               |
+| 2024 | 4      | 399        | 99,8          | 28:31    | 27:24   | Magdalena JASZEWSKA — 20:21                | Tomasz BAGIŃSKI — 17:04           |
+| 2023 | 5      | 548        | 109,6         | 26:09    | 24:39   | Małgorzata IWAN — 19:08                    | Tomasz BAGIŃSKI — 17:04           |
+| 2022 | 5      | 344        | 68,8          | 26:40    | 25:44   | Magdalena JASZEWSKA — 22:07                | Tomasz BAGIŃSKI — 17:27           |
+| 2021 | 5      | 399        | 79,8          | 27:07    | 26:02   | Magdalena JASZEWSKA — 22:54                | Łukasz STACHERSKI — 17:48         |
+| 2019 | 4      | 350        | 87,5          | 27:26    | 25:46   | Madeleine ARMSTRONG PLIETH — 21:26         | Łukasz STACHOWIAK — 17:33         |
+| 2018 | 4      | 286        | 71,5          | 27:31    | 26:11   | Natalia PIÓRKOWSKA — 22:05                 | Tomasz Henryk BAGROWSKI — 17:02   |
+| 2017 | 5      | 480        | 96,0          | 25:38    | 25:01   | Aleksandra Ewa GRABIAS — 21:22             | Tomasz Henryk BAGROWSKI — 17:10   |
+| 2016 | 1      | 246        | 246,0         | 25:53    | 25:14   | Elżbieta KUSCHBIK / Małgorzata DRZYCIMSKA — 19:34 | Dawid GARSKI — 17:02        |
+
+Trend: średnia frekwencja w lipcu rośnie z roku na rok od 2024 (99,8) → 2025 (134,5) → 2026 (154,2).
+
+====================================================
+4. KATEGORIE WIEKOWE — KOBIETY (lipiec 2026)
+====================================================
+| Kategoria | Liczba | Śr. czas | Najlepszy czas | Najlepsza zawodniczka        |
+|-----------|--------|----------|-----------------|-------------------------------|
+| VW40-44   | 38     | 30:00    | 20:29           | Dorota ŻMUDA-TRZEBIATOWSKA    |
+| VW45-49   | 36     | 32:38    | 23:58           | Lidia KULESZA                 |
+| VW35-39   | 21     | 31:03    | 22:08           | Aleksandra Ewa GRABIAS        |
+| VW50-54   | 19     | 34:29    | 22:03           | Maibritt KRISTOFFERSEN        |
+| SW30-34   | 13     | 29:50    | 23:23           | Agnieszka SITEK               |
+| VW55-59   | 13     | 35:07    | 27:12           | Marzena GRABOWSKA             |
+| SW25-29   | 12     | 32:12    | 24:11           | Aleksandra BUTLEWSKA          |
+| JW11-14   | 11     | 34:26    | 24:14           | Agata LORYCH                  |
+| VW60-64   | 7      | 36:50    | 29:29           | Aleksandra ŚNIEG              |
+| VW65-69   | 7      | 40:21    | 30:19           | Grażyna CZEKAJ                |
+| VW70-74   | 4      | 32:16    | 29:33           | Małgorzata POLINCEUSZ         |
+| SW20-24   | 3      | 30:34    | 26:59           | Julia ROBAK                   |
+| SW18-19   | 2      | 46:16    | 41:04           | Lena DULKO                    |
+| JW10      | 1      | 37:59    | 37:59           | Kornelia SZALIK               |
+
+====================================================
+5. KATEGORIE WIEKOWE — MĘŻCZYŹNI (lipiec 2026)
+====================================================
+| Kategoria | Liczba | Śr. czas | Najlepszy czas | Najlepszy zawodnik            |
+|-----------|--------|----------|-----------------|---------------------------------|
+| VM40-44   | 84     | 25:55    | 19:34           | Dariusz WYRWA                   |
+| VM35-39   | 75     | 25:15    | 17:54           | Maksim KAVALEUSKI                |
+| VM45-49   | 72     | 26:59    | 17:33           | Damian DINO                      |
+| VM50-54   | 54     | 26:54    | 19:50           | Wojciech GIERSZEWSKI              |
+| VM55-59   | 30     | 30:24    | 23:37           | Wojciech SOBCZAK                 |
+| SM30-34   | 29     | 26:10    | 18:58           | Kornel BREŃKACZ                  |
+| JM10      | 14     | 35:53    | 24:37           | Igor SIMIONKOWSKI                |
+| VM60-64   | 13     | 27:43    | 21:42           | Wiktor GRUSZKA                   |
+| SM25-29   | 11     | 28:01    | 20:52           | Jakub CIEKLIŃSKI                 |
+| JM15-17   | 9      | 22:12    | 19:49           | Karol ŻMUDA-TRZEBIATOWSKI        |
+| JM11-14   | 8      | 30:47    | 22:57           | Szymon DAWIDOWSKI                |
+| VM65-69   | 8      | 31:17    | 25:56           | Henryk RATKOWSKI                 |
+| SM18-19   | 6      | 25:14    | 22:44           | Mateusz KMERA                    |
+| VM70-74   | 5      | 36:44    | 33:13           | Zbigniew WITKOWSKI               |
+| SM20-24   | 4      | 22:56    | 18:35           | Tomek CZEREPINSKI                |
+| VM75-79   | 3      | 37:00    | 27:53           | Andrzej KIK                      |
+
+Uwaga: w lipcu 2026 brak startów w kategoriach JW15-17 (kobiety) i VW75-79 (kobiety).
+
+====================================================
+6. NAJLEPSZE WYNIKI WG WSPÓŁCZYNNIKA WIEKU (AGE-GRADING) — TOP 10, lipiec 2026
+====================================================
+| Miejsce | Zawodnik                  | Kategoria | Czas  | Wsp. wieku |
+|---------|----------------------------|-----------|-------|------------|
+| 1       | Damian DINO                | VM45-49   | 17:33 | 82,72      |
+| 2       | Małgorzata POLINCEUSZ       | VW70-74   | 29:33 | 77,89      |
+| 3       | Grzegorz Adam NAROŻNY       | VM45-49   | 18:47 | 77,28      |
+| 4       | Wojciech GIERSZEWSKI        | VM50-54   | 19:50 | 76,81      |
+| 5       | Dorota ŻMUDA-TRZEBIATOWSKA  | VW40-44   | 20:29 | 76,24      |
+| 6       | Filip PIONTECKI             | VM50-54   | 19:51 | 76,15      |
+| 7       | Maibritt KRISTOFFERSEN      | VW50-54   | 22:03 | 76,04      |
+| 8       | Wiktor GRUSZKA              | VM60-64   | 21:42 | 75,88      |
+| 9       | Krystian STENCEL            | VM45-49   | 18:57 | 74,85      |
+| 10      | Michał SIOMAK               | VM45-49   | 19:35 | 74,72      |
+
+====================================================
+7. PEŁNA FREKWENCJA W LIPCU — uczestnicy obecni na wszystkich 4 edycjach (26 osób)
+====================================================
+Agnieszka WITKOWSKA, Artur JABŁONOWSKI, Artur RORZKOWSKI, Barbara SALKOWSKA, Damian NIEDBAŁA,
+Daniel JASIŃSKI, Dariusz HAJDUK, Gniewomir MILLER, Grażyna CZEKAJ, Jacek KĘDZIERSKI,
+Joanna SAWCZUK, Krzysztof KLAWIKOWSKI, Leszek DULKO, Lucyna SZYSZKA, Magdalena KOCHALSKA,
+Maksim KAVALEUSKI, Marzena GRABOWSKA, Michał SZYSZKA, Paweł KARABIN, Roman WALDOWSKI,
+Tomasz MANKIEWICZ, Wojciech GIERSZEWSKI, Zbigniew KOBUS, Zbigniew MAŁKOWSKI, Zdzisław KOPEĆ,
+Łukasz SZAJDZIUK
+
+====================================================
+8. PEŁNA FREKWENCJA WOLONTARIACKA W LIPCU — obecni na wszystkich 4 edycjach (8 osób)
+====================================================
+Joanna SAWCZUK, Krzysztof KLAWIKOWSKI, Krzysztof ŁUDCZAK, Leszek SŁUŻEWSKI,
+Nina MANKIEWICZ, Stanisław SKWIOT, Sylwia ŁUDCZAK, Weronika ŻUCHOWSKA
+
+====================================================
+9. TOP 10 BIEGACZY W ROKU (styczeń–lipiec 2026, wg liczby startów)
+====================================================
+| Miejsce | Zawodnik              | Liczba startów |
+|---------|------------------------|----------------|
+| 1       | Zbigniew KOBUS         | 30             |
+| 2       | Łukasz SZAJDZIUK       | 29             |
+| 3       | Paweł KARABIN          | 28             |
+| 4       | Roman WALDOWSKI        | 27             |
+| 4       | Krzysztof KLAWIKOWSKI  | 27             |
+| 4       | Agnieszka WITKOWSKA    | 27             |
+| 7       | Gniewomir MILLER       | 26             |
+| 8       | Dariusz JANOWICZ       | 25             |
+| 8       | Artur BOBERSKI         | 25             |
+| 8       | Ila PO                 | 25             |
+| 8       | Justyna FILAS          | 25             |
+
+====================================================
+10. TOP 10 WOLONTARIUSZY W ROKU (styczeń–lipiec 2026, wg liczby dyżurów)
+====================================================
+| Miejsce | Zawodnik                    | Liczba dyżurów |
+|---------|------------------------------|----------------|
+| 1       | Krzysztof ŁUDCZAK            | 30             |
+| 1       | Stanisław SKWIOT             | 30             |
+| 3       | Sylwia ŁUDCZAK               | 29             |
+| 4       | Krzysztof KLAWIKOWSKI        | 27             |
+| 5       | Weronika ŻUCHOWSKA           | 25             |
+| 6       | Ewelina SZAJDZIUK            | 23             |
+| 7       | Małgorzata HINC              | 22             |
+| 7       | Piotr Krzysztof SZAJDZIUK    | 22             |
+| 9       | Leszek SŁUŻEWSKI             | 21             |
+| 10      | Dominik PITUŁA               | 20             |
+| 10      | Justyna FILAS                | 20             |
+
+====================================================
+Źródło danych: wyniki publiczne parkrun.pl, zebrane i zagregowane lokalnie.
+Zakres: parkrun Gdańsk Południe, lipiec 2026 (edycje #465–#468).
+====================================================

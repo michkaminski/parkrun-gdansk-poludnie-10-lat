@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Sierpień 2026 — statystyki miesiąca</title>
+<style>
+  :root {
+    --green: #2f8a4b;
+    --green-dark: #1f5c33;
+    --green-bg: #f2f8f3;
+    --ink: #12261a;
+    --ink-soft: #4b5f52;
+    --ink-muted: #6b7a70;
+    --line: #e1e9e1;
+    --blue: #2f6fed;
+    --orange: #f2871f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    width: 1000px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--ink);
+  }
+  .page { width: 1000px; padding: 44px 48px 40px; background: #fff; }
+
+  /* Header */
+  .header { display: flex; align-items: center; gap: 22px; padding-bottom: 22px; border-bottom: 3px solid var(--green); margin-bottom: 30px; }
+  .logo-badge { width: 68px; height: 68px; border: 3px solid var(--green); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: 0 0 auto; color: var(--green); }
+  .header h1 { font-size: 34px; font-weight: 800; color: var(--ink); line-height: 1.1; }
+  .header .subtitle { font-size: 17px; color: var(--ink-soft); margin-top: 6px; }
+  .subtitle .ed-range { color: var(--green); font-weight: 700; }
+
+  /* Section badge row */
+  .section-row { display: flex; align-items: center; gap: 12px; margin: 32px 0 16px; }
+  .section-row:first-of-type { margin-top: 0; }
+  .badge-num { width: 30px; height: 30px; border-radius: 50%; background: var(--green); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; flex: 0 0 auto; }
+  .section-title { font-size: 18px; font-weight: 800; letter-spacing: 0.03em; color: var(--ink); text-transform: uppercase; }
+
+  /* KPI cards */
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .kpi-card { background: var(--green-bg); border: 1px solid var(--line); border-radius: 12px; padding: 22px 10px 20px; text-align: center; }
+  .kpi-icon { color: var(--green); margin-bottom: 10px; }
+  .kpi-label { font-size: 11.5px; letter-spacing: 0.04em; color: var(--ink-muted); font-weight: 700; text-transform: uppercase; margin-bottom: 8px; }
+  .kpi-value { font-size: 34px; font-weight: 800; color: var(--ink); }
+
+  /* Quick stats */
+  .quick-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .quick-card { border: 1px solid var(--line); border-radius: 12px; padding: 16px 8px 14px; text-align: center; }
+  .quick-icon { margin-bottom: 8px; }
+  .quick-icon.women { color: var(--blue); }
+  .quick-icon.men { color: var(--orange); }
+  .quick-icon.plain { color: var(--green); }
+  .quick-label { font-size: 10.5px; color: var(--ink-muted); font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; margin-bottom: 6px; line-height: 1.3; min-height: 26px; display: flex; align-items: center; justify-content: center; }
+  .quick-value { font-size: 22px; font-weight: 800; }
+  .quick-sub { font-size: 12px; color: #97a199; margin-top: 2px; font-weight: 700; }
+
+  /* Chart cards */
+  .chart-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .chart-card { border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px 16px; }
+  .chart-card.full { grid-column: 1 / -1; }
+  .chart-title { font-weight: 800; font-size: 14.5px; margin-bottom: 14px; }
+  .legend-row { display: flex; gap: 22px; margin-bottom: 14px; font-size: 12.5px; font-weight: 700; color: var(--ink-soft); }
+  .legend-item { display: flex; align-items: center; gap: 6px; }
+  .legend-dot { width: 11px; height: 11px; border-radius: 3px; }
+
+  .bars-area { position: relative; height: 230px; margin-left: 34px; border-left: 1px solid #d8ddd8; border-bottom: 1px solid #d8ddd8; }
+  .gridline { position: absolute; left: 0; right: 0; border-top: 1px dashed #e6e9e6; }
+  .gridline .glabel { position: absolute; left: -32px; top: -7px; font-size: 10.5px; color: #97a199; font-weight: 700; width: 28px; text-align: right; }
+  .bars-inner { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: space-around; padding: 0 8px; }
+  .bar-group { display: flex; align-items: flex-end; gap: 4px; height: 100%; }
+  .bar { width: 20px; border-radius: 4px 4px 0 0; position: relative; }
+  .bar .bar-value { position: absolute; top: -18px; left: 50%; transform: translateX(-50%); font-size: 10.5px; font-weight: 800; white-space: nowrap; color: var(--ink); }
+  .bar.women { background: var(--blue); }
+  .bar.men { background: var(--orange); }
+  .bar.total { background: var(--green); }
+  .x-axis-labels { display: flex; justify-content: space-around; margin-left: 34px; margin-top: 8px; padding: 0 8px; }
+  .x-axis-label { text-align: center; font-size: 11.5px; color: var(--ink-soft); font-weight: 700; line-height: 1.3; }
+
+  .note-row { display: flex; align-items: flex-start; gap: 8px; margin-top: 14px; font-size: 12.5px; color: var(--ink-soft); }
+  .note-row .star { color: var(--green); font-weight: 800; }
+  .note-row .info { color: var(--green); font-weight: 800; }
+
+  /* Pyramid */
+  .pyramid-labels { display: flex; justify-content: space-between; margin-bottom: 8px; padding: 0 4px; }
+  .pyramid-labels span { font-size: 13px; font-weight: 800; color: var(--ink); }
+  .pyramid-labels .women-side { color: var(--blue); }
+  .pyramid-labels .men-side { color: var(--orange); }
+  .pyr-row { display: grid; grid-template-columns: 110px 1fr 66px 1fr 110px; align-items: center; column-gap: 6px; height: 24px; }
+  .pyr-label-left, .pyr-label-right { display: flex; align-items: baseline; gap: 6px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+  .pyr-label-left { justify-content: flex-end; }
+  .pyr-label-right { justify-content: flex-start; }
+  .pyr-code.women { color: var(--blue); }
+  .pyr-code.men { color: var(--orange); }
+  .pyr-val { font-size: 11.5px; color: var(--ink-muted); font-weight: 700; }
+  .pyr-track-left { display: flex; justify-content: flex-end; height: 100%; align-items: center; }
+  .pyr-track-right { display: flex; justify-content: flex-start; height: 100%; align-items: center; }
+  .pyr-bar { height: 14px; border-radius: 3px; }
+  .pyr-bar.men { background: var(--orange); }
+  .pyr-bar.women { background: var(--blue); }
+  .pyr-mid { text-align: center; font-size: 11px; color: var(--ink-muted); font-weight: 700; }
+  .pyr-empty { font-size: 10.5px; color: var(--ink-muted); opacity: 0.6; font-style: italic; }
+
+  /* Summary checklist */
+  .summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .summary-card { display: flex; gap: 10px; align-items: flex-start; border: 1px solid var(--line); border-radius: 12px; padding: 16px; font-size: 13.5px; line-height: 1.4; color: var(--ink); }
+  .check-icon { color: var(--green); flex: 0 0 auto; margin-top: 1px; }
+
+  .footer { display: flex; align-items: center; justify-content: space-between; margin-top: 34px; padding-top: 16px; border-top: 2px solid var(--line); font-size: 12px; color: var(--ink-muted); }
+  .footer .brand { display: flex; align-items: center; gap: 8px; color: var(--green); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="logo-badge">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2 L6 11 H9.5 L5 18 H19 L14.5 11 H18 Z" fill="currentColor" stroke="none"/>
+        <line x1="12" y1="18" x2="12" y2="22"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Statystyki miesiąca — sierpień 2026</h1>
+      <div class="subtitle">parkrun Gdańsk Południe | edycje <span class="ed-range">#469–#473</span></div>
+    </div>
+  </div>
+
+  <!-- 1. PODSUMOWANIE -->
+  <div class="section-row"><span class="badge-num">1</span><span class="section-title">Podsumowanie</span></div>
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2"/><line x1="3" y1="9.5" x2="21" y2="9.5"/><line x1="7.5" y1="2.5" x2="7.5" y2="6.5"/><line x1="16.5" y1="2.5" x2="16.5" y2="6.5"/></svg></div>
+      <div class="kpi-label">Liczba edycji</div>
+      <div class="kpi-value">5</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M15 20c0-2.6 1.8-4.6 4-5"/></svg></div>
+      <div class="kpi-label">Uczestnicy łącznie</div>
+      <div class="kpi-value">724</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,17 10,10 14,14 21,6"/><polyline points="15,6 21,6 21,12"/></svg></div>
+      <div class="kpi-label">Średnio na edycję</div>
+      <div class="kpi-value">144,8</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 21s-7.2-4.6-9.7-9C.7 8.6 2 4.9 5.4 4.1 7.7 3.6 10 4.6 12 7c2-2.4 4.3-3.4 6.6-2.9 3.4.8 4.7 4.5 3.1 7.9-2.5 4.4-9.7 9-9.7 9z"/></svg></div>
+      <div class="kpi-label">Wolontariusze łącznie</div>
+      <div class="kpi-value">151</div>
+    </div>
+  </div>
+
+  <!-- 2. SZYBKIE STATYSTYKI -->
+  <div class="section-row"><span class="badge-num">2</span><span class="section-title">Szybkie statystyki</span></div>
+  <div class="quick-grid">
+    <div class="quick-card">
+      <div class="quick-icon women"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4.4"/><line x1="12" y1="11.4" x2="12" y2="21"/><line x1="8.3" y1="17.2" x2="15.7" y2="17.2"/></svg></div>
+      <div class="quick-label">Kobiety</div>
+      <div class="quick-value" style="color:var(--blue)">231</div>
+      <div class="quick-sub">(32%)</div>
+    </div>
+    <div class="quick-card">
+      <div class="quick-icon men"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="14" r="4.4"/><line x1="13.2" y1="10.8" x2="19.5" y2="4.5"/><polyline points="14,4.5 19.5,4.5 19.5,10"/></svg></div>
+      <div class="quick-label">Mężczyźni</div>
+      <div class="quick-value" style="color:var(--orange)">489</div>
+      <div class="quick-sub">(68%)</div>
+    </div>
+    <div class="quick-card">
+      <div class="quick-icon plain"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,17 9,10 13,14 21,4"/><polyline points="15,4 21,4 21,10"/></svg></div>
+      <div class="quick-label">Najwyższa frekwencja<br>pojedynczej edycji</div>
+      <div class="quick-value">262</div>
+    </div>
+    <div class="quick-card">
+      <div class="quick-icon plain"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><line x1="12" y1="13" x2="15" y2="9.5"/><line x1="9" y1="2" x2="15" y2="2"/><line x1="12" y1="2" x2="12" y2="4.5"/></svg></div>
+      <div class="quick-label">Najszybszy<br>czas kobiet</div>
+      <div class="quick-value">20:35</div>
+    </div>
+    <div class="quick-card">
+      <div class="quick-icon plain"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><line x1="12" y1="13" x2="15" y2="9.5"/><line x1="9" y1="2" x2="15" y2="2"/><line x1="12" y1="2" x2="12" y2="4.5"/></svg></div>
+      <div class="quick-label">Najszybszy<br>czas mężczyzn</div>
+      <div class="quick-value">17:05</div>
+    </div>
+  </div>
+
+  <!-- 3 & 4: charts -->
+  <div class="section-row"><span class="badge-num">3</span><span class="section-title">Frekwencja w edycjach — sierpień 2026</span></div>
+  <div class="chart-row">
+    <div class="chart-card">
+      <div class="legend-row">
+        <span class="legend-item"><span class="legend-dot" style="background:var(--blue)"></span>Kobiety</span>
+        <span class="legend-item"><span class="legend-dot" style="background:var(--orange)"></span>Mężczyźni</span>
+        <span class="legend-item"><span class="legend-dot" style="background:var(--green)"></span>Razem</span>
+      </div>
+      <div class="bars-area">
+        <div class="gridline" style="bottom:0%"><span class="glabel">0</span></div>
+        <div class="gridline" style="bottom:16.7%"><span class="glabel">50</span></div>
+        <div class="gridline" style="bottom:33.3%"><span class="glabel">100</span></div>
+        <div class="gridline" style="bottom:50%"><span class="glabel">150</span></div>
+        <div class="gridline" style="bottom:66.7%"><span class="glabel">200</span></div>
+        <div class="gridline" style="bottom:83.3%"><span class="glabel">250</span></div>
+        <div class="gridline" style="bottom:100%"><span class="glabel">300</span></div>
+        <div class="bars-inner">
+          <div class="bar-group">
+            <div class="bar women" style="height:30%"><span class="bar-value">90</span></div>
+            <div class="bar men" style="height:57%"><span class="bar-value">171</span></div>
+            <div class="bar total" style="height:87.3%"><span class="bar-value">262</span></div>
+          </div>
+          <div class="bar-group">
+            <div class="bar women" style="height:19.7%"><span class="bar-value">59</span></div>
+            <div class="bar men" style="height:43.7%"><span class="bar-value">131</span></div>
+            <div class="bar total" style="height:64%"><span class="bar-value">192</span></div>
+          </div>
+          <div class="bar-group">
+            <div class="bar women" style="height:16.3%"><span class="bar-value">49</span></div>
+            <div class="bar men" style="height:35%"><span class="bar-value">105</span></div>
+            <div class="bar total" style="height:51.3%"><span class="bar-value">154</span></div>
+          </div>
+          <div class="bar-group">
+            <div class="bar women" style="height:5.3%"><span class="bar-value">16</span></div>
+            <div class="bar men" style="height:13%"><span class="bar-value">39</span></div>
+            <div class="bar total" style="height:18.3%"><span class="bar-value">55</span></div>
+          </div>
+          <div class="bar-group">
+            <div class="bar women" style="height:5.7%"><span class="bar-value">17</span></div>
+            <div class="bar men" style="height:14.3%"><span class="bar-value">43</span></div>
+            <div class="bar total" style="height:20.3%"><span class="bar-value">61</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="x-axis-labels">
+        <div class="x-axis-label">#469<br>01.08</div>
+        <div class="x-axis-label">#470<br>08.08</div>
+        <div class="x-axis-label">#471<br>15.08</div>
+        <div class="x-axis-label">#472<br>22.08</div>
+        <div class="x-axis-label">#473<br>29.08</div>
+      </div>
+      <div class="note-row"><span class="star">★</span> Najwyższa frekwencja: edycja #469 (262).</div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-title" style="text-transform:uppercase;letter-spacing:0.02em;">
+        <span class="badge-num" style="display:inline-flex;vertical-align:middle;margin-right:8px;">4</span>
+        Sierpień rok po roku — średnia frekwencja na edycję
+      </div>
+      <div class="bars-area">
+        <div class="gridline" style="bottom:0%"><span class="glabel">0</span></div>
+        <div class="gridline" style="bottom:16.7%"><span class="glabel">25</span></div>
+        <div class="gridline" style="bottom:33.3%"><span class="glabel">50</span></div>
+        <div class="gridline" style="bottom:50%"><span class="glabel">75</span></div>
+        <div class="gridline" style="bottom:66.7%"><span class="glabel">100</span></div>
+        <div class="gridline" style="bottom:83.3%"><span class="glabel">125</span></div>
+        <div class="gridline" style="bottom:100%"><span class="glabel">150</span></div>
+        <div class="bars-inner">
+          <div class="bar-group"><div class="bar total" style="width:20px;height:61.7%"><span class="bar-value">92,5</span></div></div>
+          <div class="bar-group"><div class="bar total" style="width:20px;height:44.3%"><span class="bar-value">66,5</span></div></div>
+          <div class="bar-group"><div class="bar total" style="width:20px;height:49%"><span class="bar-value">73,5</span></div></div>
+          <div class="bar-group"><div class="bar total" style="width:20px;height:53.1%"><span class="bar-value">79,6</span></div></div>
+          <div class="bar-group"><div class="bar total" style="width:20px;height:45.9%"><span class="bar-value">68,8</span></div></div>
+          <div class="bar-group"><div class="bar total" style="width:20px;height:52%"><span class="bar-value">78,0</span></div></div>
+          <div class="bar-group"><div class="bar total" style="width:20px;height:71.9%"><span class="bar-value">107,8</span></div></div>
+          <div class="bar-group"><div class="bar total" style="width:20px;height:78%"><span class="bar-value">117,0</span></div></div>
+          <div class="bar-group"><div class="bar total" style="width:20px;height:87.7%"><span class="bar-value">131,6</span></div></div>
+          <div class="bar-group"><div class="bar total" style="width:20px;height:96.5%"><span class="bar-value">144,8</span></div></div>
+        </div>
+      </div>
+      <div class="x-axis-labels">
+        <div class="x-axis-label">2016</div><div class="x-axis-label">2017</div><div class="x-axis-label">2018</div>
+        <div class="x-axis-label">2019</div><div class="x-axis-label">2021</div><div class="x-axis-label">2022</div>
+        <div class="x-axis-label">2023</div><div class="x-axis-label">2024</div><div class="x-axis-label">2025</div>
+        <div class="x-axis-label">2026</div>
+      </div>
+      <div class="note-row"><span class="info">↗</span> Nieprzerwany wzrost od 2021 (68,8) przez 2023 (107,8) i 2024 (117,0) do 131,6 (2025) i 144,8 (2026).</div>
+      <div class="note-row" style="margin-top:4px;"><span class="info">ⓘ</span> Brak danych dla 2020.</div>
+    </div>
+  </div>
+
+  <!-- 5. KATEGORIE WIEKOWE -->
+  <div class="section-row"><span class="badge-num">5</span><span class="section-title">Kategorie wiekowe — sierpień 2026</span></div>
+  <div class="chart-card">
+    <div class="pyramid-labels">
+      <span class="women-side">KOBIETY</span>
+      <span class="men-side">MĘŻCZYŹNI</span>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">8</span><span class="pyr-code women">JW10</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:8.5%"></div></div>
+      <div class="pyr-mid">10</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:19.1%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">JM10</span><span class="pyr-val">18</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">8</span><span class="pyr-code women">JW11-14</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:8.5%"></div></div>
+      <div class="pyr-mid">11–14</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:8.5%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">JM11-14</span><span class="pyr-val">8</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"></div>
+      <div class="pyr-track-left"><span class="pyr-empty">brak startów</span></div>
+      <div class="pyr-mid">15–17</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:9.6%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">JM15-17</span><span class="pyr-val">9</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"></div>
+      <div class="pyr-track-left"><span class="pyr-empty">brak startów</span></div>
+      <div class="pyr-mid">18–19</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:5.3%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">SM18-19</span><span class="pyr-val">5</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">3</span><span class="pyr-code women">SW20-24</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:3.2%"></div></div>
+      <div class="pyr-mid">20–24</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:10.6%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">SM20-24</span><span class="pyr-val">10</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">25</span><span class="pyr-code women">SW25-29</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:26.6%"></div></div>
+      <div class="pyr-mid">25–29</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:17.0%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">SM25-29</span><span class="pyr-val">16</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">16</span><span class="pyr-code women">SW30-34</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:17.0%"></div></div>
+      <div class="pyr-mid">30–34</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:39.4%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">SM30-34</span><span class="pyr-val">37</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">38</span><span class="pyr-code women">VW35-39</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:40.4%"></div></div>
+      <div class="pyr-mid">35–39</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:100.0%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">VM35-39</span><span class="pyr-val">94</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">37</span><span class="pyr-code women">VW40-44</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:39.4%"></div></div>
+      <div class="pyr-mid">40–44</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:88.3%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">VM40-44</span><span class="pyr-val">83</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">39</span><span class="pyr-code women">VW45-49</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:41.5%"></div></div>
+      <div class="pyr-mid">45–49</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:85.1%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">VM45-49</span><span class="pyr-val">80</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">24</span><span class="pyr-code women">VW50-54</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:25.5%"></div></div>
+      <div class="pyr-mid">50–54</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:60.6%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">VM50-54</span><span class="pyr-val">57</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">14</span><span class="pyr-code women">VW55-59</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:14.9%"></div></div>
+      <div class="pyr-mid">55–59</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:28.7%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">VM55-59</span><span class="pyr-val">27</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">8</span><span class="pyr-code women">VW60-64</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:8.5%"></div></div>
+      <div class="pyr-mid">60–64</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:17.0%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">VM60-64</span><span class="pyr-val">16</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">6</span><span class="pyr-code women">VW65-69</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:6.4%"></div></div>
+      <div class="pyr-mid">65–69</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:13.8%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">VM65-69</span><span class="pyr-val">13</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"><span class="pyr-val">5</span><span class="pyr-code women">VW70-74</span></div>
+      <div class="pyr-track-left"><div class="pyr-bar women" style="width:5.3%"></div></div>
+      <div class="pyr-mid">70–74</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:9.6%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">VM70-74</span><span class="pyr-val">9</span></div>
+    </div>
+    <div class="pyr-row">
+      <div class="pyr-label-left"></div>
+      <div class="pyr-track-left"><span class="pyr-empty">brak startów</span></div>
+      <div class="pyr-mid">75–79</div>
+      <div class="pyr-track-right"><div class="pyr-bar men" style="width:7.4%"></div></div>
+      <div class="pyr-label-right"><span class="pyr-code men">VM75-79</span><span class="pyr-val">7</span></div>
+    </div>
+
+    <div class="note-row" style="margin-top:16px;"><span class="info">ⓘ</span> W kategoriach wiekowych ujęto 720 osób z przypisaną płcią i kategorią; 4 uczestników pozostaje poza tym zestawieniem.</div>
+  </div>
+
+  <!-- 6. PODSUMOWANIE -->
+  <div class="section-row"><span class="badge-num">6</span><span class="section-title">Podsumowanie</span></div>
+  <div class="summary-grid">
+    <div class="summary-card">
+      <span class="check-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="7,12.5 10.5,16 17,8.5"/></svg></span>
+      <span>Sierpień 2026 przyniósł <b>724 uczestników</b> w 5 edycjach.</span>
+    </div>
+    <div class="summary-card">
+      <span class="check-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="7,12.5 10.5,16 17,8.5"/></svg></span>
+      <span>Średnia <b>144,8</b> na edycję była wyższa niż w sierpniu 2025 (131,6) i 2024 (117,0).</span>
+    </div>
+    <div class="summary-card">
+      <span class="check-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="7,12.5 10.5,16 17,8.5"/></svg></span>
+      <span>Najsilniej obsadzone były kategorie <b>35–49 lat</b>, szczególnie po stronie mężczyzn.</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Źródło: wyniki publiczne parkrun.pl, agregacja lokalna.</span>
+    <span class="brand">parkrun Gdańsk Południe</span>
+  </div>
+
+</div>
+</body>
+</html>

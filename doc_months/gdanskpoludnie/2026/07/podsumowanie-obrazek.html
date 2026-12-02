@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Lipiec 2026 — skrót miesiąca</title>
+<style>
+  :root {
+    --brand-navy: #0a1524;
+    --brand-navy-2: #16314f;
+    --brand-gold: #f2a900;
+    --brand-teal: #1baf7a;
+    --men: #21c3ff;
+    --women: #ffb020;
+    --ink-muted: rgba(255,255,255,0.55);
+    --ink-soft: rgba(255,255,255,0.78);
+    --hairline: rgba(255,255,255,0.14);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1080px;
+    height: 1920px;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #fff;
+    overflow: hidden;
+  }
+
+  .canvas {
+    width: 1080px;
+    height: 1920px;
+    display: flex;
+    flex-direction: column;
+    padding: 64px 64px 40px;
+    gap: 26px;
+    position: relative;
+    background:
+      radial-gradient(120% 70% at 20% 0%, var(--brand-navy-2) 0%, var(--brand-navy) 55%, #030810 100%);
+    overflow: hidden;
+  }
+  .canvas::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.5;
+    pointer-events: none;
+    background-image:
+      radial-gradient(circle, var(--brand-gold) 3px, transparent 3.5px),
+      radial-gradient(circle, var(--brand-teal) 2.5px, transparent 3px),
+      radial-gradient(circle, #ffffff 2px, transparent 2.5px);
+    background-size: 160px 160px, 210px 210px, 130px 130px;
+    background-position: 0 0, 70px 110px, 35px 45px;
+  }
+
+  .eyebrow {
+    position: relative;
+    display: inline-flex; align-self: flex-start;
+    background: rgba(242, 169, 0, 0.16);
+    border: 1px solid rgba(242, 169, 0, 0.45);
+    color: var(--brand-gold);
+    padding: 7px 16px; border-radius: 999px;
+    font-size: 15px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .hero-text { position: relative; flex: 0 0 auto; }
+  .hero-text h1 {
+    font-size: 56px; font-weight: 800; line-height: 1.08; max-width: 15ch;
+    text-shadow: 0 2px 24px rgba(33, 195, 255, 0.25);
+  }
+  .hero-text p {
+    margin-top: 14px; font-size: 19px; color: var(--ink-soft); max-width: 46ch; line-height: 1.45;
+  }
+
+  /* KPI strip */
+  .kpi-strip { position: relative; flex: 0 0 auto; display: flex; align-items: flex-end; gap: 0; padding: 18px 0; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+  .kpi-item { flex: 1; text-align: center; }
+  .kpi-item + .kpi-item { border-left: 1px solid var(--hairline); }
+  .kpi-num { font-size: 52px; font-weight: 800; line-height: 1; }
+  .kpi-cap { margin-top: 8px; font-size: 15px; color: var(--ink-muted); font-weight: 600; }
+
+  /* Legend */
+  .legend { position: relative; flex: 0 0 auto; display: flex; gap: 32px; align-items: center; font-size: 17px; font-weight: 700; }
+  .legend .dot { display: inline-block; width: 13px; height: 13px; border-radius: 50%; margin-right: 8px; box-shadow: 0 0 10px currentColor; }
+  .legend .men-tag { color: var(--men); }
+  .legend .women-tag { color: var(--women); }
+
+  /* Pyramid */
+  .pyramid { position: relative; flex: 1; display: flex; flex-direction: column; }
+  .pyr-row { flex: 1; display: grid; grid-template-columns: 128px 1fr 70px 1fr 128px; align-items: center; column-gap: 8px; }
+  .pyr-label-men, .pyr-label-women { display: flex; align-items: baseline; gap: 7px; }
+  .pyr-label-men { justify-content: flex-end; }
+  .pyr-label-women { justify-content: flex-start; }
+  .pyr-track-men { display: flex; justify-content: flex-end; height: 100%; align-items: center; }
+  .pyr-track-women { display: flex; justify-content: flex-start; height: 100%; align-items: center; }
+  .pyr-bar { height: 20px; border-radius: 4px; }
+  .pyr-bar.men { background: linear-gradient(90deg, rgba(33,195,255,0.35), var(--men)); box-shadow: 0 0 14px rgba(33,195,255,0.55); border-radius: 4px 2px 2px 4px; }
+  .pyr-bar.women { background: linear-gradient(270deg, rgba(255,176,32,0.35), var(--women)); box-shadow: 0 0 14px rgba(255,176,32,0.55); border-radius: 2px 4px 4px 2px; }
+  .pyr-code { font-size: 14px; font-weight: 800; white-space: nowrap; }
+  .pyr-code.men { color: var(--men); }
+  .pyr-code.women { color: var(--women); }
+  .pyr-val { font-size: 13px; color: var(--ink-muted); font-weight: 600; white-space: nowrap; }
+  .pyr-mid { text-align: center; font-size: 12px; color: var(--ink-muted); font-weight: 700; letter-spacing: 0.02em; border-left: 1px dashed var(--hairline); border-right: 1px dashed var(--hairline); height: 100%; display: flex; align-items: center; justify-content: center; }
+  .pyr-empty { font-size: 12px; color: var(--ink-muted); opacity: 0.55; font-style: italic; }
+
+  /* Callout */
+  .callout {
+    position: relative; flex: 0 0 auto;
+    background: linear-gradient(90deg, rgba(33,195,255,0.14), rgba(255,176,32,0.14));
+    border: 1px solid var(--hairline); border-radius: 16px;
+    padding: 20px 26px; font-size: 18px; line-height: 1.4; color: #fff;
+  }
+  .callout b { color: var(--brand-gold); }
+
+  .footer { position: relative; flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; font-size: 13px; color: var(--ink-muted); padding-top: 10px; }
+</style>
+</head>
+<body>
+<div class="canvas">
+
+  <div class="hero-text">
+    <span class="eyebrow">📅 parkrun Gdańsk Południe · Lipiec 2026</span>
+    <h1>Od 10 do 79 lat na tej samej linii startu.</h1>
+    <p>16 kategorii wiekowych, kobiety i mężczyźni, jedna wspólna sobota. Tak wyglądała frekwencja lipca — kategoria po kategorii.</p>
+  </div>
+
+  <div class="kpi-strip">
+    <div class="kpi-item"><div class="kpi-num">617</div><div class="kpi-cap">uczestników</div></div>
+    <div class="kpi-item"><div class="kpi-num">154</div><div class="kpi-cap">śr. na edycję</div></div>
+    <div class="kpi-item"><div class="kpi-num">109</div><div class="kpi-cap">wolontariuszy</div></div>
+  </div>
+
+  <div class="legend">
+    <span class="men-tag"><span class="dot" style="background:var(--men)"></span>Mężczyźni</span>
+    <span class="women-tag"><span class="dot" style="background:var(--women)"></span>Kobiety</span>
+  </div>
+
+  <div class="pyramid">
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">JM10</span><span class="pyr-val">14</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:16.7%"></div></div>
+      <div class="pyr-mid">10</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:1.2%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">1</span><span class="pyr-code women">JW10</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">JM11-14</span><span class="pyr-val">8</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:9.5%"></div></div>
+      <div class="pyr-mid">11–14</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:13.1%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">11</span><span class="pyr-code women">JW11-14</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">JM15-17</span><span class="pyr-val">9</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:10.7%"></div></div>
+      <div class="pyr-mid">15–17</div>
+      <div class="pyr-track-women"><span class="pyr-empty">brak startów</span></div>
+      <div class="pyr-label-women"></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">SM18-19</span><span class="pyr-val">6</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:7.1%"></div></div>
+      <div class="pyr-mid">18–19</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:2.4%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">2</span><span class="pyr-code women">SW18-19</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">SM20-24</span><span class="pyr-val">4</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:4.8%"></div></div>
+      <div class="pyr-mid">20–24</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:3.6%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">3</span><span class="pyr-code women">SW20-24</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">SM25-29</span><span class="pyr-val">11</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:13.1%"></div></div>
+      <div class="pyr-mid">25–29</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:14.3%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">12</span><span class="pyr-code women">SW25-29</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">SM30-34</span><span class="pyr-val">29</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:34.5%"></div></div>
+      <div class="pyr-mid">30–34</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:15.5%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">13</span><span class="pyr-code women">SW30-34</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">VM35-39</span><span class="pyr-val">75</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:89.3%"></div></div>
+      <div class="pyr-mid">35–39</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:25.0%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">21</span><span class="pyr-code women">VW35-39</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">VM40-44</span><span class="pyr-val">84</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:100%"></div></div>
+      <div class="pyr-mid">40–44</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:45.2%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">38</span><span class="pyr-code women">VW40-44</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">VM45-49</span><span class="pyr-val">72</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:85.7%"></div></div>
+      <div class="pyr-mid">45–49</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:42.9%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">36</span><span class="pyr-code women">VW45-49</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">VM50-54</span><span class="pyr-val">54</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:64.3%"></div></div>
+      <div class="pyr-mid">50–54</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:22.6%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">19</span><span class="pyr-code women">VW50-54</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">VM55-59</span><span class="pyr-val">30</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:35.7%"></div></div>
+      <div class="pyr-mid">55–59</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:15.5%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">13</span><span class="pyr-code women">VW55-59</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">VM60-64</span><span class="pyr-val">13</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:15.5%"></div></div>
+      <div class="pyr-mid">60–64</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:8.3%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">7</span><span class="pyr-code women">VW60-64</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">VM65-69</span><span class="pyr-val">8</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:9.5%"></div></div>
+      <div class="pyr-mid">65–69</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:8.3%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">7</span><span class="pyr-code women">VW65-69</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">VM70-74</span><span class="pyr-val">5</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:6.0%"></div></div>
+      <div class="pyr-mid">70–74</div>
+      <div class="pyr-track-women"><div class="pyr-bar women" style="width:4.8%"></div></div>
+      <div class="pyr-label-women"><span class="pyr-val">4</span><span class="pyr-code women">VW70-74</span></div>
+    </div>
+
+    <div class="pyr-row">
+      <div class="pyr-label-men"><span class="pyr-code men">VM75-79</span><span class="pyr-val">3</span></div>
+      <div class="pyr-track-men"><div class="pyr-bar men" style="width:3.6%"></div></div>
+      <div class="pyr-mid">75–79</div>
+      <div class="pyr-track-women"><span class="pyr-empty">brak startów</span></div>
+      <div class="pyr-label-women"></div>
+    </div>
+
+  </div>
+
+  <div class="callout">
+    🏆 Najliczniejsza kategoria miesiąca: <b>VM40-44</b> — 84 mężczyzn, czyli prawie co 7. uczestnik lipca. Zaraz za nią VM35-39 (75) i VM45-49 (72).
+  </div>
+
+  <div class="footer">
+    <span>Dane: wyniki publiczne parkrun.pl, zebrane lokalnie</span>
+    <span>parkrun Gdańsk Południe — raport miesiąca</span>
+  </div>
+
+</div>
+</body>
+</html>
