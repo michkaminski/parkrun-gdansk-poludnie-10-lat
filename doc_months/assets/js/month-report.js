@@ -295,6 +295,54 @@
     });
   }
 
+  const SHORT_MONTH_PL = ["sty", "lut", "mar", "kwi", "maj", "cze", "lip", "sie", "wrz", "paź", "lis", "gru"];
+
+  function renderLast12MonthsChart(monthlyCumulative, meta) {
+    const ctx = document.getElementById("chart-last-12-months");
+    if (!ctx || typeof Chart === "undefined" || !monthlyCumulative?.length) return;
+    destroyChart("last12");
+
+    const slice = monthlyCumulative.slice(-12);
+    const labels = slice.map((m) => `${SHORT_MONTH_PL[m.month - 1]} ${String(m.year).slice(-2)}`);
+    const values = slice.map((m) => m.total_participants);
+
+    const gridline = cssVar("--gridline");
+    const textMuted = cssVar("--text-muted");
+    const seriesColor = cssVar("--series-1");
+    const goldColor = cssVar("--brand-gold");
+    const bgColors = slice.map((m) =>
+      m.year === meta.year && m.month === meta.month ? goldColor : seriesColor
+    );
+
+    charts.last12 = new Chart(ctx, {
+      type: "bar",
+      data: {
+        labels,
+        datasets: [{ data: values, backgroundColor: bgColors, borderRadius: 4, maxBarThickness: 48 }],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              title: (items) => {
+                const i = items[0]?.dataIndex;
+                return i >= 0 ? slice[i].month_label : "";
+              },
+              label: (item) => `Frekwencja: ${numberFmt.format(item.parsed.y)}`,
+            },
+          },
+        },
+        scales: {
+          x: { grid: { display: false }, ticks: { color: textMuted } },
+          y: { grid: { color: gridline, drawTicks: false }, ticks: { color: textMuted }, beginAtZero: true },
+        },
+      },
+    });
+  }
+
   // -------------------------------------------------------------------
   // Tabele
   // -------------------------------------------------------------------
@@ -1085,7 +1133,10 @@
     renderEditionRankings(data.edition_rankings, data.meta);
     renderVolunteerRankings(data);
     renderYearSummary(data.year_summary, data.meta);
-    if (monthlyCumulative) renderCumulativeChart(monthlyCumulative, data.meta);
+    if (monthlyCumulative) {
+      renderCumulativeChart(monthlyCumulative, data.meta);
+      renderLast12MonthsChart(monthlyCumulative, data.meta);
+    }
     renderRecords(data.records, data.meta);
     renderLocationContext(locationContext);
   }
@@ -1100,7 +1151,10 @@
       initThemeToggle(() => {
         renderYoyCharts(data.year_over_year);
         renderAgeCategoryCharts(data.age_categories_this_year);
-        if (data.monthly_cumulative) renderCumulativeChart(data.monthly_cumulative, data.meta);
+        if (data.monthly_cumulative) {
+          renderCumulativeChart(data.monthly_cumulative, data.meta);
+          renderLast12MonthsChart(data.monthly_cumulative, data.meta);
+        }
       });
     })
     .catch((err) => {
