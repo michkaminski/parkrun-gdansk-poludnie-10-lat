@@ -51,6 +51,7 @@ Tytuł karty przeglądarki: `data-section-label` + `meta.location_name` + `meta.
 
 | Sekcja | Opis |
 |--------|------|
+| Ten miesiąc w liczbach | Kafelki KPI z `month_summary` w `#month-summary-kpi-grid` (edycje, uczestnictwa, K/M, średnia na edycję, najlepsze czasy, mediana, wsp. wieku, wolontariusze); tytuł z `meta.month_label` |
 | Rok do tego miesiąca | KPI z `year_summary` |
 | Średnia krocząca frekwencji miesięcznej | Wykres linii, `monthly_cumulative[].cumulative_avg`, punkt bieżącego miesiąca podświetlony |
 | Frekwencja miesięczna — ostatnie 12 miesięcy | Słupki: `total_participants`; linie: `avg_per_edition`, `median_per_edition`; ostatnie 12 z `monthly_cumulative` |

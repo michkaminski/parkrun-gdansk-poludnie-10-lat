@@ -645,16 +645,35 @@
     const bestYearsText = bestYears?.length
       ? bestYears.join(", ")
       : "–";
+    panel.classList.add("heatmap-detail-card--open");
     panel.innerHTML = `
       <h3>${escapeHtml(cell.month_label)}</h3>
-      <dl class="heatmap-detail-grid">
-        <div><dt>${escapeHtml(copy.sumDetail)}</dt><dd>${formatHeatmapMetric("total", cell.total_participants)}</dd></div>
-        <div><dt>Liczba edycji</dt><dd>${numberFmt.format(cell.editions_count)}</dd></div>
-        <div><dt>Średnia na edycję</dt><dd>${formatHeatmapMetric("avg", cell.avg_per_edition)}</dd></div>
-        <div><dt>Zmiana ${escapeHtml(metricLabel)}</dt><dd>${yoyHtml}</dd></div>
-        <div><dt>Miejsce w historii (${SHORT_MONTH_PL[cell.month - 1]})</dt><dd>${escapeHtml(rankText)}</dd></div>
-        <div><dt>Rekord ${SHORT_MONTH_PL[cell.month - 1]} (${metric === "avg" ? "śr." : "suma"})</dt><dd>${formatHeatmapMetric(metric, bestVal)} (${escapeHtml(bestYearsText)})</dd></div>
-      </dl>`;
+      <div class="heatmap-detail-grid">
+        <div class="heatmap-detail-item">
+          <span class="heatmap-detail-label">${escapeHtml(copy.sumDetail)}</span>
+          <span class="heatmap-detail-value">${formatHeatmapMetric("total", cell.total_participants)}</span>
+        </div>
+        <div class="heatmap-detail-item">
+          <span class="heatmap-detail-label">Liczba edycji</span>
+          <span class="heatmap-detail-value">${numberFmt.format(cell.editions_count)}</span>
+        </div>
+        <div class="heatmap-detail-item">
+          <span class="heatmap-detail-label">Średnia na edycję</span>
+          <span class="heatmap-detail-value">${formatHeatmapMetric("avg", cell.avg_per_edition)}</span>
+        </div>
+        <div class="heatmap-detail-item">
+          <span class="heatmap-detail-label">Zmiana ${escapeHtml(metricLabel)}</span>
+          <span class="heatmap-detail-value">${yoyHtml}</span>
+        </div>
+        <div class="heatmap-detail-item">
+          <span class="heatmap-detail-label">Miejsce w historii (${SHORT_MONTH_PL[cell.month - 1]})</span>
+          <span class="heatmap-detail-value">${escapeHtml(rankText)}</span>
+        </div>
+        <div class="heatmap-detail-item">
+          <span class="heatmap-detail-label">Rekord ${SHORT_MONTH_PL[cell.month - 1]} (${metric === "avg" ? "śr." : "suma"})</span>
+          <span class="heatmap-detail-value">${formatHeatmapMetric(metric, bestVal)} (${escapeHtml(bestYearsText)})</span>
+        </div>
+      </div>`;
   }
 
   function selectHeatmapCell(ui, metric, year, month) {
@@ -826,7 +845,6 @@
       const m = Number(btn.dataset.month);
       const met = btn.dataset.metric;
       btn.addEventListener("click", () => selectHeatmapCell(ui, met, y, m));
-      btn.addEventListener("mouseenter", () => selectHeatmapCell(ui, met, y, m));
     });
   }
 
@@ -834,16 +852,17 @@
     const config = ui || HEATMAP_UI_PARTICIPANT;
     const section = document.getElementById(config.sectionId);
     if (!section || !model?.rows?.length) return;
+    const detailEl = document.getElementById(config.detailId);
+    if (detailEl) {
+      detailEl.innerHTML = "";
+      detailEl.classList.remove("heatmap-detail-card--open");
+    }
     config.state.cache = model;
     renderHeatmapGrid(config.totalGrid, model, "total", config);
     renderHeatmapGrid(config.avgGrid, model, "avg", config);
     renderHeatmapLegend(config.legendTotal, model.scale.total, "total", config);
     renderHeatmapLegend(config.legendAvg, model.scale.avg, "avg", config);
     renderHeatmapTables(model, config);
-    const def = model.default_selection;
-    if (def?.year && def?.month) {
-      selectHeatmapCell(config, "total", def.year, def.month);
-    }
   }
 
   function renderVolunteerAttendanceAnalytics(data) {
@@ -1314,6 +1333,7 @@
 
   function renderMonthSummary(summary, meta) {
     if (!document.getElementById("month-summary-kpi-grid")) return;
+    setText("month-summary-title", `Ten miesiąc w liczbach — ${meta.month_label}`);
     kpiGrid("month-summary-kpi-grid", [
       { label: "Edycji w tym miesiącu", value: numberFmt.format(summary.editions_count) },
       { label: "Uczestnictw", value: numberFmt.format(summary.total_participants) },

@@ -6,7 +6,7 @@
 <title id="page-title">Statystyki ogólne — raport miesiąca</title>
 <meta name="description" content="Statystyki ogólne: rok do tego miesiąca, średnia krocząca, statystyki all-time.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%85%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="../../../assets/css/style.css?v=35">
+<link rel="stylesheet" href="../../../assets/css/style.css?v=37">
 </head>
 <body data-page="historia" data-section-label="Statystyki ogólne">
 
@@ -36,6 +36,17 @@
 </div>
 
 <main id="top">
+  <section class="page-section" id="month-summary">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Wybrany miesiąc</span>
+        <h2 id="month-summary-title">Ten miesiąc w liczbach</h2>
+        <p>Podsumowanie wszystkich edycji w raportowanym miesiącu kalendarzowym.</p>
+      </div>
+      <div class="kpi-grid" id="month-summary-kpi-grid"></div>
+    </div>
+  </section>
+
   <section class="page-section" id="year-summary">
     <div class="container">
       <div class="section-head">
@@ -143,7 +154,7 @@
       <div class="section-head">
         <span class="section-kicker">Cała historia do tego miesiąca</span>
         <h2>Frekwencja miesiąc po miesiącu</h2>
-        <p>Mapy od pierwszego miesiąca lokalizacji do końca miesiąca tego raportu. Kliknij komórkę mapy lub wiersz tabeli (tabela jest domyślnie zwinięta) — szczegóły na dole.</p>
+        <p>Mapy od pierwszego miesiąca lokalizacji do końca miesiąca tego raportu. Kliknij komórkę mapy lub wiersz tabeli (tabela jest domyślnie zwinięta) — poniżej pojawią się szczegóły wybranego miesiąca.</p>
       </div>
 
       <div class="heatmap-block">
@@ -219,6 +230,6 @@
 
 <script src="../../../assets/js/vendor/chart.umd.min.js"></script>
 <script src="../../../assets/js/vendor/chartjs-plugin-annotation.min.js"></script>
-<script src="../../../assets/js/month-report.js?v=35"></script>
+<script src="../../../assets/js/month-report.js?v=37"></script>
 </body>
 </html>

@@ -626,11 +626,16 @@ section.page-section:last-of-type { border-bottom: none; }
 }
 .heatmap-legend-notes li { margin-top: 0.25rem; }
 .heatmap-detail-card {
+  display: none;
   margin-top: var(--space-5);
   padding: var(--space-4);
-  background: var(--page-plane);
+  background: var(--card-bg);
   border: 1px solid var(--card-border);
   border-radius: var(--radius-md);
+  box-shadow: var(--card-shadow);
+}
+.heatmap-detail-card.heatmap-detail-card--open {
+  display: block;
 }
 .heatmap-detail-card h3 {
   margin: 0 0 var(--space-2);
@@ -641,6 +646,21 @@ section.page-section:last-of-type { border-bottom: none; }
   grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
   gap: var(--space-2) var(--space-4);
   font-size: 0.88rem;
+}
+.heatmap-detail-item {
+  min-width: 0;
+}
+.heatmap-detail-label {
+  display: block;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.76rem;
+}
+.heatmap-detail-value {
+  display: block;
+  margin: 0.15rem 0 0;
+  font-weight: 600;
+  color: var(--text-primary);
 }
 .heatmap-detail-grid dt {
   margin: 0;
