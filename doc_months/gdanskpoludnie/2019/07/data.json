@@ -5,7 +5,7 @@
     "year": 2019,
     "month": 7,
     "month_label": "Lipiec 2019",
-    "generated_at": "2026-09-30"
+    "generated_at": "2026-12-27"
   },
   "editions": [
     {
@@ -856,7 +856,7 @@
       "rank": 21
     },
     {
-      "name": "Joanna SAWCZUK",
+      "name": "Joanna SŁUŻEWSKA",
       "editions_count": 19,
       "rank": 21
     },
@@ -1243,7 +1243,7 @@
       "rank": 45
     },
     {
-      "name": "Joanna SAWCZUK",
+      "name": "Joanna SŁUŻEWSKA",
       "editions_count": 57,
       "rank": 45
     },
@@ -1306,7 +1306,7 @@
       "rank": 7
     },
     {
-      "name": "Joanna SAWCZUK",
+      "name": "Joanna SŁUŻEWSKA",
       "editions_count": 12,
       "rank": 8
     },
@@ -1648,7 +1648,7 @@
       "rank": 17
     },
     {
-      "name": "Joanna SAWCZUK",
+      "name": "Joanna SŁUŻEWSKA",
       "editions_count": 20,
       "rank": 17
     },
@@ -2211,7 +2211,7 @@
     },
     {
       "rank": 40,
-      "name": "Joanna SAWCZUK",
+      "name": "Joanna SŁUŻEWSKA",
       "category": "VW45-49",
       "time": "24:49",
       "seconds": 1489,
@@ -3678,19 +3678,22 @@
             "place": 1,
             "name": "Ireneusz SYWANYCZ",
             "category": "VM40-44",
-            "time": "17:52"
+            "time": "17:52",
+            "date": "2019-07-06"
           },
           {
             "place": 2,
             "name": "Łukasz POMAGRUK",
             "category": "SM30-34",
-            "time": "18:29"
+            "time": "18:29",
+            "date": "2019-07-06"
           },
           {
             "place": 3,
             "name": "Piotr MAKSYMIUK",
             "category": "VM35-39",
-            "time": "18:38"
+            "time": "18:38",
+            "date": "2019-07-06"
           }
         ],
         "top_women": [
@@ -3698,19 +3701,22 @@
             "place": 1,
             "name": "Karolina Katarzyna BUCZYŃSKA",
             "category": "SW20-24",
-            "time": "22:59"
+            "time": "22:59",
+            "date": "2019-07-06"
           },
           {
             "place": 2,
             "name": "Dorota GRZEGORCZYK",
             "category": "VW40-44",
-            "time": "25:43"
+            "time": "25:43",
+            "date": "2019-07-06"
           },
           {
             "place": 3,
             "name": "Izabela GEMBROWICZ-ZAJĄCZKOWSKA",
             "category": "VW35-39",
-            "time": "25:49"
+            "time": "25:49",
+            "date": "2019-07-06"
           }
         ],
         "top_age_graded": [
@@ -3719,6 +3725,7 @@
             "name": "Henryk URTNOWSKI",
             "category": "VM80-84",
             "time": "24:57",
+            "date": "2019-07-06",
             "coefficient": 86.37
           },
           {
@@ -3726,6 +3733,7 @@
             "name": "Ireneusz SYWANYCZ",
             "category": "VM40-44",
             "time": "17:52",
+            "date": "2019-07-06",
             "coefficient": 76.96
           },
           {
@@ -3733,6 +3741,7 @@
             "name": "Tomasz KASZKUR",
             "category": "VM40-44",
             "time": "19:08",
+            "date": "2019-07-06",
             "coefficient": 72.39
           }
         ],
@@ -3746,13 +3755,15 @@
                 "place": 1,
                 "name": "Karol ŻMUDZIŃSKI",
                 "category": "JM10",
-                "time": "36:16"
+                "time": "36:16",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Krzysztof LISOWSKI",
                 "category": "JM10",
-                "time": "50:25"
+                "time": "50:25",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3765,13 +3776,15 @@
                 "place": 1,
                 "name": "Adrian POLAKOW",
                 "category": "JM11-14",
-                "time": "24:22"
+                "time": "24:22",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Cezary MARCINKIEWICZ",
                 "category": "JM11-14",
-                "time": "27:58"
+                "time": "27:58",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3784,7 +3797,8 @@
                 "place": 1,
                 "name": "Krzysztof DĄBROWSKI",
                 "category": "JM15-17",
-                "time": "25:48"
+                "time": "25:48",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3797,13 +3811,15 @@
                 "place": 1,
                 "name": "Aleksandra GLIŃSKA",
                 "category": "JW10",
-                "time": "32:45"
+                "time": "32:45",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Katarzyna Maria LISOWSKA",
                 "category": "JW10",
-                "time": "51:55"
+                "time": "51:55",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3816,19 +3832,22 @@
                 "place": 1,
                 "name": "Łukasz POMAGRUK",
                 "category": "SM30-34",
-                "time": "18:29"
+                "time": "18:29",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Waldemar KOWALSKI",
                 "category": "SM30-34",
-                "time": "18:41"
+                "time": "18:41",
+                "date": "2019-07-06"
               },
               {
                 "place": 3,
                 "name": "Adam GRZYSTEK",
                 "category": "SM30-34",
-                "time": "20:44"
+                "time": "20:44",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3841,7 +3860,8 @@
                 "place": 1,
                 "name": "Karolina Katarzyna BUCZYŃSKA",
                 "category": "SW20-24",
-                "time": "22:59"
+                "time": "22:59",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3854,13 +3874,15 @@
                 "place": 1,
                 "name": "Monika Patrycja PŁUSA",
                 "category": "SW25-29",
-                "time": "29:54"
+                "time": "29:54",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Sara SMUCZYNSKA",
                 "category": "SW25-29",
-                "time": "39:47"
+                "time": "39:47",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3873,13 +3895,15 @@
                 "place": 1,
                 "name": "Ila PO",
                 "category": "SW30-34",
-                "time": "30:34"
+                "time": "30:34",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Ewa BEJROWSKA",
                 "category": "SW30-34",
-                "time": "36:22"
+                "time": "36:22",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3892,19 +3916,22 @@
                 "place": 1,
                 "name": "Piotr MAKSYMIUK",
                 "category": "VM35-39",
-                "time": "18:38"
+                "time": "18:38",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Grzegorz GAJEWSKI",
                 "category": "VM35-39",
-                "time": "18:46"
+                "time": "18:46",
+                "date": "2019-07-06"
               },
               {
                 "place": 3,
                 "name": "Radoslaw WILOCH",
                 "category": "VM35-39",
-                "time": "19:30"
+                "time": "19:30",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3917,19 +3944,22 @@
                 "place": 1,
                 "name": "Ireneusz SYWANYCZ",
                 "category": "VM40-44",
-                "time": "17:52"
+                "time": "17:52",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Tomasz KASZKUR",
                 "category": "VM40-44",
-                "time": "19:08"
+                "time": "19:08",
+                "date": "2019-07-06"
               },
               {
                 "place": 3,
                 "name": "Damian DINO",
                 "category": "VM40-44",
-                "time": "20:01"
+                "time": "20:01",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3942,19 +3972,22 @@
                 "place": 1,
                 "name": "Krzysztof JANISZ",
                 "category": "VM45-49",
-                "time": "20:36"
+                "time": "20:36",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Wojciech GIERSZEWSKI",
                 "category": "VM45-49",
-                "time": "22:15"
+                "time": "22:15",
+                "date": "2019-07-06"
               },
               {
                 "place": 3,
                 "name": "Tomasz KWIATKOWSKI",
                 "category": "VM45-49",
-                "time": "22:50"
+                "time": "22:50",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3967,7 +4000,8 @@
                 "place": 1,
                 "name": "Zbigniew MAŁKOWSKI",
                 "category": "VM55-59",
-                "time": "27:48"
+                "time": "27:48",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3980,7 +4014,8 @@
                 "place": 1,
                 "name": "Adam DZIEKAN",
                 "category": "VM60-64",
-                "time": "26:04"
+                "time": "26:04",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -3993,13 +4028,15 @@
                 "place": 1,
                 "name": "Janusz PIECHOTA",
                 "category": "VM65-69",
-                "time": "25:01"
+                "time": "25:01",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Roman KOZLOWSKI",
                 "category": "VM65-69",
-                "time": "29:53"
+                "time": "29:53",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -4012,7 +4049,8 @@
                 "place": 1,
                 "name": "Henryk URTNOWSKI",
                 "category": "VM80-84",
-                "time": "24:57"
+                "time": "24:57",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -4025,19 +4063,22 @@
                 "place": 1,
                 "name": "Izabela GEMBROWICZ-ZAJĄCZKOWSKA",
                 "category": "VW35-39",
-                "time": "25:49"
+                "time": "25:49",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Justyna FILAS",
                 "category": "VW35-39",
-                "time": "26:02"
+                "time": "26:02",
+                "date": "2019-07-06"
               },
               {
                 "place": 3,
                 "name": "Ewelina WOLLSCHLAEGER",
                 "category": "VW35-39",
-                "time": "34:56"
+                "time": "34:56",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -4050,19 +4091,22 @@
                 "place": 1,
                 "name": "Dorota GRZEGORCZYK",
                 "category": "VW40-44",
-                "time": "25:43"
+                "time": "25:43",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Aleksandra MECHOWSKA",
                 "category": "VW40-44",
-                "time": "26:25"
+                "time": "26:25",
+                "date": "2019-07-06"
               },
               {
                 "place": 3,
                 "name": "Agnieszka SZYMBORSKA",
                 "category": "VW40-44",
-                "time": "28:07"
+                "time": "28:07",
+                "date": "2019-07-06"
               }
             ]
           },
@@ -4075,13 +4119,15 @@
                 "place": 1,
                 "name": "Tami SKORO",
                 "category": "VW45-49",
-                "time": "31:03"
+                "time": "31:03",
+                "date": "2019-07-06"
               },
               {
                 "place": 2,
                 "name": "Karolina ŻYTKOWIAK",
                 "category": "VW45-49",
-                "time": "39:47"
+                "time": "39:47",
+                "date": "2019-07-06"
               }
             ]
           }
@@ -4095,19 +4141,22 @@
             "place": 1,
             "name": "Łukasz STACHOWIAK",
             "category": "SM30-34",
-            "time": "17:33"
+            "time": "17:33",
+            "date": "2019-07-13"
           },
           {
             "place": 2,
             "name": "Marcin KLONOWSKI",
             "category": "SM30-34",
-            "time": "17:56"
+            "time": "17:56",
+            "date": "2019-07-13"
           },
           {
             "place": 3,
             "name": "Tomasz KASZKUR",
             "category": "VM40-44",
-            "time": "18:57"
+            "time": "18:57",
+            "date": "2019-07-13"
           }
         ],
         "top_women": [
@@ -4115,19 +4164,22 @@
             "place": 1,
             "name": "Katarzyna ZATORSKA",
             "category": "SW30-34",
-            "time": "21:44"
+            "time": "21:44",
+            "date": "2019-07-13"
           },
           {
             "place": 2,
             "name": "Karolina Katarzyna BUCZYŃSKA",
             "category": "SW20-24",
-            "time": "22:23"
+            "time": "22:23",
+            "date": "2019-07-13"
           },
           {
             "place": 3,
             "name": "Janina KŁOS",
             "category": "VW35-39",
-            "time": "23:51"
+            "time": "23:51",
+            "date": "2019-07-13"
           }
         ],
         "top_age_graded": [
@@ -4136,6 +4188,7 @@
             "name": "Łukasz STACHOWIAK",
             "category": "SM30-34",
             "time": "17:33",
+            "date": "2019-07-13",
             "coefficient": 73.88
           },
           {
@@ -4143,6 +4196,7 @@
             "name": "Tomasz KASZKUR",
             "category": "VM40-44",
             "time": "18:57",
+            "date": "2019-07-13",
             "coefficient": 73.09
           },
           {
@@ -4150,6 +4204,7 @@
             "name": "Marcin KLONOWSKI",
             "category": "SM30-34",
             "time": "17:56",
+            "date": "2019-07-13",
             "coefficient": 72.12
           }
         ],
@@ -4163,7 +4218,8 @@
                 "place": 1,
                 "name": "Krzysztof LISOWSKI",
                 "category": "JM10",
-                "time": "32:28"
+                "time": "32:28",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4176,7 +4232,8 @@
                 "place": 1,
                 "name": "Cezary MARCINKIEWICZ",
                 "category": "JM11-14",
-                "time": "26:30"
+                "time": "26:30",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4189,7 +4246,8 @@
                 "place": 1,
                 "name": "Katarzyna Maria LISOWSKA",
                 "category": "JW10",
-                "time": "59:52"
+                "time": "59:52",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4202,7 +4260,8 @@
                 "place": 1,
                 "name": "Emilia FALKOWSKA",
                 "category": "JW15-17",
-                "time": "24:02"
+                "time": "24:02",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4215,19 +4274,22 @@
                 "place": 1,
                 "name": "Patryk ŁOKUCIJEWSKI",
                 "category": "SM25-29",
-                "time": "19:20"
+                "time": "19:20",
+                "date": "2019-07-13"
               },
               {
                 "place": 2,
                 "name": "Emil MARCHEWKA",
                 "category": "SM25-29",
-                "time": "20:59"
+                "time": "20:59",
+                "date": "2019-07-13"
               },
               {
                 "place": 3,
                 "name": "Michał LESIAK",
                 "category": "SM25-29",
-                "time": "24:36"
+                "time": "24:36",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4240,19 +4302,22 @@
                 "place": 1,
                 "name": "Łukasz STACHOWIAK",
                 "category": "SM30-34",
-                "time": "17:33"
+                "time": "17:33",
+                "date": "2019-07-13"
               },
               {
                 "place": 2,
                 "name": "Marcin KLONOWSKI",
                 "category": "SM30-34",
-                "time": "17:56"
+                "time": "17:56",
+                "date": "2019-07-13"
               },
               {
                 "place": 3,
                 "name": "Roman WALDOWSKI",
                 "category": "SM30-34",
-                "time": "19:21"
+                "time": "19:21",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4265,7 +4330,8 @@
                 "place": 1,
                 "name": "Karolina Katarzyna BUCZYŃSKA",
                 "category": "SW20-24",
-                "time": "22:23"
+                "time": "22:23",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4278,7 +4344,8 @@
                 "place": 1,
                 "name": "Iwona FEDCZAK",
                 "category": "SW25-29",
-                "time": "29:40"
+                "time": "29:40",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4291,19 +4358,22 @@
                 "place": 1,
                 "name": "Katarzyna ZATORSKA",
                 "category": "SW30-34",
-                "time": "21:44"
+                "time": "21:44",
+                "date": "2019-07-13"
               },
               {
                 "place": 2,
                 "name": "Marta DORENDA-ZABOROWICZ",
                 "category": "SW30-34",
-                "time": "25:51"
+                "time": "25:51",
+                "date": "2019-07-13"
               },
               {
                 "place": 3,
                 "name": "Izabela LIPIŃSKA",
                 "category": "SW30-34",
-                "time": "28:45"
+                "time": "28:45",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4316,19 +4386,22 @@
                 "place": 1,
                 "name": "Michał BRANDEBURA",
                 "category": "VM35-39",
-                "time": "18:57"
+                "time": "18:57",
+                "date": "2019-07-13"
               },
               {
                 "place": 2,
                 "name": "Piotr MAKSYMIUK",
                 "category": "VM35-39",
-                "time": "19:16"
+                "time": "19:16",
+                "date": "2019-07-13"
               },
               {
                 "place": 3,
                 "name": "Grzegorz GAJEWSKI",
                 "category": "VM35-39",
-                "time": "21:35"
+                "time": "21:35",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4341,19 +4414,22 @@
                 "place": 1,
                 "name": "Tomasz KASZKUR",
                 "category": "VM40-44",
-                "time": "18:57"
+                "time": "18:57",
+                "date": "2019-07-13"
               },
               {
                 "place": 2,
                 "name": "Damian DINO",
                 "category": "VM40-44",
-                "time": "19:48"
+                "time": "19:48",
+                "date": "2019-07-13"
               },
               {
                 "place": 3,
                 "name": "Michał SIOMAK",
                 "category": "VM40-44",
-                "time": "21:59"
+                "time": "21:59",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4366,19 +4442,22 @@
                 "place": 1,
                 "name": "Stanisław SKWIOT",
                 "category": "VM45-49",
-                "time": "24:04"
+                "time": "24:04",
+                "date": "2019-07-13"
               },
               {
                 "place": 2,
                 "name": "Piotr BUBA",
                 "category": "VM45-49",
-                "time": "24:38"
+                "time": "24:38",
+                "date": "2019-07-13"
               },
               {
                 "place": 3,
                 "name": "Tomasz CZAJKOWSKI",
                 "category": "VM45-49",
-                "time": "25:27"
+                "time": "25:27",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4391,7 +4470,8 @@
                 "place": 1,
                 "name": "Leszek DULKO",
                 "category": "VM50-54",
-                "time": "24:27"
+                "time": "24:27",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4404,13 +4484,15 @@
                 "place": 1,
                 "name": "Kazimierz ZAWADZKI",
                 "category": "VM55-59",
-                "time": "22:14"
+                "time": "22:14",
+                "date": "2019-07-13"
               },
               {
                 "place": 2,
                 "name": "Zdzisław KOPEĆ",
                 "category": "VM55-59",
-                "time": "33:10"
+                "time": "33:10",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4423,19 +4505,22 @@
                 "place": 1,
                 "name": "Janina KŁOS",
                 "category": "VW35-39",
-                "time": "23:51"
+                "time": "23:51",
+                "date": "2019-07-13"
               },
               {
                 "place": 2,
                 "name": "Aleksandra DĄBKOWSKA",
                 "category": "VW35-39",
-                "time": "24:02"
+                "time": "24:02",
+                "date": "2019-07-13"
               },
               {
                 "place": 3,
                 "name": "Izabela GEMBROWICZ-ZAJĄCZKOWSKA",
                 "category": "VW35-39",
-                "time": "26:35"
+                "time": "26:35",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4448,19 +4533,22 @@
                 "place": 1,
                 "name": "Aleksandra MECHOWSKA",
                 "category": "VW40-44",
-                "time": "27:01"
+                "time": "27:01",
+                "date": "2019-07-13"
               },
               {
                 "place": 2,
                 "name": "Dorota GRZEGORCZYK",
                 "category": "VW40-44",
-                "time": "27:13"
+                "time": "27:13",
+                "date": "2019-07-13"
               },
               {
                 "place": 3,
                 "name": "Magda WYSOCKA",
                 "category": "VW40-44",
-                "time": "27:49"
+                "time": "27:49",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4473,19 +4561,22 @@
                 "place": 1,
                 "name": "Aleksandra DE VIRION",
                 "category": "VW45-49",
-                "time": "23:57"
+                "time": "23:57",
+                "date": "2019-07-13"
               },
               {
                 "place": 2,
-                "name": "Joanna SAWCZUK",
+                "name": "Joanna SŁUŻEWSKA",
                 "category": "VW45-49",
-                "time": "24:49"
+                "time": "24:49",
+                "date": "2019-07-13"
               },
               {
                 "place": 3,
                 "name": "Marzena GRABOWSKA",
                 "category": "VW45-49",
-                "time": "25:29"
+                "time": "25:29",
+                "date": "2019-07-13"
               }
             ]
           },
@@ -4498,7 +4589,8 @@
                 "place": 1,
                 "name": "Magdalena KIEDROWICZ-KOPEĆ",
                 "category": "VW50-54",
-                "time": "33:09"
+                "time": "33:09",
+                "date": "2019-07-13"
               }
             ]
           }
@@ -4512,19 +4604,22 @@
             "place": 1,
             "name": "Tomasz BAGIŃSKI",
             "category": "VM35-39",
-            "time": "17:44"
+            "time": "17:44",
+            "date": "2019-07-20"
           },
           {
             "place": 2,
             "name": "Marcin KLONOWSKI",
             "category": "SM30-34",
-            "time": "18:14"
+            "time": "18:14",
+            "date": "2019-07-20"
           },
           {
             "place": 3,
             "name": "Piotr ŁUKASZEWICZ",
             "category": "VM35-39",
-            "time": "19:15"
+            "time": "19:15",
+            "date": "2019-07-20"
           }
         ],
         "top_women": [
@@ -4532,19 +4627,22 @@
             "place": 1,
             "name": "Madeleine ARMSTRONG PLIETH",
             "category": "VW35-39",
-            "time": "21:26"
+            "time": "21:26",
+            "date": "2019-07-20"
           },
           {
             "place": 2,
             "name": "Magdalena JASZEWSKA",
             "category": "SW25-29",
-            "time": "21:29"
+            "time": "21:29",
+            "date": "2019-07-20"
           },
           {
             "place": 3,
             "name": "Małgosia USZACKA",
             "category": "VW35-39",
-            "time": "25:04"
+            "time": "25:04",
+            "date": "2019-07-20"
           }
         ],
         "top_age_graded": [
@@ -4553,6 +4651,7 @@
             "name": "Henryk URTNOWSKI",
             "category": "VM80-84",
             "time": "26:02",
+            "date": "2019-07-20",
             "coefficient": 82.78
           },
           {
@@ -4560,6 +4659,7 @@
             "name": "Tomasz BAGIŃSKI",
             "category": "VM35-39",
             "time": "17:44",
+            "date": "2019-07-20",
             "coefficient": 75.85
           },
           {
@@ -4567,6 +4667,7 @@
             "name": "Jacob ARMSTRONG PLIETH",
             "category": "VM45-49",
             "time": "19:48",
+            "date": "2019-07-20",
             "coefficient": 72.14
           }
         ],
@@ -4580,7 +4681,8 @@
                 "place": 1,
                 "name": "Aleksander KASPRZYK",
                 "category": "JM10",
-                "time": "45:01"
+                "time": "45:01",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4593,13 +4695,15 @@
                 "place": 1,
                 "name": "Cezary MARCINKIEWICZ",
                 "category": "JM11-14",
-                "time": "26:18"
+                "time": "26:18",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Kacper Piotr PORCZYK",
                 "category": "JM11-14",
-                "time": "29:54"
+                "time": "29:54",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4612,7 +4716,8 @@
                 "place": 1,
                 "name": "Dawid FIGLAK",
                 "category": "JM15-17",
-                "time": "27:46"
+                "time": "27:46",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4625,19 +4730,22 @@
                 "place": 1,
                 "name": "Lena WALENTYNOWICZ",
                 "category": "JW10",
-                "time": "31:23"
+                "time": "31:23",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Barbara DŁUGOSZ",
                 "category": "JW10",
-                "time": "47:13"
+                "time": "47:13",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Blanka KASPRZYK",
                 "category": "JW10",
-                "time": "49:33"
+                "time": "49:33",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4650,7 +4758,8 @@
                 "place": 1,
                 "name": "Klaudia NIEDBAŁA",
                 "category": "JW11-14",
-                "time": "36:14"
+                "time": "36:14",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4663,19 +4772,22 @@
                 "place": 1,
                 "name": "Patryk ŁOKUCIJEWSKI",
                 "category": "SM25-29",
-                "time": "19:26"
+                "time": "19:26",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Eryk Bartłomiej TOBIASZ",
                 "category": "SM25-29",
-                "time": "22:05"
+                "time": "22:05",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Jakub REGLIŃSKI",
                 "category": "SM25-29",
-                "time": "22:18"
+                "time": "22:18",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4688,19 +4800,22 @@
                 "place": 1,
                 "name": "Marcin KLONOWSKI",
                 "category": "SM30-34",
-                "time": "18:14"
+                "time": "18:14",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Adam GRZYSTEK",
                 "category": "SM30-34",
-                "time": "19:43"
+                "time": "19:43",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Tomasz DŁUGOSZ",
                 "category": "SM30-34",
-                "time": "22:07"
+                "time": "22:07",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4713,13 +4828,15 @@
                 "place": 1,
                 "name": "Magdalena JASZEWSKA",
                 "category": "SW25-29",
-                "time": "21:29"
+                "time": "21:29",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Iwona FEDCZAK",
                 "category": "SW25-29",
-                "time": "30:13"
+                "time": "30:13",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4732,19 +4849,22 @@
                 "place": 1,
                 "name": "Magdalena KURSZEWSKA",
                 "category": "SW30-34",
-                "time": "25:38"
+                "time": "25:38",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Agata RYŹLEWICZ",
                 "category": "SW30-34",
-                "time": "27:07"
+                "time": "27:07",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Kasia SZUTOWICZ",
                 "category": "SW30-34",
-                "time": "27:59"
+                "time": "27:59",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4757,19 +4877,22 @@
                 "place": 1,
                 "name": "Tomasz BAGIŃSKI",
                 "category": "VM35-39",
-                "time": "17:44"
+                "time": "17:44",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Piotr ŁUKASZEWICZ",
                 "category": "VM35-39",
-                "time": "19:15"
+                "time": "19:15",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Grzegorz GAJEWSKI",
                 "category": "VM35-39",
-                "time": "19:32"
+                "time": "19:32",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4782,19 +4905,22 @@
                 "place": 1,
                 "name": "Damian DINO",
                 "category": "VM40-44",
-                "time": "19:24"
+                "time": "19:24",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Tomasz KASZKUR",
                 "category": "VM40-44",
-                "time": "20:30"
+                "time": "20:30",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Dariusz HAJDUK",
                 "category": "VM40-44",
-                "time": "21:03"
+                "time": "21:03",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4807,19 +4933,22 @@
                 "place": 1,
                 "name": "Jacob ARMSTRONG PLIETH",
                 "category": "VM45-49",
-                "time": "19:48"
+                "time": "19:48",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Stanisław SKWIOT",
                 "category": "VM45-49",
-                "time": "23:08"
+                "time": "23:08",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Mariusz DĄBROWSKI",
                 "category": "VM45-49",
-                "time": "23:49"
+                "time": "23:49",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4832,19 +4961,22 @@
                 "place": 1,
                 "name": "Adam DUSZYŃSKI",
                 "category": "VM50-54",
-                "time": "21:16"
+                "time": "21:16",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Leszek DULKO",
                 "category": "VM50-54",
-                "time": "24:50"
+                "time": "24:50",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Grzegorz WIECZOREK",
                 "category": "VM50-54",
-                "time": "26:28"
+                "time": "26:28",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4857,19 +4989,22 @@
                 "place": 1,
                 "name": "Zbigniew LULIS",
                 "category": "VM55-59",
-                "time": "22:40"
+                "time": "22:40",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Zdzisław KOPEĆ",
                 "category": "VM55-59",
-                "time": "26:40"
+                "time": "26:40",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Dariusz SZYMKUN",
                 "category": "VM55-59",
-                "time": "27:33"
+                "time": "27:33",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4882,7 +5017,8 @@
                 "place": 1,
                 "name": "Henryk PUCUŁA",
                 "category": "VM60-64",
-                "time": "30:56"
+                "time": "30:56",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4895,7 +5031,8 @@
                 "place": 1,
                 "name": "Henryk URTNOWSKI",
                 "category": "VM80-84",
-                "time": "26:02"
+                "time": "26:02",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4908,19 +5045,22 @@
                 "place": 1,
                 "name": "Madeleine ARMSTRONG PLIETH",
                 "category": "VW35-39",
-                "time": "21:26"
+                "time": "21:26",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Małgosia USZACKA",
                 "category": "VW35-39",
-                "time": "25:04"
+                "time": "25:04",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Agnieszka STENCEL",
                 "category": "VW35-39",
-                "time": "29:33"
+                "time": "29:33",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4933,19 +5073,22 @@
                 "place": 1,
                 "name": "Anna BIESIADA",
                 "category": "VW40-44",
-                "time": "26:55"
+                "time": "26:55",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Dorota CHMIELOWIEC",
                 "category": "VW40-44",
-                "time": "29:32"
+                "time": "29:32",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Aneta WALENTYNOWICZ",
                 "category": "VW40-44",
-                "time": "34:03"
+                "time": "34:03",
+                "date": "2019-07-20"
               }
             ]
           },
@@ -4956,21 +5099,24 @@
             "top": [
               {
                 "place": 1,
-                "name": "Joanna SAWCZUK",
+                "name": "Joanna SŁUŻEWSKA",
                 "category": "VW45-49",
-                "time": "28:07"
+                "time": "28:07",
+                "date": "2019-07-20"
               },
               {
                 "place": 2,
                 "name": "Karolina ŻYTKOWIAK",
                 "category": "VW45-49",
-                "time": "35:24"
+                "time": "35:24",
+                "date": "2019-07-20"
               },
               {
                 "place": 3,
                 "name": "Jolanta DYMKOWSKA",
                 "category": "VW45-49",
-                "time": "59:07"
+                "time": "59:07",
+                "date": "2019-07-20"
               }
             ]
           }
@@ -4984,19 +5130,22 @@
             "place": 1,
             "name": "Przemek TRZASKA",
             "category": "SM30-34",
-            "time": "18:27"
+            "time": "18:27",
+            "date": "2019-07-27"
           },
           {
             "place": 2,
             "name": "Damian DINO",
             "category": "VM40-44",
-            "time": "18:37"
+            "time": "18:37",
+            "date": "2019-07-27"
           },
           {
             "place": 3,
             "name": "Grzegorz GAJEWSKI",
             "category": "VM35-39",
-            "time": "18:41"
+            "time": "18:41",
+            "date": "2019-07-27"
           }
         ],
         "top_women": [
@@ -5004,19 +5153,22 @@
             "place": 1,
             "name": "Natalia PIÓRKOWSKA",
             "category": "SW30-34",
-            "time": "22:50"
+            "time": "22:50",
+            "date": "2019-07-27"
           },
           {
             "place": 2,
             "name": "Aleksandra DE VIRION",
             "category": "VW45-49",
-            "time": "23:42"
+            "time": "23:42",
+            "date": "2019-07-27"
           },
           {
             "place": 3,
             "name": "Emilia FALKOWSKA",
             "category": "JW15-17",
-            "time": "23:44"
+            "time": "23:44",
+            "date": "2019-07-27"
           }
         ],
         "top_age_graded": [
@@ -5025,6 +5177,7 @@
             "name": "Damian DINO",
             "category": "VM40-44",
             "time": "18:37",
+            "date": "2019-07-27",
             "coefficient": 73.86
           },
           {
@@ -5032,6 +5185,7 @@
             "name": "Grzegorz GAJEWSKI",
             "category": "VM35-39",
             "time": "18:41",
+            "date": "2019-07-27",
             "coefficient": 71.01
           },
           {
@@ -5039,6 +5193,7 @@
             "name": "Przemek TRZASKA",
             "category": "SM30-34",
             "time": "18:27",
+            "date": "2019-07-27",
             "coefficient": 70.73
           }
         ],
@@ -5052,7 +5207,8 @@
                 "place": 1,
                 "name": "Tymon ŻYROMSKI",
                 "category": "JM10",
-                "time": "25:18"
+                "time": "25:18",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5065,7 +5221,8 @@
                 "place": 1,
                 "name": "Wojciech ŻYROMSKI",
                 "category": "JM11-14",
-                "time": "25:17"
+                "time": "25:17",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5078,7 +5235,8 @@
                 "place": 1,
                 "name": "Krzysztof DĄBROWSKI",
                 "category": "JM15-17",
-                "time": "27:21"
+                "time": "27:21",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5091,7 +5249,8 @@
                 "place": 1,
                 "name": "Lena WALENTYNOWICZ",
                 "category": "JW10",
-                "time": "31:52"
+                "time": "31:52",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5104,7 +5263,8 @@
                 "place": 1,
                 "name": "Iga ŻYROMSKA",
                 "category": "JW11-14",
-                "time": "34:52"
+                "time": "34:52",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5117,7 +5277,8 @@
                 "place": 1,
                 "name": "Emilia FALKOWSKA",
                 "category": "JW15-17",
-                "time": "23:44"
+                "time": "23:44",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5130,7 +5291,8 @@
                 "place": 1,
                 "name": "Przemysław Piotr PODLECKI",
                 "category": "SM18-19",
-                "time": "30:01"
+                "time": "30:01",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5143,7 +5305,8 @@
                 "place": 1,
                 "name": "Václav KESLER",
                 "category": "SM20-24",
-                "time": "21:48"
+                "time": "21:48",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5156,13 +5319,15 @@
                 "place": 1,
                 "name": "Patryk ŁOKUCIJEWSKI",
                 "category": "SM25-29",
-                "time": "19:29"
+                "time": "19:29",
+                "date": "2019-07-27"
               },
               {
                 "place": 2,
                 "name": "Paweł GORCZYCA",
                 "category": "SM25-29",
-                "time": "25:01"
+                "time": "25:01",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5175,19 +5340,22 @@
                 "place": 1,
                 "name": "Przemek TRZASKA",
                 "category": "SM30-34",
-                "time": "18:27"
+                "time": "18:27",
+                "date": "2019-07-27"
               },
               {
                 "place": 2,
                 "name": "Piotr BOGDAŃSKI",
                 "category": "SM30-34",
-                "time": "18:58"
+                "time": "18:58",
+                "date": "2019-07-27"
               },
               {
                 "place": 3,
                 "name": "Łukasz POMAGRUK",
                 "category": "SM30-34",
-                "time": "19:02"
+                "time": "19:02",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5200,7 +5368,8 @@
                 "place": 1,
                 "name": "Dominika MADEJ",
                 "category": "SW25-29",
-                "time": "26:35"
+                "time": "26:35",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5213,19 +5382,22 @@
                 "place": 1,
                 "name": "Natalia PIÓRKOWSKA",
                 "category": "SW30-34",
-                "time": "22:50"
+                "time": "22:50",
+                "date": "2019-07-27"
               },
               {
                 "place": 2,
                 "name": "Magdalena KURSZEWSKA",
                 "category": "SW30-34",
-                "time": "24:07"
+                "time": "24:07",
+                "date": "2019-07-27"
               },
               {
                 "place": 3,
                 "name": "Katarzyna ZATORSKA",
                 "category": "SW30-34",
-                "time": "28:06"
+                "time": "28:06",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5238,19 +5410,22 @@
                 "place": 1,
                 "name": "Grzegorz GAJEWSKI",
                 "category": "VM35-39",
-                "time": "18:41"
+                "time": "18:41",
+                "date": "2019-07-27"
               },
               {
                 "place": 2,
                 "name": "Sebastian KIERZNIKIEWICZ",
                 "category": "VM35-39",
-                "time": "20:04"
+                "time": "20:04",
+                "date": "2019-07-27"
               },
               {
                 "place": 3,
                 "name": "Kamil ŻMUDZIŃSKI",
                 "category": "VM35-39",
-                "time": "21:29"
+                "time": "21:29",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5263,19 +5438,22 @@
                 "place": 1,
                 "name": "Damian DINO",
                 "category": "VM40-44",
-                "time": "18:37"
+                "time": "18:37",
+                "date": "2019-07-27"
               },
               {
                 "place": 2,
                 "name": "Michał SIOMAK",
                 "category": "VM40-44",
-                "time": "20:56"
+                "time": "20:56",
+                "date": "2019-07-27"
               },
               {
                 "place": 3,
                 "name": "Sebastian BRZEZIŃSKI",
                 "category": "VM40-44",
-                "time": "21:36"
+                "time": "21:36",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5288,19 +5466,22 @@
                 "place": 1,
                 "name": "Wojciech GIERSZEWSKI",
                 "category": "VM45-49",
-                "time": "21:43"
+                "time": "21:43",
+                "date": "2019-07-27"
               },
               {
                 "place": 2,
                 "name": "Mariusz DĄBROWSKI",
                 "category": "VM45-49",
-                "time": "22:04"
+                "time": "22:04",
+                "date": "2019-07-27"
               },
               {
                 "place": 3,
                 "name": "Wojciech KURGAN",
                 "category": "VM45-49",
-                "time": "22:40"
+                "time": "22:40",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5313,13 +5494,15 @@
                 "place": 1,
                 "name": "Dariusz SZYMKUN",
                 "category": "VM55-59",
-                "time": "27:30"
+                "time": "27:30",
+                "date": "2019-07-27"
               },
               {
                 "place": 2,
                 "name": "Zdzisław KOPEĆ",
                 "category": "VM55-59",
-                "time": "33:04"
+                "time": "33:04",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5332,7 +5515,8 @@
                 "place": 1,
                 "name": "Zbigniew WITKOWSKI",
                 "category": "VM65-69",
-                "time": "25:30"
+                "time": "25:30",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5345,19 +5529,22 @@
                 "place": 1,
                 "name": "Adriana ŻYROMSKA",
                 "category": "VW35-39",
-                "time": "25:43"
+                "time": "25:43",
+                "date": "2019-07-27"
               },
               {
                 "place": 2,
                 "name": "Izabela GEMBROWICZ-ZAJĄCZKOWSKA",
                 "category": "VW35-39",
-                "time": "26:24"
+                "time": "26:24",
+                "date": "2019-07-27"
               },
               {
                 "place": 3,
                 "name": "Aleksandra DĄBKOWSKA",
                 "category": "VW35-39",
-                "time": "28:02"
+                "time": "28:02",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5370,19 +5557,22 @@
                 "place": 1,
                 "name": "Joanna Katarzyna SZTYBOR",
                 "category": "VW40-44",
-                "time": "24:55"
+                "time": "24:55",
+                "date": "2019-07-27"
               },
               {
                 "place": 2,
                 "name": "Aleksandra MECHOWSKA",
                 "category": "VW40-44",
-                "time": "26:53"
+                "time": "26:53",
+                "date": "2019-07-27"
               },
               {
                 "place": 3,
                 "name": "Dorota CHMIELOWIEC",
                 "category": "VW40-44",
-                "time": "27:43"
+                "time": "27:43",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5395,19 +5585,22 @@
                 "place": 1,
                 "name": "Aleksandra DE VIRION",
                 "category": "VW45-49",
-                "time": "23:42"
+                "time": "23:42",
+                "date": "2019-07-27"
               },
               {
                 "place": 2,
-                "name": "Joanna SAWCZUK",
+                "name": "Joanna SŁUŻEWSKA",
                 "category": "VW45-49",
-                "time": "26:05"
+                "time": "26:05",
+                "date": "2019-07-27"
               },
               {
                 "place": 3,
                 "name": "Sylwia ŁUDCZAK",
                 "category": "VW45-49",
-                "time": "32:11"
+                "time": "32:11",
+                "date": "2019-07-27"
               }
             ]
           },
@@ -5420,13 +5613,685 @@
                 "place": 1,
                 "name": "Magdalena KIEDROWICZ-KOPEĆ",
                 "category": "VW50-54",
-                "time": "33:03"
+                "time": "33:03",
+                "date": "2019-07-27"
               }
             ]
           }
         ]
       }
-    ]
+    ],
+    "month": {
+      "top_women": [
+        {
+          "place": 1,
+          "name": "Madeleine ARMSTRONG PLIETH",
+          "category": "VW35-39",
+          "time": "21:26",
+          "date": "2019-07-20"
+        },
+        {
+          "place": 2,
+          "name": "Magdalena JASZEWSKA",
+          "category": "SW25-29",
+          "time": "21:29",
+          "date": "2019-07-20"
+        },
+        {
+          "place": 3,
+          "name": "Katarzyna ZATORSKA",
+          "category": "SW30-34",
+          "time": "21:44",
+          "date": "2019-07-13"
+        }
+      ],
+      "top_men": [
+        {
+          "place": 1,
+          "name": "Łukasz STACHOWIAK",
+          "category": "SM30-34",
+          "time": "17:33",
+          "date": "2019-07-13"
+        },
+        {
+          "place": 2,
+          "name": "Tomasz BAGIŃSKI",
+          "category": "VM35-39",
+          "time": "17:44",
+          "date": "2019-07-20"
+        },
+        {
+          "place": 3,
+          "name": "Ireneusz SYWANYCZ",
+          "category": "VM40-44",
+          "time": "17:52",
+          "date": "2019-07-06"
+        }
+      ],
+      "top_age_graded": [
+        {
+          "place": 1,
+          "name": "Henryk URTNOWSKI",
+          "category": "VM80-84",
+          "time": "24:57",
+          "date": "2019-07-06",
+          "coefficient": 86.37
+        },
+        {
+          "place": 2,
+          "name": "Ireneusz SYWANYCZ",
+          "category": "VM40-44",
+          "time": "17:52",
+          "date": "2019-07-06",
+          "coefficient": 76.96
+        },
+        {
+          "place": 3,
+          "name": "Tomasz BAGIŃSKI",
+          "category": "VM35-39",
+          "time": "17:44",
+          "date": "2019-07-20",
+          "coefficient": 75.85
+        }
+      ],
+      "categories": [
+        {
+          "category": "JM10",
+          "gender": "M",
+          "participants_count": 4,
+          "top": [
+            {
+              "place": 1,
+              "name": "Tymon ŻYROMSKI",
+              "category": "JM10",
+              "time": "25:18",
+              "date": "2019-07-27"
+            },
+            {
+              "place": 2,
+              "name": "Krzysztof LISOWSKI",
+              "category": "JM10",
+              "time": "32:28",
+              "date": "2019-07-13"
+            },
+            {
+              "place": 3,
+              "name": "Karol ŻMUDZIŃSKI",
+              "category": "JM10",
+              "time": "36:16",
+              "date": "2019-07-06"
+            }
+          ]
+        },
+        {
+          "category": "JM11-14",
+          "gender": "M",
+          "participants_count": 4,
+          "top": [
+            {
+              "place": 1,
+              "name": "Adrian POLAKOW",
+              "category": "JM11-14",
+              "time": "24:22",
+              "date": "2019-07-06"
+            },
+            {
+              "place": 2,
+              "name": "Wojciech ŻYROMSKI",
+              "category": "JM11-14",
+              "time": "25:17",
+              "date": "2019-07-27"
+            },
+            {
+              "place": 3,
+              "name": "Cezary MARCINKIEWICZ",
+              "category": "JM11-14",
+              "time": "26:18",
+              "date": "2019-07-20"
+            }
+          ]
+        },
+        {
+          "category": "JM15-17",
+          "gender": "M",
+          "participants_count": 2,
+          "top": [
+            {
+              "place": 1,
+              "name": "Krzysztof DĄBROWSKI",
+              "category": "JM15-17",
+              "time": "25:48",
+              "date": "2019-07-06"
+            },
+            {
+              "place": 2,
+              "name": "Dawid FIGLAK",
+              "category": "JM15-17",
+              "time": "27:46",
+              "date": "2019-07-20"
+            }
+          ]
+        },
+        {
+          "category": "JW10",
+          "gender": "K",
+          "participants_count": 5,
+          "top": [
+            {
+              "place": 1,
+              "name": "Lena WALENTYNOWICZ",
+              "category": "JW10",
+              "time": "31:23",
+              "date": "2019-07-20"
+            },
+            {
+              "place": 2,
+              "name": "Aleksandra GLIŃSKA",
+              "category": "JW10",
+              "time": "32:45",
+              "date": "2019-07-06"
+            },
+            {
+              "place": 3,
+              "name": "Barbara DŁUGOSZ",
+              "category": "JW10",
+              "time": "47:13",
+              "date": "2019-07-20"
+            }
+          ]
+        },
+        {
+          "category": "JW11-14",
+          "gender": "K",
+          "participants_count": 2,
+          "top": [
+            {
+              "place": 1,
+              "name": "Iga ŻYROMSKA",
+              "category": "JW11-14",
+              "time": "34:52",
+              "date": "2019-07-27"
+            },
+            {
+              "place": 2,
+              "name": "Klaudia NIEDBAŁA",
+              "category": "JW11-14",
+              "time": "36:14",
+              "date": "2019-07-20"
+            }
+          ]
+        },
+        {
+          "category": "JW15-17",
+          "gender": "K",
+          "participants_count": 1,
+          "top": [
+            {
+              "place": 1,
+              "name": "Emilia FALKOWSKA",
+              "category": "JW15-17",
+              "time": "23:44",
+              "date": "2019-07-27"
+            }
+          ]
+        },
+        {
+          "category": "SM18-19",
+          "gender": "M",
+          "participants_count": 1,
+          "top": [
+            {
+              "place": 1,
+              "name": "Przemysław Piotr PODLECKI",
+              "category": "SM18-19",
+              "time": "30:01",
+              "date": "2019-07-27"
+            }
+          ]
+        },
+        {
+          "category": "SM20-24",
+          "gender": "M",
+          "participants_count": 1,
+          "top": [
+            {
+              "place": 1,
+              "name": "Václav KESLER",
+              "category": "SM20-24",
+              "time": "21:48",
+              "date": "2019-07-27"
+            }
+          ]
+        },
+        {
+          "category": "SM25-29",
+          "gender": "M",
+          "participants_count": 8,
+          "top": [
+            {
+              "place": 1,
+              "name": "Patryk ŁOKUCIJEWSKI",
+              "category": "SM25-29",
+              "time": "19:20",
+              "date": "2019-07-13"
+            },
+            {
+              "place": 2,
+              "name": "Emil MARCHEWKA",
+              "category": "SM25-29",
+              "time": "20:59",
+              "date": "2019-07-13"
+            },
+            {
+              "place": 3,
+              "name": "Eryk Bartłomiej TOBIASZ",
+              "category": "SM25-29",
+              "time": "22:05",
+              "date": "2019-07-20"
+            }
+          ]
+        },
+        {
+          "category": "SM30-34",
+          "gender": "M",
+          "participants_count": 25,
+          "top": [
+            {
+              "place": 1,
+              "name": "Łukasz STACHOWIAK",
+              "category": "SM30-34",
+              "time": "17:33",
+              "date": "2019-07-13"
+            },
+            {
+              "place": 2,
+              "name": "Marcin KLONOWSKI",
+              "category": "SM30-34",
+              "time": "17:56",
+              "date": "2019-07-13"
+            },
+            {
+              "place": 3,
+              "name": "Przemek TRZASKA",
+              "category": "SM30-34",
+              "time": "18:27",
+              "date": "2019-07-27"
+            }
+          ]
+        },
+        {
+          "category": "SW20-24",
+          "gender": "K",
+          "participants_count": 1,
+          "top": [
+            {
+              "place": 1,
+              "name": "Karolina Katarzyna BUCZYŃSKA",
+              "category": "SW20-24",
+              "time": "22:23",
+              "date": "2019-07-13"
+            }
+          ]
+        },
+        {
+          "category": "SW25-29",
+          "gender": "K",
+          "participants_count": 5,
+          "top": [
+            {
+              "place": 1,
+              "name": "Magdalena JASZEWSKA",
+              "category": "SW25-29",
+              "time": "21:29",
+              "date": "2019-07-20"
+            },
+            {
+              "place": 2,
+              "name": "Dominika MADEJ",
+              "category": "SW25-29",
+              "time": "26:35",
+              "date": "2019-07-27"
+            },
+            {
+              "place": 3,
+              "name": "Iwona FEDCZAK",
+              "category": "SW25-29",
+              "time": "29:40",
+              "date": "2019-07-13"
+            }
+          ]
+        },
+        {
+          "category": "SW30-34",
+          "gender": "K",
+          "participants_count": 11,
+          "top": [
+            {
+              "place": 1,
+              "name": "Katarzyna ZATORSKA",
+              "category": "SW30-34",
+              "time": "21:44",
+              "date": "2019-07-13"
+            },
+            {
+              "place": 2,
+              "name": "Natalia PIÓRKOWSKA",
+              "category": "SW30-34",
+              "time": "22:50",
+              "date": "2019-07-27"
+            },
+            {
+              "place": 3,
+              "name": "Magdalena KURSZEWSKA",
+              "category": "SW30-34",
+              "time": "24:07",
+              "date": "2019-07-27"
+            }
+          ]
+        },
+        {
+          "category": "VM35-39",
+          "gender": "M",
+          "participants_count": 32,
+          "top": [
+            {
+              "place": 1,
+              "name": "Tomasz BAGIŃSKI",
+              "category": "VM35-39",
+              "time": "17:44",
+              "date": "2019-07-20"
+            },
+            {
+              "place": 2,
+              "name": "Piotr MAKSYMIUK",
+              "category": "VM35-39",
+              "time": "18:38",
+              "date": "2019-07-06"
+            },
+            {
+              "place": 3,
+              "name": "Grzegorz GAJEWSKI",
+              "category": "VM35-39",
+              "time": "18:41",
+              "date": "2019-07-27"
+            }
+          ]
+        },
+        {
+          "category": "VM40-44",
+          "gender": "M",
+          "participants_count": 30,
+          "top": [
+            {
+              "place": 1,
+              "name": "Ireneusz SYWANYCZ",
+              "category": "VM40-44",
+              "time": "17:52",
+              "date": "2019-07-06"
+            },
+            {
+              "place": 2,
+              "name": "Damian DINO",
+              "category": "VM40-44",
+              "time": "18:37",
+              "date": "2019-07-27"
+            },
+            {
+              "place": 3,
+              "name": "Tomasz KASZKUR",
+              "category": "VM40-44",
+              "time": "18:57",
+              "date": "2019-07-13"
+            }
+          ]
+        },
+        {
+          "category": "VM45-49",
+          "gender": "M",
+          "participants_count": 19,
+          "top": [
+            {
+              "place": 1,
+              "name": "Jacob ARMSTRONG PLIETH",
+              "category": "VM45-49",
+              "time": "19:48",
+              "date": "2019-07-20"
+            },
+            {
+              "place": 2,
+              "name": "Krzysztof JANISZ",
+              "category": "VM45-49",
+              "time": "20:36",
+              "date": "2019-07-06"
+            },
+            {
+              "place": 3,
+              "name": "Wojciech GIERSZEWSKI",
+              "category": "VM45-49",
+              "time": "21:43",
+              "date": "2019-07-27"
+            }
+          ]
+        },
+        {
+          "category": "VM50-54",
+          "gender": "M",
+          "participants_count": 4,
+          "top": [
+            {
+              "place": 1,
+              "name": "Adam DUSZYŃSKI",
+              "category": "VM50-54",
+              "time": "21:16",
+              "date": "2019-07-20"
+            },
+            {
+              "place": 2,
+              "name": "Leszek DULKO",
+              "category": "VM50-54",
+              "time": "24:27",
+              "date": "2019-07-13"
+            },
+            {
+              "place": 3,
+              "name": "Grzegorz WIECZOREK",
+              "category": "VM50-54",
+              "time": "26:28",
+              "date": "2019-07-20"
+            }
+          ]
+        },
+        {
+          "category": "VM55-59",
+          "gender": "M",
+          "participants_count": 5,
+          "top": [
+            {
+              "place": 1,
+              "name": "Kazimierz ZAWADZKI",
+              "category": "VM55-59",
+              "time": "22:14",
+              "date": "2019-07-13"
+            },
+            {
+              "place": 2,
+              "name": "Zbigniew LULIS",
+              "category": "VM55-59",
+              "time": "22:40",
+              "date": "2019-07-20"
+            },
+            {
+              "place": 3,
+              "name": "Zdzisław KOPEĆ",
+              "category": "VM55-59",
+              "time": "26:40",
+              "date": "2019-07-20"
+            }
+          ]
+        },
+        {
+          "category": "VM60-64",
+          "gender": "M",
+          "participants_count": 2,
+          "top": [
+            {
+              "place": 1,
+              "name": "Adam DZIEKAN",
+              "category": "VM60-64",
+              "time": "26:04",
+              "date": "2019-07-06"
+            },
+            {
+              "place": 2,
+              "name": "Henryk PUCUŁA",
+              "category": "VM60-64",
+              "time": "30:56",
+              "date": "2019-07-20"
+            }
+          ]
+        },
+        {
+          "category": "VM65-69",
+          "gender": "M",
+          "participants_count": 3,
+          "top": [
+            {
+              "place": 1,
+              "name": "Janusz PIECHOTA",
+              "category": "VM65-69",
+              "time": "25:01",
+              "date": "2019-07-06"
+            },
+            {
+              "place": 2,
+              "name": "Zbigniew WITKOWSKI",
+              "category": "VM65-69",
+              "time": "25:30",
+              "date": "2019-07-27"
+            },
+            {
+              "place": 3,
+              "name": "Roman KOZLOWSKI",
+              "category": "VM65-69",
+              "time": "29:53",
+              "date": "2019-07-06"
+            }
+          ]
+        },
+        {
+          "category": "VM80-84",
+          "gender": "M",
+          "participants_count": 1,
+          "top": [
+            {
+              "place": 1,
+              "name": "Henryk URTNOWSKI",
+              "category": "VM80-84",
+              "time": "24:57",
+              "date": "2019-07-06"
+            }
+          ]
+        },
+        {
+          "category": "VW35-39",
+          "gender": "K",
+          "participants_count": 15,
+          "top": [
+            {
+              "place": 1,
+              "name": "Madeleine ARMSTRONG PLIETH",
+              "category": "VW35-39",
+              "time": "21:26",
+              "date": "2019-07-20"
+            },
+            {
+              "place": 2,
+              "name": "Janina KŁOS",
+              "category": "VW35-39",
+              "time": "23:51",
+              "date": "2019-07-13"
+            },
+            {
+              "place": 3,
+              "name": "Aleksandra DĄBKOWSKA",
+              "category": "VW35-39",
+              "time": "24:02",
+              "date": "2019-07-13"
+            }
+          ]
+        },
+        {
+          "category": "VW40-44",
+          "gender": "K",
+          "participants_count": 12,
+          "top": [
+            {
+              "place": 1,
+              "name": "Joanna Katarzyna SZTYBOR",
+              "category": "VW40-44",
+              "time": "24:55",
+              "date": "2019-07-27"
+            },
+            {
+              "place": 2,
+              "name": "Dorota GRZEGORCZYK",
+              "category": "VW40-44",
+              "time": "25:43",
+              "date": "2019-07-06"
+            },
+            {
+              "place": 3,
+              "name": "Aleksandra MECHOWSKA",
+              "category": "VW40-44",
+              "time": "26:25",
+              "date": "2019-07-06"
+            }
+          ]
+        },
+        {
+          "category": "VW45-49",
+          "gender": "K",
+          "participants_count": 7,
+          "top": [
+            {
+              "place": 1,
+              "name": "Aleksandra DE VIRION",
+              "category": "VW45-49",
+              "time": "23:42",
+              "date": "2019-07-27"
+            },
+            {
+              "place": 2,
+              "name": "Joanna SŁUŻEWSKA",
+              "category": "VW45-49",
+              "time": "24:49",
+              "date": "2019-07-13"
+            },
+            {
+              "place": 3,
+              "name": "Marzena GRABOWSKA",
+              "category": "VW45-49",
+              "time": "25:29",
+              "date": "2019-07-13"
+            }
+          ]
+        },
+        {
+          "category": "VW50-54",
+          "gender": "K",
+          "participants_count": 1,
+          "top": [
+            {
+              "place": 1,
+              "name": "Magdalena KIEDROWICZ-KOPEĆ",
+              "category": "VW50-54",
+              "time": "33:03",
+              "date": "2019-07-27"
+            }
+          ]
+        }
+      ]
+    }
   },
   "records": {
     "overall": {
@@ -6110,7 +6975,7 @@
         "previous": {
           "value_seconds": 1485,
           "value": "24:45",
-          "name": "Joanna SAWCZUK",
+          "name": "Joanna SŁUŻEWSKA",
           "date": "2017-07-29"
         },
         "month_best": {
@@ -8998,7 +9863,7 @@
       },
       {
         "rank": 231,
-        "name": "Joanna SAWCZUK",
+        "name": "Joanna SŁUŻEWSKA",
         "category": "VW45-49",
         "time": "24:49",
         "seconds": 1489,
@@ -20980,7 +21845,7 @@
       },
       {
         "rank": 83,
-        "name": "Joanna SAWCZUK",
+        "name": "Joanna SŁUŻEWSKA",
         "category": "VW45-49",
         "time": "24:49",
         "seconds": 1489,
@@ -26302,7 +27167,7 @@
       },
       {
         "rank": 109,
-        "name": "Joanna SAWCZUK",
+        "name": "Joanna SŁUŻEWSKA",
         "category": "VW45-49",
         "time": "24:49",
         "seconds": 1489,
@@ -31710,7 +32575,7 @@
         }
       ]
     },
-    "generated_at": "2026-09-30"
+    "generated_at": "2026-12-27"
   },
   "monthly_cumulative": [
     {
@@ -31718,6 +32583,9 @@
       "month": 7,
       "month_label": "Lipiec 2016",
       "total_participants": 246,
+      "editions_count": 1,
+      "avg_per_edition": 246.0,
+      "median_per_edition": 246.0,
       "cumulative_avg": 246.0
     },
     {
@@ -31725,6 +32593,9 @@
       "month": 8,
       "month_label": "Sierpień 2016",
       "total_participants": 370,
+      "editions_count": 4,
+      "avg_per_edition": 92.5,
+      "median_per_edition": 92.0,
       "cumulative_avg": 308.0
     },
     {
@@ -31732,6 +32603,9 @@
       "month": 9,
       "month_label": "Wrzesień 2016",
       "total_participants": 196,
+      "editions_count": 3,
+      "avg_per_edition": 65.3,
+      "median_per_edition": 69.0,
       "cumulative_avg": 270.7
     },
     {
@@ -31739,6 +32613,9 @@
       "month": 10,
       "month_label": "Październik 2016",
       "total_participants": 349,
+      "editions_count": 5,
+      "avg_per_edition": 69.8,
+      "median_per_edition": 67.0,
       "cumulative_avg": 290.2
     },
     {
@@ -31746,6 +32623,9 @@
       "month": 11,
       "month_label": "Listopad 2016",
       "total_participants": 286,
+      "editions_count": 4,
+      "avg_per_edition": 71.5,
+      "median_per_edition": 73.0,
       "cumulative_avg": 289.4
     },
     {
@@ -31753,6 +32633,9 @@
       "month": 12,
       "month_label": "Grudzień 2016",
       "total_participants": 363,
+      "editions_count": 5,
+      "avg_per_edition": 72.6,
+      "median_per_edition": 62.0,
       "cumulative_avg": 301.7
     },
     {
@@ -31760,6 +32643,9 @@
       "month": 1,
       "month_label": "Styczeń 2017",
       "total_participants": 231,
+      "editions_count": 4,
+      "avg_per_edition": 57.8,
+      "median_per_edition": 62.0,
       "cumulative_avg": 291.6
     },
     {
@@ -31767,6 +32653,9 @@
       "month": 2,
       "month_label": "Luty 2017",
       "total_participants": 267,
+      "editions_count": 4,
+      "avg_per_edition": 66.8,
+      "median_per_edition": 68.5,
       "cumulative_avg": 288.5
     },
     {
@@ -31774,6 +32663,9 @@
       "month": 3,
       "month_label": "Marzec 2017",
       "total_participants": 297,
+      "editions_count": 4,
+      "avg_per_edition": 74.2,
+      "median_per_edition": 74.5,
       "cumulative_avg": 289.4
     },
     {
@@ -31781,6 +32673,9 @@
       "month": 4,
       "month_label": "Kwiecień 2017",
       "total_participants": 298,
+      "editions_count": 5,
+      "avg_per_edition": 59.6,
+      "median_per_edition": 61.0,
       "cumulative_avg": 290.3
     },
     {
@@ -31788,6 +32683,9 @@
       "month": 5,
       "month_label": "Maj 2017",
       "total_participants": 251,
+      "editions_count": 4,
+      "avg_per_edition": 62.8,
+      "median_per_edition": 67.5,
       "cumulative_avg": 286.7
     },
     {
@@ -31795,6 +32693,9 @@
       "month": 6,
       "month_label": "Czerwiec 2017",
       "total_participants": 220,
+      "editions_count": 4,
+      "avg_per_edition": 55.0,
+      "median_per_edition": 51.5,
       "cumulative_avg": 281.2
     },
     {
@@ -31802,6 +32703,9 @@
       "month": 7,
       "month_label": "Lipiec 2017",
       "total_participants": 480,
+      "editions_count": 5,
+      "avg_per_edition": 96.0,
+      "median_per_edition": 81.0,
       "cumulative_avg": 296.5
     },
     {
@@ -31809,6 +32713,9 @@
       "month": 8,
       "month_label": "Sierpień 2017",
       "total_participants": 266,
+      "editions_count": 4,
+      "avg_per_edition": 66.5,
+      "median_per_edition": 64.0,
       "cumulative_avg": 294.3
     },
     {
@@ -31816,6 +32723,9 @@
       "month": 9,
       "month_label": "Wrzesień 2017",
       "total_participants": 304,
+      "editions_count": 5,
+      "avg_per_edition": 60.8,
+      "median_per_edition": 63.0,
       "cumulative_avg": 294.9
     },
     {
@@ -31823,6 +32733,9 @@
       "month": 10,
       "month_label": "Październik 2017",
       "total_participants": 274,
+      "editions_count": 4,
+      "avg_per_edition": 68.5,
+      "median_per_edition": 65.0,
       "cumulative_avg": 293.6
     },
     {
@@ -31830,6 +32743,9 @@
       "month": 11,
       "month_label": "Listopad 2017",
       "total_participants": 239,
+      "editions_count": 4,
+      "avg_per_edition": 59.8,
+      "median_per_edition": 65.5,
       "cumulative_avg": 290.4
     },
     {
@@ -31837,6 +32753,9 @@
       "month": 12,
       "month_label": "Grudzień 2017",
       "total_participants": 435,
+      "editions_count": 6,
+      "avg_per_edition": 72.5,
+      "median_per_edition": 72.0,
       "cumulative_avg": 298.4
     },
     {
@@ -31844,6 +32763,9 @@
       "month": 1,
       "month_label": "Styczeń 2018",
       "total_participants": 322,
+      "editions_count": 5,
+      "avg_per_edition": 64.4,
+      "median_per_edition": 60.0,
       "cumulative_avg": 299.7
     },
     {
@@ -31851,6 +32773,9 @@
       "month": 2,
       "month_label": "Luty 2018",
       "total_participants": 247,
+      "editions_count": 4,
+      "avg_per_edition": 61.8,
+      "median_per_edition": 61.5,
       "cumulative_avg": 297.1
     },
     {
@@ -31858,6 +32783,9 @@
       "month": 3,
       "month_label": "Marzec 2018",
       "total_participants": 270,
+      "editions_count": 5,
+      "avg_per_edition": 54.0,
+      "median_per_edition": 51.0,
       "cumulative_avg": 295.8
     },
     {
@@ -31865,6 +32793,9 @@
       "month": 4,
       "month_label": "Kwiecień 2018",
       "total_participants": 285,
+      "editions_count": 4,
+      "avg_per_edition": 71.2,
+      "median_per_edition": 71.5,
       "cumulative_avg": 295.3
     },
     {
@@ -31872,6 +32803,9 @@
       "month": 5,
       "month_label": "Maj 2018",
       "total_participants": 237,
+      "editions_count": 4,
+      "avg_per_edition": 59.2,
+      "median_per_edition": 60.5,
       "cumulative_avg": 292.7
     },
     {
@@ -31879,6 +32813,9 @@
       "month": 6,
       "month_label": "Czerwiec 2018",
       "total_participants": 345,
+      "editions_count": 5,
+      "avg_per_edition": 69.0,
+      "median_per_edition": 68.0,
       "cumulative_avg": 294.9
     },
     {
@@ -31886,6 +32823,9 @@
       "month": 7,
       "month_label": "Lipiec 2018",
       "total_participants": 286,
+      "editions_count": 4,
+      "avg_per_edition": 71.5,
+      "median_per_edition": 70.0,
       "cumulative_avg": 294.6
     },
     {
@@ -31893,6 +32833,9 @@
       "month": 8,
       "month_label": "Sierpień 2018",
       "total_participants": 294,
+      "editions_count": 4,
+      "avg_per_edition": 73.5,
+      "median_per_edition": 73.5,
       "cumulative_avg": 294.5
     },
     {
@@ -31900,6 +32843,9 @@
       "month": 9,
       "month_label": "Wrzesień 2018",
       "total_participants": 368,
+      "editions_count": 5,
+      "avg_per_edition": 73.6,
+      "median_per_edition": 72.0,
       "cumulative_avg": 297.3
     },
     {
@@ -31907,6 +32853,9 @@
       "month": 10,
       "month_label": "Październik 2018",
       "total_participants": 250,
+      "editions_count": 4,
+      "avg_per_edition": 62.5,
+      "median_per_edition": 60.5,
       "cumulative_avg": 295.6
     },
     {
@@ -31914,6 +32863,9 @@
       "month": 11,
       "month_label": "Listopad 2018",
       "total_participants": 287,
+      "editions_count": 4,
+      "avg_per_edition": 71.8,
+      "median_per_edition": 74.5,
       "cumulative_avg": 295.3
     },
     {
@@ -31921,6 +32873,9 @@
       "month": 12,
       "month_label": "Grudzień 2018",
       "total_participants": 405,
+      "editions_count": 6,
+      "avg_per_edition": 67.5,
+      "median_per_edition": 67.5,
       "cumulative_avg": 298.9
     },
     {
@@ -31928,6 +32883,9 @@
       "month": 1,
       "month_label": "Styczeń 2019",
       "total_participants": 356,
+      "editions_count": 4,
+      "avg_per_edition": 89.0,
+      "median_per_edition": 89.0,
       "cumulative_avg": 300.8
     },
     {
@@ -31935,6 +32893,9 @@
       "month": 2,
       "month_label": "Luty 2019",
       "total_participants": 280,
+      "editions_count": 4,
+      "avg_per_edition": 70.0,
+      "median_per_edition": 70.0,
       "cumulative_avg": 300.1
     },
     {
@@ -31942,6 +32903,9 @@
       "month": 3,
       "month_label": "Marzec 2019",
       "total_participants": 455,
+      "editions_count": 5,
+      "avg_per_edition": 91.0,
+      "median_per_edition": 96.0,
       "cumulative_avg": 304.8
     },
     {
@@ -31949,6 +32913,9 @@
       "month": 4,
       "month_label": "Kwiecień 2019",
       "total_participants": 339,
+      "editions_count": 4,
+      "avg_per_edition": 84.8,
+      "median_per_edition": 88.5,
       "cumulative_avg": 305.8
     },
     {
@@ -31956,6 +32923,9 @@
       "month": 5,
       "month_label": "Maj 2019",
       "total_participants": 300,
+      "editions_count": 4,
+      "avg_per_edition": 75.0,
+      "median_per_edition": 74.0,
       "cumulative_avg": 305.7
     },
     {
@@ -31963,6 +32933,9 @@
       "month": 6,
       "month_label": "Czerwiec 2019",
       "total_participants": 338,
+      "editions_count": 5,
+      "avg_per_edition": 67.6,
+      "median_per_edition": 73.0,
       "cumulative_avg": 306.6
     },
     {
@@ -31970,7 +32943,2564 @@
       "month": 7,
       "month_label": "Lipiec 2019",
       "total_participants": 350,
+      "editions_count": 4,
+      "avg_per_edition": 87.5,
+      "median_per_edition": 87.5,
       "cumulative_avg": 307.7
+    }
+  ],
+  "attendance_heatmaps": {
+    "report_year": 2019,
+    "report_month": 7,
+    "month_labels_short": [
+      "sty",
+      "lut",
+      "mar",
+      "kwi",
+      "maj",
+      "cze",
+      "lip",
+      "sie",
+      "wrz",
+      "paź",
+      "lis",
+      "gru"
+    ],
+    "rows": [
+      {
+        "year": 2019,
+        "cells": [
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 1,
+            "month_label": "Styczeń 2019",
+            "total_participants": 356,
+            "editions_count": 4,
+            "avg_per_edition": 89.0,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 356,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 89.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 8,
+            "rank_total_of": 37,
+            "rank_avg": 5,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 10.6,
+            "yoy_avg_pct": 38.2
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 2,
+            "month_label": "Luty 2019",
+            "total_participants": 280,
+            "editions_count": 4,
+            "avg_per_edition": 70.0,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 280,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 70.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 23,
+            "rank_total_of": 37,
+            "rank_avg": 17,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 13.4,
+            "yoy_avg_pct": 13.3
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 3,
+            "month_label": "Marzec 2019",
+            "total_participants": 455,
+            "editions_count": 5,
+            "avg_per_edition": 91.0,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 455,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 91.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 2,
+            "rank_total_of": 37,
+            "rank_avg": 4,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 68.5,
+            "yoy_avg_pct": 68.5
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 4,
+            "month_label": "Kwiecień 2019",
+            "total_participants": 339,
+            "editions_count": 4,
+            "avg_per_edition": 84.8,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 339,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 84.8,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 12,
+            "rank_total_of": 37,
+            "rank_avg": 7,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 18.9,
+            "yoy_avg_pct": 19.1
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 5,
+            "month_label": "Maj 2019",
+            "total_participants": 300,
+            "editions_count": 4,
+            "avg_per_edition": 75.0,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 300,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 75.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 16,
+            "rank_total_of": 37,
+            "rank_avg": 8,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 26.6,
+            "yoy_avg_pct": 26.7
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 6,
+            "month_label": "Czerwiec 2019",
+            "total_participants": 338,
+            "editions_count": 5,
+            "avg_per_edition": 67.6,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 345,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 69.0,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 13,
+            "rank_total_of": 37,
+            "rank_avg": 21,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -2.0,
+            "yoy_avg_pct": -2.0
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 7,
+            "month_label": "Lipiec 2019",
+            "total_participants": 350,
+            "editions_count": 4,
+            "avg_per_edition": 87.5,
+            "is_report_month": true,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 480,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 246.0,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 9,
+            "rank_total_of": 37,
+            "rank_avg": 6,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 22.4,
+            "yoy_avg_pct": 22.4
+          },
+          {
+            "state": "future"
+          },
+          {
+            "state": "future"
+          },
+          {
+            "state": "future"
+          },
+          {
+            "state": "future"
+          },
+          {
+            "state": "future"
+          }
+        ]
+      },
+      {
+        "year": 2018,
+        "cells": [
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 1,
+            "month_label": "Styczeń 2018",
+            "total_participants": 322,
+            "editions_count": 5,
+            "avg_per_edition": 64.4,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 356,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 89.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 14,
+            "rank_total_of": 37,
+            "rank_avg": 26,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 39.4,
+            "yoy_avg_pct": 11.4
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 2,
+            "month_label": "Luty 2018",
+            "total_participants": 247,
+            "editions_count": 4,
+            "avg_per_edition": 61.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 280,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 70.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 30,
+            "rank_total_of": 37,
+            "rank_avg": 29,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -7.5,
+            "yoy_avg_pct": -7.5
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 3,
+            "month_label": "Marzec 2018",
+            "total_participants": 270,
+            "editions_count": 5,
+            "avg_per_edition": 54.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 455,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 91.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 25,
+            "rank_total_of": 37,
+            "rank_avg": 36,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -9.1,
+            "yoy_avg_pct": -27.2
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 4,
+            "month_label": "Kwiecień 2018",
+            "total_participants": 285,
+            "editions_count": 4,
+            "avg_per_edition": 71.2,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 339,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 84.8,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 22,
+            "rank_total_of": 37,
+            "rank_avg": 16,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -4.4,
+            "yoy_avg_pct": 19.5
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 5,
+            "month_label": "Maj 2018",
+            "total_participants": 237,
+            "editions_count": 4,
+            "avg_per_edition": 59.2,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 300,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 75.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 33,
+            "rank_total_of": 37,
+            "rank_avg": 33,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -5.6,
+            "yoy_avg_pct": -5.7
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 6,
+            "month_label": "Czerwiec 2018",
+            "total_participants": 345,
+            "editions_count": 5,
+            "avg_per_edition": 69.0,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 345,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 69.0,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 11,
+            "rank_total_of": 37,
+            "rank_avg": 19,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 56.8,
+            "yoy_avg_pct": 25.5
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 7,
+            "month_label": "Lipiec 2018",
+            "total_participants": 286,
+            "editions_count": 4,
+            "avg_per_edition": 71.5,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 480,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 246.0,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 21,
+            "rank_total_of": 37,
+            "rank_avg": 15,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -40.4,
+            "yoy_avg_pct": -25.5
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 8,
+            "month_label": "Sierpień 2018",
+            "total_participants": 294,
+            "editions_count": 4,
+            "avg_per_edition": 73.5,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 370,
+            "column_best_total_years": [
+              2016
+            ],
+            "column_best_avg": 92.5,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 19,
+            "rank_total_of": 37,
+            "rank_avg": 11,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 10.5,
+            "yoy_avg_pct": 10.5
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 9,
+            "month_label": "Wrzesień 2018",
+            "total_participants": 368,
+            "editions_count": 5,
+            "avg_per_edition": 73.6,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 368,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 73.6,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 6,
+            "rank_total_of": 37,
+            "rank_avg": 10,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 21.1,
+            "yoy_avg_pct": 21.1
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 10,
+            "month_label": "Październik 2018",
+            "total_participants": 250,
+            "editions_count": 4,
+            "avg_per_edition": 62.5,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 349,
+            "column_best_total_years": [
+              2016
+            ],
+            "column_best_avg": 69.8,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 29,
+            "rank_total_of": 37,
+            "rank_avg": 28,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -8.8,
+            "yoy_avg_pct": -8.8
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 11,
+            "month_label": "Listopad 2018",
+            "total_participants": 287,
+            "editions_count": 4,
+            "avg_per_edition": 71.8,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 287,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 71.8,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 20,
+            "rank_total_of": 37,
+            "rank_avg": 14,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 20.1,
+            "yoy_avg_pct": 20.1
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 12,
+            "month_label": "Grudzień 2018",
+            "total_participants": 405,
+            "editions_count": 6,
+            "avg_per_edition": 67.5,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 435,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 72.6,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 4,
+            "rank_total_of": 37,
+            "rank_avg": 22,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -6.9,
+            "yoy_avg_pct": -6.9
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "cells": [
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 1,
+            "month_label": "Styczeń 2017",
+            "total_participants": 231,
+            "editions_count": 4,
+            "avg_per_edition": 57.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 356,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 89.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 34,
+            "rank_total_of": 37,
+            "rank_avg": 34,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 2,
+            "month_label": "Luty 2017",
+            "total_participants": 267,
+            "editions_count": 4,
+            "avg_per_edition": 66.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 280,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 70.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 26,
+            "rank_total_of": 37,
+            "rank_avg": 23,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 3,
+            "month_label": "Marzec 2017",
+            "total_participants": 297,
+            "editions_count": 4,
+            "avg_per_edition": 74.2,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 455,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 91.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 18,
+            "rank_total_of": 37,
+            "rank_avg": 9,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 4,
+            "month_label": "Kwiecień 2017",
+            "total_participants": 298,
+            "editions_count": 5,
+            "avg_per_edition": 59.6,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 339,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 84.8,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 17,
+            "rank_total_of": 37,
+            "rank_avg": 32,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 5,
+            "month_label": "Maj 2017",
+            "total_participants": 251,
+            "editions_count": 4,
+            "avg_per_edition": 62.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 300,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 75.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 28,
+            "rank_total_of": 37,
+            "rank_avg": 27,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 6,
+            "month_label": "Czerwiec 2017",
+            "total_participants": 220,
+            "editions_count": 4,
+            "avg_per_edition": 55.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 345,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 69.0,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 35,
+            "rank_total_of": 37,
+            "rank_avg": 35,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 7,
+            "month_label": "Lipiec 2017",
+            "total_participants": 480,
+            "editions_count": 5,
+            "avg_per_edition": 96.0,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": false,
+            "column_best_total": 480,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 246.0,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 1,
+            "rank_total_of": 37,
+            "rank_avg": 2,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 95.1,
+            "yoy_avg_pct": -61.0
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 8,
+            "month_label": "Sierpień 2017",
+            "total_participants": 266,
+            "editions_count": 4,
+            "avg_per_edition": 66.5,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 370,
+            "column_best_total_years": [
+              2016
+            ],
+            "column_best_avg": 92.5,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 27,
+            "rank_total_of": 37,
+            "rank_avg": 24,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -28.1,
+            "yoy_avg_pct": -28.1
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 9,
+            "month_label": "Wrzesień 2017",
+            "total_participants": 304,
+            "editions_count": 5,
+            "avg_per_edition": 60.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 368,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 73.6,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 15,
+            "rank_total_of": 37,
+            "rank_avg": 30,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 55.1,
+            "yoy_avg_pct": -6.9
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 10,
+            "month_label": "Październik 2017",
+            "total_participants": 274,
+            "editions_count": 4,
+            "avg_per_edition": 68.5,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 349,
+            "column_best_total_years": [
+              2016
+            ],
+            "column_best_avg": 69.8,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 24,
+            "rank_total_of": 37,
+            "rank_avg": 20,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -21.5,
+            "yoy_avg_pct": -1.9
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 11,
+            "month_label": "Listopad 2017",
+            "total_participants": 239,
+            "editions_count": 4,
+            "avg_per_edition": 59.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 287,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 71.8,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 32,
+            "rank_total_of": 37,
+            "rank_avg": 31,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -16.4,
+            "yoy_avg_pct": -16.4
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 12,
+            "month_label": "Grudzień 2017",
+            "total_participants": 435,
+            "editions_count": 6,
+            "avg_per_edition": 72.5,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": false,
+            "column_best_total": 435,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 72.6,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 3,
+            "rank_total_of": 37,
+            "rank_avg": 13,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 19.8,
+            "yoy_avg_pct": -0.1
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "cells": [
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 7,
+            "month_label": "Lipiec 2016",
+            "total_participants": 246,
+            "editions_count": 1,
+            "avg_per_edition": 246.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": true,
+            "column_best_total": 480,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 246.0,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 31,
+            "rank_total_of": 37,
+            "rank_avg": 1,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 8,
+            "month_label": "Sierpień 2016",
+            "total_participants": 370,
+            "editions_count": 4,
+            "avg_per_edition": 92.5,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 370,
+            "column_best_total_years": [
+              2016
+            ],
+            "column_best_avg": 92.5,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 5,
+            "rank_total_of": 37,
+            "rank_avg": 3,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 9,
+            "month_label": "Wrzesień 2016",
+            "total_participants": 196,
+            "editions_count": 3,
+            "avg_per_edition": 65.3,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 368,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 73.6,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 36,
+            "rank_total_of": 37,
+            "rank_avg": 25,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 10,
+            "month_label": "Październik 2016",
+            "total_participants": 349,
+            "editions_count": 5,
+            "avg_per_edition": 69.8,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 349,
+            "column_best_total_years": [
+              2016
+            ],
+            "column_best_avg": 69.8,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 10,
+            "rank_total_of": 37,
+            "rank_avg": 18,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 11,
+            "month_label": "Listopad 2016",
+            "total_participants": 286,
+            "editions_count": 4,
+            "avg_per_edition": 71.5,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 287,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 71.8,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 21,
+            "rank_total_of": 37,
+            "rank_avg": 15,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 12,
+            "month_label": "Grudzień 2016",
+            "total_participants": 363,
+            "editions_count": 5,
+            "avg_per_edition": 72.6,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": true,
+            "column_best_total": 435,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 72.6,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 7,
+            "rank_total_of": 37,
+            "rank_avg": 12,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          }
+        ]
+      }
+    ],
+    "scale": {
+      "total": {
+        "min": 196,
+        "max": 480
+      },
+      "avg": {
+        "min": 54.0,
+        "max": 246.0
+      }
+    },
+    "default_selection": {
+      "year": 2019,
+      "month": 7
+    }
+  },
+  "yearly_attendance": [
+    {
+      "year": 2016,
+      "month_label": "Rok 2016",
+      "total_participants": 1810,
+      "editions_count": 22,
+      "avg_per_edition": 82.3,
+      "median_per_edition": 71.0,
+      "yoy_total_pct": null,
+      "yoy_avg_pct": null
+    },
+    {
+      "year": 2017,
+      "month_label": "Rok 2017",
+      "total_participants": 3562,
+      "editions_count": 53,
+      "avg_per_edition": 67.2,
+      "median_per_edition": 68.0,
+      "yoy_total_pct": 96.8,
+      "yoy_avg_pct": -18.3
+    },
+    {
+      "year": 2018,
+      "month_label": "Rok 2018",
+      "total_participants": 3596,
+      "editions_count": 54,
+      "avg_per_edition": 66.6,
+      "median_per_edition": 66.0,
+      "yoy_total_pct": 1.0,
+      "yoy_avg_pct": -0.9
+    },
+    {
+      "year": 2019,
+      "month_label": "Rok 2019",
+      "total_participants": 2418,
+      "editions_count": 30,
+      "avg_per_edition": 80.6,
+      "median_per_edition": 80.5,
+      "yoy_total_pct": -32.8,
+      "yoy_avg_pct": 21.0
+    }
+  ],
+  "volunteer_monthly_cumulative": [
+    {
+      "year": 2016,
+      "month": 7,
+      "month_label": "Lipiec 2016",
+      "total_participants": 13,
+      "editions_count": 1,
+      "avg_per_edition": 13.0,
+      "median_per_edition": 13.0,
+      "cumulative_avg": 13.0
+    },
+    {
+      "year": 2016,
+      "month": 8,
+      "month_label": "Sierpień 2016",
+      "total_participants": 29,
+      "editions_count": 4,
+      "avg_per_edition": 7.2,
+      "median_per_edition": 7.0,
+      "cumulative_avg": 21.0
+    },
+    {
+      "year": 2016,
+      "month": 9,
+      "month_label": "Wrzesień 2016",
+      "total_participants": 16,
+      "editions_count": 3,
+      "avg_per_edition": 5.3,
+      "median_per_edition": 5.0,
+      "cumulative_avg": 19.3
+    },
+    {
+      "year": 2016,
+      "month": 10,
+      "month_label": "Październik 2016",
+      "total_participants": 31,
+      "editions_count": 5,
+      "avg_per_edition": 6.2,
+      "median_per_edition": 6.0,
+      "cumulative_avg": 22.2
+    },
+    {
+      "year": 2016,
+      "month": 11,
+      "month_label": "Listopad 2016",
+      "total_participants": 24,
+      "editions_count": 4,
+      "avg_per_edition": 6.0,
+      "median_per_edition": 5.5,
+      "cumulative_avg": 22.6
+    },
+    {
+      "year": 2016,
+      "month": 12,
+      "month_label": "Grudzień 2016",
+      "total_participants": 24,
+      "editions_count": 5,
+      "avg_per_edition": 4.8,
+      "median_per_edition": 5.0,
+      "cumulative_avg": 22.8
+    },
+    {
+      "year": 2017,
+      "month": 1,
+      "month_label": "Styczeń 2017",
+      "total_participants": 31,
+      "editions_count": 4,
+      "avg_per_edition": 7.8,
+      "median_per_edition": 7.5,
+      "cumulative_avg": 24.0
+    },
+    {
+      "year": 2017,
+      "month": 2,
+      "month_label": "Luty 2017",
+      "total_participants": 24,
+      "editions_count": 4,
+      "avg_per_edition": 6.0,
+      "median_per_edition": 6.0,
+      "cumulative_avg": 24.0
+    },
+    {
+      "year": 2017,
+      "month": 3,
+      "month_label": "Marzec 2017",
+      "total_participants": 24,
+      "editions_count": 4,
+      "avg_per_edition": 6.0,
+      "median_per_edition": 5.0,
+      "cumulative_avg": 24.0
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "month_label": "Kwiecień 2017",
+      "total_participants": 25,
+      "editions_count": 5,
+      "avg_per_edition": 5.0,
+      "median_per_edition": 5.0,
+      "cumulative_avg": 24.1
+    },
+    {
+      "year": 2017,
+      "month": 5,
+      "month_label": "Maj 2017",
+      "total_participants": 28,
+      "editions_count": 4,
+      "avg_per_edition": 7.0,
+      "median_per_edition": 6.5,
+      "cumulative_avg": 24.5
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "month_label": "Czerwiec 2017",
+      "total_participants": 34,
+      "editions_count": 4,
+      "avg_per_edition": 8.5,
+      "median_per_edition": 6.5,
+      "cumulative_avg": 25.2
+    },
+    {
+      "year": 2017,
+      "month": 7,
+      "month_label": "Lipiec 2017",
+      "total_participants": 46,
+      "editions_count": 5,
+      "avg_per_edition": 9.2,
+      "median_per_edition": 8.0,
+      "cumulative_avg": 26.8
+    },
+    {
+      "year": 2017,
+      "month": 8,
+      "month_label": "Sierpień 2017",
+      "total_participants": 23,
+      "editions_count": 4,
+      "avg_per_edition": 5.8,
+      "median_per_edition": 5.5,
+      "cumulative_avg": 26.6
+    },
+    {
+      "year": 2017,
+      "month": 9,
+      "month_label": "Wrzesień 2017",
+      "total_participants": 29,
+      "editions_count": 5,
+      "avg_per_edition": 5.8,
+      "median_per_edition": 4.0,
+      "cumulative_avg": 26.7
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "month_label": "Październik 2017",
+      "total_participants": 48,
+      "editions_count": 4,
+      "avg_per_edition": 12.0,
+      "median_per_edition": 12.0,
+      "cumulative_avg": 28.1
+    },
+    {
+      "year": 2017,
+      "month": 11,
+      "month_label": "Listopad 2017",
+      "total_participants": 59,
+      "editions_count": 4,
+      "avg_per_edition": 14.8,
+      "median_per_edition": 15.0,
+      "cumulative_avg": 29.9
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "month_label": "Grudzień 2017",
+      "total_participants": 56,
+      "editions_count": 6,
+      "avg_per_edition": 9.3,
+      "median_per_edition": 9.0,
+      "cumulative_avg": 31.3
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "month_label": "Styczeń 2018",
+      "total_participants": 31,
+      "editions_count": 5,
+      "avg_per_edition": 6.2,
+      "median_per_edition": 5.0,
+      "cumulative_avg": 31.3
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "month_label": "Luty 2018",
+      "total_participants": 31,
+      "editions_count": 4,
+      "avg_per_edition": 7.8,
+      "median_per_edition": 7.5,
+      "cumulative_avg": 31.3
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "month_label": "Marzec 2018",
+      "total_participants": 37,
+      "editions_count": 5,
+      "avg_per_edition": 7.4,
+      "median_per_edition": 6.0,
+      "cumulative_avg": 31.6
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "month_label": "Kwiecień 2018",
+      "total_participants": 32,
+      "editions_count": 4,
+      "avg_per_edition": 8.0,
+      "median_per_edition": 8.0,
+      "cumulative_avg": 31.6
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "month_label": "Maj 2018",
+      "total_participants": 31,
+      "editions_count": 4,
+      "avg_per_edition": 7.8,
+      "median_per_edition": 8.0,
+      "cumulative_avg": 31.6
+    },
+    {
+      "year": 2018,
+      "month": 6,
+      "month_label": "Czerwiec 2018",
+      "total_participants": 57,
+      "editions_count": 5,
+      "avg_per_edition": 11.4,
+      "median_per_edition": 13.0,
+      "cumulative_avg": 32.6
+    },
+    {
+      "year": 2018,
+      "month": 7,
+      "month_label": "Lipiec 2018",
+      "total_participants": 31,
+      "editions_count": 4,
+      "avg_per_edition": 7.8,
+      "median_per_edition": 8.0,
+      "cumulative_avg": 32.6
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "month_label": "Sierpień 2018",
+      "total_participants": 28,
+      "editions_count": 4,
+      "avg_per_edition": 7.0,
+      "median_per_edition": 7.0,
+      "cumulative_avg": 32.4
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "month_label": "Wrzesień 2018",
+      "total_participants": 36,
+      "editions_count": 5,
+      "avg_per_edition": 7.2,
+      "median_per_edition": 8.0,
+      "cumulative_avg": 32.5
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "month_label": "Październik 2018",
+      "total_participants": 46,
+      "editions_count": 4,
+      "avg_per_edition": 11.5,
+      "median_per_edition": 8.5,
+      "cumulative_avg": 33.0
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "month_label": "Listopad 2018",
+      "total_participants": 55,
+      "editions_count": 4,
+      "avg_per_edition": 13.8,
+      "median_per_edition": 13.5,
+      "cumulative_avg": 33.8
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "month_label": "Grudzień 2018",
+      "total_participants": 67,
+      "editions_count": 6,
+      "avg_per_edition": 11.2,
+      "median_per_edition": 10.5,
+      "cumulative_avg": 34.9
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "month_label": "Styczeń 2019",
+      "total_participants": 50,
+      "editions_count": 4,
+      "avg_per_edition": 12.5,
+      "median_per_edition": 12.5,
+      "cumulative_avg": 35.4
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "month_label": "Luty 2019",
+      "total_participants": 32,
+      "editions_count": 4,
+      "avg_per_edition": 8.0,
+      "median_per_edition": 7.0,
+      "cumulative_avg": 35.2
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "month_label": "Marzec 2019",
+      "total_participants": 55,
+      "editions_count": 5,
+      "avg_per_edition": 11.0,
+      "median_per_edition": 11.0,
+      "cumulative_avg": 35.8
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "month_label": "Kwiecień 2019",
+      "total_participants": 49,
+      "editions_count": 4,
+      "avg_per_edition": 12.2,
+      "median_per_edition": 13.0,
+      "cumulative_avg": 36.2
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "month_label": "Maj 2019",
+      "total_participants": 34,
+      "editions_count": 4,
+      "avg_per_edition": 8.5,
+      "median_per_edition": 8.0,
+      "cumulative_avg": 36.2
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "month_label": "Czerwiec 2019",
+      "total_participants": 29,
+      "editions_count": 5,
+      "avg_per_edition": 5.8,
+      "median_per_edition": 5.0,
+      "cumulative_avg": 36.0
+    },
+    {
+      "year": 2019,
+      "month": 7,
+      "month_label": "Lipiec 2019",
+      "total_participants": 36,
+      "editions_count": 4,
+      "avg_per_edition": 9.0,
+      "median_per_edition": 8.5,
+      "cumulative_avg": 36.0
+    }
+  ],
+  "volunteer_attendance_heatmaps": {
+    "report_year": 2019,
+    "report_month": 7,
+    "month_labels_short": [
+      "sty",
+      "lut",
+      "mar",
+      "kwi",
+      "maj",
+      "cze",
+      "lip",
+      "sie",
+      "wrz",
+      "paź",
+      "lis",
+      "gru"
+    ],
+    "rows": [
+      {
+        "year": 2019,
+        "cells": [
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 1,
+            "month_label": "Styczeń 2019",
+            "total_participants": 50,
+            "editions_count": 4,
+            "avg_per_edition": 12.5,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 50,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 12.5,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 6,
+            "rank_total_of": 37,
+            "rank_avg": 4,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 61.3,
+            "yoy_avg_pct": 101.6
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 2,
+            "month_label": "Luty 2019",
+            "total_participants": 32,
+            "editions_count": 4,
+            "avg_per_edition": 8.0,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 32,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 8.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 13,
+            "rank_total_of": 37,
+            "rank_avg": 15,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 3.2,
+            "yoy_avg_pct": 2.6
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 3,
+            "month_label": "Marzec 2019",
+            "total_participants": 55,
+            "editions_count": 5,
+            "avg_per_edition": 11.0,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 55,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 11.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 5,
+            "rank_total_of": 37,
+            "rank_avg": 10,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 48.6,
+            "yoy_avg_pct": 48.6
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 4,
+            "month_label": "Kwiecień 2019",
+            "total_participants": 49,
+            "editions_count": 4,
+            "avg_per_edition": 12.2,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 49,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 12.2,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 7,
+            "rank_total_of": 37,
+            "rank_avg": 5,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 53.1,
+            "yoy_avg_pct": 52.5
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 5,
+            "month_label": "Maj 2019",
+            "total_participants": 34,
+            "editions_count": 4,
+            "avg_per_edition": 8.5,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 34,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 8.5,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 12,
+            "rank_total_of": 37,
+            "rank_avg": 14,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 9.7,
+            "yoy_avg_pct": 9.0
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 6,
+            "month_label": "Czerwiec 2019",
+            "total_participants": 29,
+            "editions_count": 5,
+            "avg_per_edition": 5.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 57,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 11.4,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 15,
+            "rank_total_of": 37,
+            "rank_avg": 22,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -49.1,
+            "yoy_avg_pct": -49.1
+          },
+          {
+            "state": "data",
+            "year": 2019,
+            "month": 7,
+            "month_label": "Lipiec 2019",
+            "total_participants": 36,
+            "editions_count": 4,
+            "avg_per_edition": 9.0,
+            "is_report_month": true,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 46,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 13.0,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 11,
+            "rank_total_of": 37,
+            "rank_avg": 13,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 16.1,
+            "yoy_avg_pct": 15.4
+          },
+          {
+            "state": "future"
+          },
+          {
+            "state": "future"
+          },
+          {
+            "state": "future"
+          },
+          {
+            "state": "future"
+          },
+          {
+            "state": "future"
+          }
+        ]
+      },
+      {
+        "year": 2018,
+        "cells": [
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 1,
+            "month_label": "Styczeń 2018",
+            "total_participants": 31,
+            "editions_count": 5,
+            "avg_per_edition": 6.2,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 50,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 12.5,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 14,
+            "rank_total_of": 37,
+            "rank_avg": 20,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 0.0,
+            "yoy_avg_pct": -20.5
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 2,
+            "month_label": "Luty 2018",
+            "total_participants": 31,
+            "editions_count": 4,
+            "avg_per_edition": 7.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 32,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 8.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 14,
+            "rank_total_of": 37,
+            "rank_avg": 16,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 29.2,
+            "yoy_avg_pct": 30.0
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 3,
+            "month_label": "Marzec 2018",
+            "total_participants": 37,
+            "editions_count": 5,
+            "avg_per_edition": 7.4,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 55,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 11.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 10,
+            "rank_total_of": 37,
+            "rank_avg": 17,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 54.2,
+            "yoy_avg_pct": 23.3
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 4,
+            "month_label": "Kwiecień 2018",
+            "total_participants": 32,
+            "editions_count": 4,
+            "avg_per_edition": 8.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 49,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 12.2,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 13,
+            "rank_total_of": 37,
+            "rank_avg": 15,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 28.0,
+            "yoy_avg_pct": 60.0
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 5,
+            "month_label": "Maj 2018",
+            "total_participants": 31,
+            "editions_count": 4,
+            "avg_per_edition": 7.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 34,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 8.5,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 14,
+            "rank_total_of": 37,
+            "rank_avg": 16,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 10.7,
+            "yoy_avg_pct": 11.4
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 6,
+            "month_label": "Czerwiec 2018",
+            "total_participants": 57,
+            "editions_count": 5,
+            "avg_per_edition": 11.4,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 57,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 11.4,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 3,
+            "rank_total_of": 37,
+            "rank_avg": 8,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 67.6,
+            "yoy_avg_pct": 34.1
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 7,
+            "month_label": "Lipiec 2018",
+            "total_participants": 31,
+            "editions_count": 4,
+            "avg_per_edition": 7.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 46,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 13.0,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 14,
+            "rank_total_of": 37,
+            "rank_avg": 16,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -32.6,
+            "yoy_avg_pct": -15.2
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 8,
+            "month_label": "Sierpień 2018",
+            "total_participants": 28,
+            "editions_count": 4,
+            "avg_per_edition": 7.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 29,
+            "column_best_total_years": [
+              2016
+            ],
+            "column_best_avg": 7.2,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 16,
+            "rank_total_of": 37,
+            "rank_avg": 19,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 21.7,
+            "yoy_avg_pct": 20.7
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 9,
+            "month_label": "Wrzesień 2018",
+            "total_participants": 36,
+            "editions_count": 5,
+            "avg_per_edition": 7.2,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 36,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 7.2,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 11,
+            "rank_total_of": 37,
+            "rank_avg": 18,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 24.1,
+            "yoy_avg_pct": 24.1
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 10,
+            "month_label": "Październik 2018",
+            "total_participants": 46,
+            "editions_count": 4,
+            "avg_per_edition": 11.5,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 48,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 12.0,
+            "column_best_avg_years": [
+              2017
+            ],
+            "rank_total": 9,
+            "rank_total_of": 37,
+            "rank_avg": 7,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -4.2,
+            "yoy_avg_pct": -4.2
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 11,
+            "month_label": "Listopad 2018",
+            "total_participants": 55,
+            "editions_count": 4,
+            "avg_per_edition": 13.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 59,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 14.8,
+            "column_best_avg_years": [
+              2017
+            ],
+            "rank_total": 5,
+            "rank_total_of": 37,
+            "rank_avg": 2,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -6.8,
+            "yoy_avg_pct": -6.8
+          },
+          {
+            "state": "data",
+            "year": 2018,
+            "month": 12,
+            "month_label": "Grudzień 2018",
+            "total_participants": 67,
+            "editions_count": 6,
+            "avg_per_edition": 11.2,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 67,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 11.2,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 1,
+            "rank_total_of": 37,
+            "rank_avg": 9,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 19.6,
+            "yoy_avg_pct": 20.4
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "cells": [
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 1,
+            "month_label": "Styczeń 2017",
+            "total_participants": 31,
+            "editions_count": 4,
+            "avg_per_edition": 7.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 50,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 12.5,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 14,
+            "rank_total_of": 37,
+            "rank_avg": 16,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 2,
+            "month_label": "Luty 2017",
+            "total_participants": 24,
+            "editions_count": 4,
+            "avg_per_edition": 6.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 32,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 8.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 18,
+            "rank_total_of": 37,
+            "rank_avg": 21,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 3,
+            "month_label": "Marzec 2017",
+            "total_participants": 24,
+            "editions_count": 4,
+            "avg_per_edition": 6.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 55,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 11.0,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 18,
+            "rank_total_of": 37,
+            "rank_avg": 21,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 4,
+            "month_label": "Kwiecień 2017",
+            "total_participants": 25,
+            "editions_count": 5,
+            "avg_per_edition": 5.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 49,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 12.2,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 17,
+            "rank_total_of": 37,
+            "rank_avg": 24,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 5,
+            "month_label": "Maj 2017",
+            "total_participants": 28,
+            "editions_count": 4,
+            "avg_per_edition": 7.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 34,
+            "column_best_total_years": [
+              2019
+            ],
+            "column_best_avg": 8.5,
+            "column_best_avg_years": [
+              2019
+            ],
+            "rank_total": 16,
+            "rank_total_of": 37,
+            "rank_avg": 19,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 6,
+            "month_label": "Czerwiec 2017",
+            "total_participants": 34,
+            "editions_count": 4,
+            "avg_per_edition": 8.5,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 57,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 11.4,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 12,
+            "rank_total_of": 37,
+            "rank_avg": 14,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 7,
+            "month_label": "Lipiec 2017",
+            "total_participants": 46,
+            "editions_count": 5,
+            "avg_per_edition": 9.2,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": false,
+            "column_best_total": 46,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 13.0,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 9,
+            "rank_total_of": 37,
+            "rank_avg": 12,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 253.8,
+            "yoy_avg_pct": -29.2
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 8,
+            "month_label": "Sierpień 2017",
+            "total_participants": 23,
+            "editions_count": 4,
+            "avg_per_edition": 5.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 29,
+            "column_best_total_years": [
+              2016
+            ],
+            "column_best_avg": 7.2,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 19,
+            "rank_total_of": 37,
+            "rank_avg": 22,
+            "rank_avg_of": 37,
+            "yoy_total_pct": -20.7,
+            "yoy_avg_pct": -19.4
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 9,
+            "month_label": "Wrzesień 2017",
+            "total_participants": 29,
+            "editions_count": 5,
+            "avg_per_edition": 5.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 36,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 7.2,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 15,
+            "rank_total_of": 37,
+            "rank_avg": 22,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 81.2,
+            "yoy_avg_pct": 9.4
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 10,
+            "month_label": "Październik 2017",
+            "total_participants": 48,
+            "editions_count": 4,
+            "avg_per_edition": 12.0,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 48,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 12.0,
+            "column_best_avg_years": [
+              2017
+            ],
+            "rank_total": 8,
+            "rank_total_of": 37,
+            "rank_avg": 6,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 54.8,
+            "yoy_avg_pct": 93.5
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 11,
+            "month_label": "Listopad 2017",
+            "total_participants": 59,
+            "editions_count": 4,
+            "avg_per_edition": 14.8,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 59,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 14.8,
+            "column_best_avg_years": [
+              2017
+            ],
+            "rank_total": 2,
+            "rank_total_of": 37,
+            "rank_avg": 1,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 145.8,
+            "yoy_avg_pct": 146.7
+          },
+          {
+            "state": "data",
+            "year": 2017,
+            "month": 12,
+            "month_label": "Grudzień 2017",
+            "total_participants": 56,
+            "editions_count": 6,
+            "avg_per_edition": 9.3,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 67,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 11.2,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 4,
+            "rank_total_of": 37,
+            "rank_avg": 11,
+            "rank_avg_of": 37,
+            "yoy_total_pct": 133.3,
+            "yoy_avg_pct": 93.8
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "cells": [
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "no_data"
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 7,
+            "month_label": "Lipiec 2016",
+            "total_participants": 13,
+            "editions_count": 1,
+            "avg_per_edition": 13.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": true,
+            "column_best_total": 46,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 13.0,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 21,
+            "rank_total_of": 37,
+            "rank_avg": 3,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 8,
+            "month_label": "Sierpień 2016",
+            "total_participants": 29,
+            "editions_count": 4,
+            "avg_per_edition": 7.2,
+            "is_report_month": false,
+            "is_best_total_month_column": true,
+            "is_best_avg_month_column": true,
+            "column_best_total": 29,
+            "column_best_total_years": [
+              2016
+            ],
+            "column_best_avg": 7.2,
+            "column_best_avg_years": [
+              2016
+            ],
+            "rank_total": 15,
+            "rank_total_of": 37,
+            "rank_avg": 18,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 9,
+            "month_label": "Wrzesień 2016",
+            "total_participants": 16,
+            "editions_count": 3,
+            "avg_per_edition": 5.3,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 36,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 7.2,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 20,
+            "rank_total_of": 37,
+            "rank_avg": 23,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 10,
+            "month_label": "Październik 2016",
+            "total_participants": 31,
+            "editions_count": 5,
+            "avg_per_edition": 6.2,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 48,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 12.0,
+            "column_best_avg_years": [
+              2017
+            ],
+            "rank_total": 14,
+            "rank_total_of": 37,
+            "rank_avg": 20,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 11,
+            "month_label": "Listopad 2016",
+            "total_participants": 24,
+            "editions_count": 4,
+            "avg_per_edition": 6.0,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 59,
+            "column_best_total_years": [
+              2017
+            ],
+            "column_best_avg": 14.8,
+            "column_best_avg_years": [
+              2017
+            ],
+            "rank_total": 18,
+            "rank_total_of": 37,
+            "rank_avg": 21,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          },
+          {
+            "state": "data",
+            "year": 2016,
+            "month": 12,
+            "month_label": "Grudzień 2016",
+            "total_participants": 24,
+            "editions_count": 5,
+            "avg_per_edition": 4.8,
+            "is_report_month": false,
+            "is_best_total_month_column": false,
+            "is_best_avg_month_column": false,
+            "column_best_total": 67,
+            "column_best_total_years": [
+              2018
+            ],
+            "column_best_avg": 11.2,
+            "column_best_avg_years": [
+              2018
+            ],
+            "rank_total": 18,
+            "rank_total_of": 37,
+            "rank_avg": 25,
+            "rank_avg_of": 37,
+            "yoy_total_pct": null,
+            "yoy_avg_pct": null
+          }
+        ]
+      }
+    ],
+    "scale": {
+      "total": {
+        "min": 13,
+        "max": 67
+      },
+      "avg": {
+        "min": 4.8,
+        "max": 14.8
+      }
+    },
+    "default_selection": {
+      "year": 2019,
+      "month": 7
+    }
+  },
+  "volunteer_yearly_attendance": [
+    {
+      "year": 2016,
+      "month_label": "Rok 2016",
+      "total_participants": 137,
+      "editions_count": 22,
+      "avg_per_edition": 6.2,
+      "median_per_edition": 5.5,
+      "yoy_total_pct": null,
+      "yoy_avg_pct": null
+    },
+    {
+      "year": 2017,
+      "month_label": "Rok 2017",
+      "total_participants": 427,
+      "editions_count": 53,
+      "avg_per_edition": 8.1,
+      "median_per_edition": 7.0,
+      "yoy_total_pct": 211.7,
+      "yoy_avg_pct": 30.6
+    },
+    {
+      "year": 2018,
+      "month_label": "Rok 2018",
+      "total_participants": 482,
+      "editions_count": 54,
+      "avg_per_edition": 8.9,
+      "median_per_edition": 9.0,
+      "yoy_total_pct": 12.9,
+      "yoy_avg_pct": 9.9
+    },
+    {
+      "year": 2019,
+      "month_label": "Rok 2019",
+      "total_participants": 285,
+      "editions_count": 30,
+      "avg_per_edition": 9.5,
+      "median_per_edition": 9.5,
+      "yoy_total_pct": -40.9,
+      "yoy_avg_pct": 6.7
     }
   ]
 }

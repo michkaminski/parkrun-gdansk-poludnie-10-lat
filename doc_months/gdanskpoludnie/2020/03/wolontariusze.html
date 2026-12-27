@@ -6,7 +6,7 @@
 <title id="page-title">Wolontariusze — raport miesiąca</title>
 <meta name="description" content="Wolontariusze tego miesiąca: komplet edycji, top w roku, top w historii.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%85%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="../../../assets/css/style.css?v=22">
+<link rel="stylesheet" href="../../../assets/css/style.css?v=35">
 </head>
 <body data-page="wolontariusze" data-section-label="Wolontariusze" class="page-wide">
 
@@ -73,6 +73,125 @@
       </div>
     </div>
   </section>
+
+  <section class="page-section" id="volunteer-last-12-months">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Ostatnie miesiące</span>
+        <h2>Frekwencja miesięczna — ostatnie 12 miesięcy</h2>
+        <p>Słupki: suma slotów wolontariatu na wszystkich edycjach w miesiącu; linie: średnia i mediana liczby wolontariuszy na edycję. Ten sam człowiek na dwóch edycjach liczy się dwa razy. Bieżący miesiąc raportu wyróżniony kolorem.</p>
+      </div>
+      <div class="chart-card">
+        <div class="chart-canvas-wrap medium"><canvas id="chart-volunteer-last-12"></canvas></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section" id="volunteer-yearly-attendance">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Lata kalendarzowe</span>
+        <h2>Frekwencja roczna</h2>
+        <p>Słupki: suma slotów wolontariatu we wszystkich edycjach danego roku; linie: średnia i mediana na edycję. Rok bieżącego raportu liczony tylko do końca jego miesiąca i wyróżniony kolorem.</p>
+      </div>
+      <div class="chart-card">
+        <div class="chart-canvas-wrap medium"><canvas id="chart-volunteer-yearly"></canvas></div>
+      </div>
+      <details class="heatmap-table-disclosure">
+        <summary>Tabela — frekwencja wolontariatu wg lat</summary>
+        <div class="table-card table-card-nested heatmap-table-card">
+          <div class="table-scroll">
+            <table class="data-table" id="table-volunteer-yearly" data-default-sort="year" data-default-dir="desc">
+              <thead>
+                <tr>
+                  <th data-key="year">Rok</th>
+                  <th data-key="total_participants">Suma</th>
+                  <th data-key="editions_count">Edycje</th>
+                  <th data-key="avg_per_edition">Śr. na edycję</th>
+                  <th data-key="median_per_edition">Mediana na edycję</th>
+                  <th data-key="yoy_total_pct">Zmiana r/r (suma)</th>
+                  <th data-key="yoy_avg_pct">Zmiana r/r (śr.)</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="page-section" id="volunteer-attendance-heatmaps">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Cała historia do tego miesiąca</span>
+        <h2>Frekwencja miesiąc po miesiącu</h2>
+        <p>Mapy od pierwszego miesiąca lokalizacji do końca miesiąca tego raportu. Kliknij komórkę mapy lub wiersz tabeli (tabela jest domyślnie zwinięta) — szczegóły na dole.</p>
+      </div>
+
+      <div class="heatmap-block">
+        <h3 class="heatmap-title">Frekwencja miesiąc po miesiącu — suma slotów wolontariatu</h3>
+        <p class="heatmap-sub">Suma wolontariuszy na wszystkich edycjach w danym miesiącu (liczby całkowite).</p>
+        <div class="heatmap-scroll">
+          <div class="heatmap-grid-wrap" id="heatmap-volunteer-total" role="grid" aria-label="Mapa cieplna sumy wolontariatu"></div>
+        </div>
+        <div class="heatmap-legend" id="heatmap-volunteer-legend-total"></div>
+        <details class="heatmap-table-disclosure">
+          <summary>Tabela — wszystkie miesiące z edycjami</summary>
+          <div class="table-card table-card-nested heatmap-table-card">
+            <div class="table-scroll">
+              <table class="data-table" id="table-heatmap-volunteer-total" data-default-sort="sort_period" data-default-dir="desc">
+                <thead>
+                  <tr>
+                    <th data-key="month_label">Miesiąc</th>
+                    <th data-key="year">Rok</th>
+                    <th data-key="total_participants">Suma</th>
+                    <th data-key="editions_count">Edycje</th>
+                    <th data-key="avg_per_edition">Śr. na edycję</th>
+                    <th data-key="rank_total">Miejsce (suma)</th>
+                    <th data-key="yoy_total_pct">Zmiana r/r</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <div class="heatmap-block">
+        <h3 class="heatmap-title">Średnia frekwencja wolontariatu miesiąc po miesiącu</h3>
+        <p class="heatmap-sub">Średnia liczba wolontariuszy na edycję w danym miesiącu.</p>
+        <div class="heatmap-scroll">
+          <div class="heatmap-grid-wrap" id="heatmap-volunteer-avg" role="grid" aria-label="Mapa cieplna średniej wolontariatu na edycję"></div>
+        </div>
+        <div class="heatmap-legend" id="heatmap-volunteer-legend-avg"></div>
+        <details class="heatmap-table-disclosure">
+          <summary>Tabela — wszystkie miesiące z edycjami</summary>
+          <div class="table-card table-card-nested heatmap-table-card">
+            <div class="table-scroll">
+              <table class="data-table" id="table-heatmap-volunteer-avg" data-default-sort="sort_period" data-default-dir="desc">
+                <thead>
+                  <tr>
+                    <th data-key="month_label">Miesiąc</th>
+                    <th data-key="year">Rok</th>
+                    <th data-key="avg_per_edition">Śr. na edycję</th>
+                    <th data-key="total_participants">Suma</th>
+                    <th data-key="editions_count">Edycje</th>
+                    <th data-key="rank_avg">Miejsce (śr.)</th>
+                    <th data-key="yoy_avg_pct">Zmiana r/r</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <div class="heatmap-detail-card" id="volunteer-heatmap-detail" aria-live="polite"></div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
@@ -83,6 +202,6 @@
 
 <script src="../../../assets/js/vendor/chart.umd.min.js"></script>
 <script src="../../../assets/js/vendor/chartjs-plugin-annotation.min.js"></script>
-<script src="../../../assets/js/month-report.js?v=22"></script>
+<script src="../../../assets/js/month-report.js?v=35"></script>
 </body>
 </html>

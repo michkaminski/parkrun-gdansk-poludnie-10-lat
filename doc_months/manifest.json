@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-27",
   "locations": [
     {
       "id": "gdanskpoludnie",
@@ -8,6 +8,12 @@
         {
           "year": 2026,
           "months": [
+            {
+              "month": 12,
+              "label": "Grudzień 2026",
+              "editions_count": 4,
+              "total_participants": 544
+            },
             {
               "month": 11,
               "label": "Listopad 2026",
