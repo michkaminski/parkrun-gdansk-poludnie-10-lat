@@ -387,6 +387,10 @@
   margin-bottom: var(--space-5);
 }
 
+.volunteer-year-tables {
+  margin-top: var(--space-5);
+}
+
 .finish-time-scope-kpi .kpi-value--time {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;

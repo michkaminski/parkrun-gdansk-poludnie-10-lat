@@ -18,6 +18,8 @@
     "avg_time_f": "30:35",
     "best_time_m": "16:21",
     "best_time_f": "19:26",
+    "median_time_m": "24:35",
+    "median_time_f": "28:18",
     "median_time": "25:46",
     "best_age_coefficient": 85.98,
     "volunteers_count": 844
@@ -12340,6 +12342,7 @@
         "category": "VW40-44",
         "count": 246,
         "avg_time": "30:55",
+        "median_time": "28:42",
         "best_time": "21:08",
         "best_name": "Ewa DĘBIEC",
         "best_year": 2022
@@ -12348,6 +12351,7 @@
         "category": "VW45-49",
         "count": 209,
         "avg_time": "29:50",
+        "median_time": "27:52",
         "best_time": "23:04",
         "best_name": "Sylwia ŁUDCZAK",
         "best_year": 2022
@@ -12356,6 +12360,7 @@
         "category": "VW35-39",
         "count": 162,
         "avg_time": "30:15",
+        "median_time": "27:34",
         "best_time": "19:26",
         "best_name": "Małgorzata IWAN",
         "best_year": 2022
@@ -12364,6 +12369,7 @@
         "category": "SW30-34",
         "count": 100,
         "avg_time": "29:58",
+        "median_time": "28:26",
         "best_time": "22:14",
         "best_name": "Aleksandra Ewa GRABIAS",
         "best_year": 2022
@@ -12372,6 +12378,7 @@
         "category": "VW50-54",
         "count": 69,
         "avg_time": "30:08",
+        "median_time": "28:20",
         "best_time": "22:41",
         "best_name": "Iwona ZIELIŃSKA",
         "best_year": 2022
@@ -12380,6 +12387,7 @@
         "category": "SW25-29",
         "count": 59,
         "avg_time": "30:05",
+        "median_time": "27:25",
         "best_time": "22:07",
         "best_name": "Magdalena JASZEWSKA",
         "best_year": 2022
@@ -12388,6 +12396,7 @@
         "category": "VW65-69",
         "count": 46,
         "avg_time": "28:11",
+        "median_time": "27:20",
         "best_time": "25:07",
         "best_name": "Zofia TERLECKA WYDARTY",
         "best_year": 2022
@@ -12396,6 +12405,7 @@
         "category": "JW11-14",
         "count": 26,
         "avg_time": "35:17",
+        "median_time": "35:17",
         "best_time": "25:11",
         "best_name": "Antonia KLUKOWSKA",
         "best_year": 2022
@@ -12404,6 +12414,7 @@
         "category": "JW10",
         "count": 21,
         "avg_time": "43:17",
+        "median_time": "42:32",
         "best_time": "32:37",
         "best_name": "Natalia LICZNERSKA",
         "best_year": 2022
@@ -12412,6 +12423,7 @@
         "category": "VW60-64",
         "count": 17,
         "avg_time": "31:58",
+        "median_time": "32:33",
         "best_time": "25:25",
         "best_name": "Aleksandra ŚNIEG",
         "best_year": 2022
@@ -12420,6 +12432,7 @@
         "category": "SW20-24",
         "count": 13,
         "avg_time": "29:18",
+        "median_time": "29:31",
         "best_time": "25:09",
         "best_name": "Adrianna SCHULZ",
         "best_year": 2022
@@ -12428,6 +12441,7 @@
         "category": "VW55-59",
         "count": 13,
         "avg_time": "28:09",
+        "median_time": "26:39",
         "best_time": "25:44",
         "best_name": "Aleksandra ŚNIEG",
         "best_year": 2022
@@ -12436,6 +12450,7 @@
         "category": "JW15-17",
         "count": 1,
         "avg_time": "24:33",
+        "median_time": "24:33",
         "best_time": "24:33",
         "best_name": "Sonya CHEKUN",
         "best_year": 2022
@@ -12446,6 +12461,7 @@
         "category": "VM40-44",
         "count": 822,
         "avg_time": "24:00",
+        "median_time": "23:19",
         "best_time": "16:55",
         "best_name": "Tomasz BAGIŃSKI",
         "best_year": 2022
@@ -12454,6 +12470,7 @@
         "category": "VM45-49",
         "count": 464,
         "avg_time": "25:45",
+        "median_time": "25:06",
         "best_time": "17:44",
         "best_name": "Tomasz MAKARSKI",
         "best_year": 2022
@@ -12462,6 +12479,7 @@
         "category": "VM35-39",
         "count": 436,
         "avg_time": "23:53",
+        "median_time": "23:24",
         "best_time": "17:50",
         "best_name": "Przemek TRZASKA",
         "best_year": 2022
@@ -12470,6 +12488,7 @@
         "category": "VM50-54",
         "count": 288,
         "avg_time": "25:57",
+        "median_time": "25:35",
         "best_time": "18:30",
         "best_name": "Janusz ŻYWICKI",
         "best_year": 2022
@@ -12478,6 +12497,7 @@
         "category": "SM30-34",
         "count": 235,
         "avg_time": "24:08",
+        "median_time": "23:50",
         "best_time": "16:33",
         "best_name": "Daniel MIKIELSKI",
         "best_year": 2022
@@ -12486,6 +12506,7 @@
         "category": "VM55-59",
         "count": 123,
         "avg_time": "29:16",
+        "median_time": "27:59",
         "best_time": "21:42",
         "best_name": "Wiktor GRUSZKA",
         "best_year": 2022
@@ -12494,6 +12515,7 @@
         "category": "VM65-69",
         "count": 100,
         "avg_time": "28:51",
+        "median_time": "27:10",
         "best_time": "23:03",
         "best_name": "Dariusz DRAPELLA",
         "best_year": 2022
@@ -12502,6 +12524,7 @@
         "category": "SM25-29",
         "count": 97,
         "avg_time": "23:54",
+        "median_time": "23:31",
         "best_time": "16:21",
         "best_name": "Wojciech PIJANOWSKI",
         "best_year": 2022
@@ -12510,6 +12533,7 @@
         "category": "JM11-14",
         "count": 58,
         "avg_time": "26:09",
+        "median_time": "24:06",
         "best_time": "19:09",
         "best_name": "Michał JAŃCZAK",
         "best_year": 2022
@@ -12518,6 +12542,7 @@
         "category": "VM60-64",
         "count": 56,
         "avg_time": "30:18",
+        "median_time": "29:31",
         "best_time": "21:28",
         "best_name": "Andrzej BORN",
         "best_year": 2022
@@ -12526,6 +12551,7 @@
         "category": "JM15-17",
         "count": 41,
         "avg_time": "30:58",
+        "median_time": "24:11",
         "best_time": "18:34",
         "best_name": "Szymon STANKIEWICZ",
         "best_year": 2022
@@ -12534,6 +12560,7 @@
         "category": "SM20-24",
         "count": 32,
         "avg_time": "22:15",
+        "median_time": "21:31",
         "best_time": "17:52",
         "best_name": "Jakub KISIELIŃSKI",
         "best_year": 2022
@@ -12542,6 +12569,7 @@
         "category": "JM10",
         "count": 21,
         "avg_time": "31:02",
+        "median_time": "31:19",
         "best_time": "24:44",
         "best_name": "Aleksander NAJDER",
         "best_year": 2022
@@ -12550,6 +12578,7 @@
         "category": "VM75-79",
         "count": 21,
         "avg_time": "27:02",
+        "median_time": "26:11",
         "best_time": "24:49",
         "best_name": "Andrzej KIK",
         "best_year": 2022
@@ -12558,6 +12587,7 @@
         "category": "VM70-74",
         "count": 20,
         "avg_time": "28:51",
+        "median_time": "26:56",
         "best_time": "25:29",
         "best_name": "Michael PARROTT",
         "best_year": 2022
@@ -12566,6 +12596,7 @@
         "category": "VM80-84",
         "count": 20,
         "avg_time": "28:54",
+        "median_time": "28:23",
         "best_time": "27:20",
         "best_name": "Henryk URTNOWSKI",
         "best_year": 2022
@@ -12574,6 +12605,7 @@
         "category": "SM18-19",
         "count": 13,
         "avg_time": "32:38",
+        "median_time": "25:08",
         "best_time": "18:34",
         "best_name": "Daniel GAŁĘZA",
         "best_year": 2022
@@ -62492,6 +62524,7 @@
     ]
   },
   "unique_runners_count": 614,
+  "unique_volunteers_count": 95,
   "year_narrative": {
     "title": "Raport tekstowy — Rok 2022",
     "sections": [

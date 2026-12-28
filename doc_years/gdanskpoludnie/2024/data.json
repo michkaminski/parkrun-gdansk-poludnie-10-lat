@@ -18,6 +18,8 @@
     "avg_time_f": "32:30",
     "best_time_m": "16:58",
     "best_time_f": "20:21",
+    "median_time_m": "24:52",
+    "median_time_f": "30:21",
     "median_time": "26:33",
     "best_age_coefficient": 84.24,
     "volunteers_count": 1329
@@ -13525,6 +13527,7 @@
         "category": "VW40-44",
         "count": 406,
         "avg_time": "32:13",
+        "median_time": "30:12",
         "best_time": "20:37",
         "best_name": "Ewa DĘBIEC",
         "best_year": 2024
@@ -13533,6 +13536,7 @@
         "category": "VW45-49",
         "count": 307,
         "avg_time": "32:36",
+        "median_time": "30:52",
         "best_time": "22:21",
         "best_name": "Aleksandra MECHOWSKA",
         "best_year": 2024
@@ -13541,6 +13545,7 @@
         "category": "VW35-39",
         "count": 232,
         "avg_time": "28:56",
+        "median_time": "27:40",
         "best_time": "20:30",
         "best_name": "Anna KUCHARSKA",
         "best_year": 2024
@@ -13549,6 +13554,7 @@
         "category": "VW50-54",
         "count": 216,
         "avg_time": "30:48",
+        "median_time": "29:30",
         "best_time": "22:42",
         "best_name": "Sylwia ŁUDCZAK",
         "best_year": 2024
@@ -13557,6 +13563,7 @@
         "category": "SW25-29",
         "count": 121,
         "avg_time": "29:39",
+        "median_time": "28:56",
         "best_time": "21:20",
         "best_name": "Patrycja SIEBIERSKA",
         "best_year": 2024
@@ -13565,6 +13572,7 @@
         "category": "SW30-34",
         "count": 105,
         "avg_time": "29:43",
+        "median_time": "29:22",
         "best_time": "20:21",
         "best_name": "Magdalena JASZEWSKA",
         "best_year": 2024
@@ -13573,6 +13581,7 @@
         "category": "JW11-14",
         "count": 82,
         "avg_time": "39:42",
+        "median_time": "38:38",
         "best_time": "27:00",
         "best_name": "Katarzyna BANACH",
         "best_year": 2024
@@ -13581,6 +13590,7 @@
         "category": "JW15-17",
         "count": 68,
         "avg_time": "44:23",
+        "median_time": "45:29",
         "best_time": "26:08",
         "best_name": "Marta NOWAK",
         "best_year": 2024
@@ -13589,6 +13599,7 @@
         "category": "SW20-24",
         "count": 68,
         "avg_time": "35:22",
+        "median_time": "33:22",
         "best_time": "21:29",
         "best_name": "Kinga ŁUCKA",
         "best_year": 2024
@@ -13597,6 +13608,7 @@
         "category": "VW65-69",
         "count": 56,
         "avg_time": "31:11",
+        "median_time": "31:44",
         "best_time": "25:57",
         "best_name": "Zofia TERLECKA WYDARTY",
         "best_year": 2024
@@ -13605,6 +13617,7 @@
         "category": "VW60-64",
         "count": 43,
         "avg_time": "30:56",
+        "median_time": "25:52",
         "best_time": "24:14",
         "best_name": "Aleksandra ŚNIEG",
         "best_year": 2024
@@ -13613,6 +13626,7 @@
         "category": "VW70-74",
         "count": 43,
         "avg_time": "31:48",
+        "median_time": "29:52",
         "best_time": "28:08",
         "best_name": "Małgorzata POLINCEUSZ",
         "best_year": 2024
@@ -13621,6 +13635,7 @@
         "category": "VW55-59",
         "count": 32,
         "avg_time": "39:50",
+        "median_time": "42:27",
         "best_time": "26:29",
         "best_name": "Marzena GRABOWSKA",
         "best_year": 2024
@@ -13629,6 +13644,7 @@
         "category": "JW10",
         "count": 29,
         "avg_time": "40:05",
+        "median_time": "39:05",
         "best_time": "26:14",
         "best_name": "Zofia RADLIŃSKA",
         "best_year": 2024
@@ -13637,6 +13653,7 @@
         "category": "SW18-19",
         "count": 10,
         "avg_time": "37:39",
+        "median_time": "33:50",
         "best_time": "29:53",
         "best_name": "Wiktoria ZIELIŃSKA",
         "best_year": 2024
@@ -13647,6 +13664,7 @@
         "category": "VM40-44",
         "count": 913,
         "avg_time": "24:38",
+        "median_time": "23:41",
         "best_time": "16:58",
         "best_name": "Tomasz BAGIŃSKI",
         "best_year": 2024
@@ -13655,6 +13673,7 @@
         "category": "VM45-49",
         "count": 855,
         "avg_time": "25:12",
+        "median_time": "24:00",
         "best_time": "17:06",
         "best_name": "Damian DINO",
         "best_year": 2024
@@ -13663,6 +13682,7 @@
         "category": "VM35-39",
         "count": 666,
         "avg_time": "24:26",
+        "median_time": "23:20",
         "best_time": "17:09",
         "best_name": "Łukasz STACHOWIAK",
         "best_year": 2024
@@ -13671,6 +13691,7 @@
         "category": "VM50-54",
         "count": 484,
         "avg_time": "27:39",
+        "median_time": "26:58",
         "best_time": "18:02",
         "best_name": "Michał TWAROWSKI",
         "best_year": 2024
@@ -13679,6 +13700,7 @@
         "category": "SM30-34",
         "count": 359,
         "avg_time": "24:54",
+        "median_time": "23:57",
         "best_time": "17:16",
         "best_name": "Marcin GOŁĄBEK",
         "best_year": 2024
@@ -13687,6 +13709,7 @@
         "category": "VM55-59",
         "count": 211,
         "avg_time": "27:49",
+        "median_time": "27:22",
         "best_time": "21:07",
         "best_name": "Robert OLEWNICZAK",
         "best_year": 2024
@@ -13695,6 +13718,7 @@
         "category": "VM60-64",
         "count": 171,
         "avg_time": "29:34",
+        "median_time": "28:43",
         "best_time": "20:38",
         "best_name": "David KEOGH",
         "best_year": 2024
@@ -13703,6 +13727,7 @@
         "category": "SM25-29",
         "count": 167,
         "avg_time": "23:56",
+        "median_time": "22:20",
         "best_time": "18:06",
         "best_name": "Dominik WOŁOWICZ",
         "best_year": 2024
@@ -13711,6 +13736,7 @@
         "category": "JM11-14",
         "count": 141,
         "avg_time": "29:18",
+        "median_time": "26:12",
         "best_time": "19:40",
         "best_name": "Mateusz REDZIMSKI",
         "best_year": 2024
@@ -13719,6 +13745,7 @@
         "category": "SM20-24",
         "count": 128,
         "avg_time": "25:59",
+        "median_time": "24:26",
         "best_time": "18:21",
         "best_name": "Piotr KAPISZKA",
         "best_year": 2024
@@ -13727,6 +13754,7 @@
         "category": "VM65-69",
         "count": 93,
         "avg_time": "30:17",
+        "median_time": "28:11",
         "best_time": "22:02",
         "best_name": "Andrzej BORN",
         "best_year": 2024
@@ -13735,6 +13763,7 @@
         "category": "JM15-17",
         "count": 61,
         "avg_time": "27:20",
+        "median_time": "26:11",
         "best_time": "19:56",
         "best_name": "Michał RORZKOWSKI",
         "best_year": 2024
@@ -13743,6 +13772,7 @@
         "category": "VM70-74",
         "count": 54,
         "avg_time": "35:26",
+        "median_time": "33:51",
         "best_time": "23:25",
         "best_name": "Zdzisław SZCZĘCH",
         "best_year": 2024
@@ -13751,6 +13781,7 @@
         "category": "JM10",
         "count": 48,
         "avg_time": "35:41",
+        "median_time": "34:42",
         "best_time": "23:50",
         "best_name": "Tadeusz TOMCZAK",
         "best_year": 2024
@@ -13759,6 +13790,7 @@
         "category": "VM75-79",
         "count": 40,
         "avg_time": "27:42",
+        "median_time": "27:36",
         "best_time": "26:13",
         "best_name": "Andrzej KIK",
         "best_year": 2024
@@ -13767,6 +13799,7 @@
         "category": "SM18-19",
         "count": 17,
         "avg_time": "39:41",
+        "median_time": "44:58",
         "best_time": "23:51",
         "best_name": "Jan SICZYŃSKI",
         "best_year": 2024
@@ -85004,6 +85037,7 @@
     ]
   },
   "unique_runners_count": 1135,
+  "unique_volunteers_count": 158,
   "year_narrative": {
     "title": "Raport tekstowy — Rok 2024",
     "sections": [

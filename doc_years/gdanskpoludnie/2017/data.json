@@ -18,6 +18,8 @@
     "avg_time_f": "29:30",
     "best_time_m": "17:10",
     "best_time_f": "20:07",
+    "median_time_m": "24:12",
+    "median_time_f": "29:06",
     "median_time": "25:14",
     "best_age_coefficient": 85.38,
     "volunteers_count": 427
@@ -9973,6 +9975,7 @@
         "category": "VW35-39",
         "count": 193,
         "avg_time": "28:43",
+        "median_time": "28:03",
         "best_time": "21:27",
         "best_name": "Agnieszka STENCEL",
         "best_year": 2017
@@ -9981,6 +9984,7 @@
         "category": "VW40-44",
         "count": 183,
         "avg_time": "29:10",
+        "median_time": "28:43",
         "best_time": "23:38",
         "best_name": "Katarzyna SZRUBKOWSKA",
         "best_year": 2017
@@ -9989,6 +9993,7 @@
         "category": "SW30-34",
         "count": 120,
         "avg_time": "29:57",
+        "median_time": "30:58",
         "best_time": "20:34",
         "best_name": "Ewa KŁOSOWSKA",
         "best_year": 2017
@@ -9997,6 +10002,7 @@
         "category": "SW25-29",
         "count": 100,
         "avg_time": "26:14",
+        "median_time": "24:52",
         "best_time": "20:46",
         "best_name": "Aleksandra Ewa GRABIAS",
         "best_year": 2017
@@ -10005,6 +10011,7 @@
         "category": "JW10",
         "count": 89,
         "avg_time": "34:54",
+        "median_time": "33:30",
         "best_time": "27:57",
         "best_name": "Pola STENCEL",
         "best_year": 2017
@@ -10013,6 +10020,7 @@
         "category": "JW11-14",
         "count": 65,
         "avg_time": "31:16",
+        "median_time": "30:52",
         "best_time": "24:51",
         "best_name": "Alicja JAROCKA",
         "best_year": 2017
@@ -10021,6 +10029,7 @@
         "category": "VW45-49",
         "count": 48,
         "avg_time": "28:31",
+        "median_time": "27:58",
         "best_time": "23:36",
         "best_name": "Agnieszka ADAMOWICZ",
         "best_year": 2017
@@ -10029,6 +10038,7 @@
         "category": "SW20-24",
         "count": 27,
         "avg_time": "29:16",
+        "median_time": "28:46",
         "best_time": "21:48",
         "best_name": "Magdalena JASZEWSKA",
         "best_year": 2017
@@ -10037,6 +10047,7 @@
         "category": "VW60-64",
         "count": 13,
         "avg_time": "27:09",
+        "median_time": "25:20",
         "best_time": "23:56",
         "best_name": "Zofia TERLECKA WYDARTY",
         "best_year": 2017
@@ -10045,6 +10056,7 @@
         "category": "JW15-17",
         "count": 5,
         "avg_time": "24:44",
+        "median_time": "24:59",
         "best_time": "20:07",
         "best_name": "Julia WIERGOWSKA",
         "best_year": 2017
@@ -10053,6 +10065,7 @@
         "category": "VW55-59",
         "count": 5,
         "avg_time": "31:49",
+        "median_time": "28:05",
         "best_time": "27:10",
         "best_name": "Elżbieta SZYCA",
         "best_year": 2017
@@ -10061,6 +10074,7 @@
         "category": "VW50-54",
         "count": 4,
         "avg_time": "28:50",
+        "median_time": "27:56",
         "best_time": "26:28",
         "best_name": "Beata BUGAJ",
         "best_year": 2017
@@ -10069,6 +10083,7 @@
         "category": "SW18-19",
         "count": 2,
         "avg_time": "26:33",
+        "median_time": "26:34",
         "best_time": "25:40",
         "best_name": "Magdalena KOCHALSKA",
         "best_year": 2017
@@ -10079,6 +10094,7 @@
         "category": "VM35-39",
         "count": 772,
         "avg_time": "24:45",
+        "median_time": "23:56",
         "best_time": "17:10",
         "best_name": "Tomasz Henryk BAGROWSKI",
         "best_year": 2017
@@ -10087,6 +10103,7 @@
         "category": "VM40-44",
         "count": 486,
         "avg_time": "24:56",
+        "median_time": "24:16",
         "best_time": "17:42",
         "best_name": "Dariusz KOKOCIŃSKI",
         "best_year": 2017
@@ -10095,6 +10112,7 @@
         "category": "SM30-34",
         "count": 417,
         "avg_time": "23:34",
+        "median_time": "23:02",
         "best_time": "17:21",
         "best_name": "Michał WYSŁOUCH",
         "best_year": 2017
@@ -10103,6 +10121,7 @@
         "category": "VM45-49",
         "count": 244,
         "avg_time": "25:04",
+        "median_time": "25:12",
         "best_time": "17:30",
         "best_name": "Marek GROCHOWSKI",
         "best_year": 2017
@@ -10111,6 +10130,7 @@
         "category": "SM25-29",
         "count": 221,
         "avg_time": "21:58",
+        "median_time": "21:23",
         "best_time": "17:28",
         "best_name": "Łukasz STACHOWIAK",
         "best_year": 2017
@@ -10119,6 +10139,7 @@
         "category": "VM50-54",
         "count": 122,
         "avg_time": "26:24",
+        "median_time": "25:58",
         "best_time": "19:28",
         "best_name": "Tadeusz LIHS",
         "best_year": 2017
@@ -10127,6 +10148,7 @@
         "category": "JM10",
         "count": 84,
         "avg_time": "29:59",
+        "median_time": "29:52",
         "best_time": "22:14",
         "best_name": "Adam PAPROCKI",
         "best_year": 2017
@@ -10135,6 +10157,7 @@
         "category": "VM55-59",
         "count": 68,
         "avg_time": "28:47",
+        "median_time": "27:54",
         "best_time": "21:00",
         "best_name": "Wojciech KOZŁÓW",
         "best_year": 2017
@@ -10143,6 +10166,7 @@
         "category": "VM60-64",
         "count": 65,
         "avg_time": "25:32",
+        "median_time": "25:17",
         "best_time": "20:13",
         "best_name": "Zbigniew GAPSKI",
         "best_year": 2017
@@ -10151,6 +10175,7 @@
         "category": "SM20-24",
         "count": 56,
         "avg_time": "23:20",
+        "median_time": "22:27",
         "best_time": "17:58",
         "best_name": "Kacper KĄKOL",
         "best_year": 2017
@@ -10159,6 +10184,7 @@
         "category": "JM15-17",
         "count": 40,
         "avg_time": "21:26",
+        "median_time": "20:07",
         "best_time": "17:17",
         "best_name": "Piotr FOBKE",
         "best_year": 2017
@@ -10167,6 +10193,7 @@
         "category": "JM11-14",
         "count": 38,
         "avg_time": "27:11",
+        "median_time": "26:41",
         "best_time": "19:45",
         "best_name": "Daniel GAŁĘZA",
         "best_year": 2017
@@ -10175,6 +10202,7 @@
         "category": "VM65-69",
         "count": 24,
         "avg_time": "24:26",
+        "median_time": "24:04",
         "best_time": "20:43",
         "best_name": "Andrzej BALICKI",
         "best_year": 2017
@@ -10183,6 +10211,7 @@
         "category": "VM75-79",
         "count": 12,
         "avg_time": "25:54",
+        "median_time": "25:00",
         "best_time": "24:03",
         "best_name": "Henryk URTNOWSKI",
         "best_year": 2017
@@ -10191,6 +10220,7 @@
         "category": "SM18-19",
         "count": 6,
         "avg_time": "23:22",
+        "median_time": "23:19",
         "best_time": "21:56",
         "best_name": "Ryszard ZDYB",
         "best_year": 2017
@@ -57892,6 +57922,7 @@
     ]
   },
   "unique_runners_count": 661,
+  "unique_volunteers_count": 83,
   "year_narrative": {
     "title": "Raport tekstowy — Rok 2017",
     "sections": [

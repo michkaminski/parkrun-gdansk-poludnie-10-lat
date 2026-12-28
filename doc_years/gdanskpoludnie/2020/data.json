@@ -18,6 +18,8 @@
     "avg_time_f": "29:58",
     "best_time_m": "16:51",
     "best_time_f": "21:51",
+    "median_time_m": "24:11",
+    "median_time_f": "28:34",
     "median_time": "25:26",
     "best_age_coefficient": 85.2,
     "volunteers_count": 93
@@ -10625,6 +10627,7 @@
         "category": "VW40-44",
         "count": 86,
         "avg_time": "29:31",
+        "median_time": "28:27",
         "best_time": "22:00",
         "best_name": "Iwona ESTROP",
         "best_year": 2020
@@ -10633,6 +10636,7 @@
         "category": "VW35-39",
         "count": 64,
         "avg_time": "28:34",
+        "median_time": "28:30",
         "best_time": "21:51",
         "best_name": "Katarzyna ZATORSKA",
         "best_year": 2020
@@ -10641,6 +10645,7 @@
         "category": "VW45-49",
         "count": 55,
         "avg_time": "29:53",
+        "median_time": "28:01",
         "best_time": "24:49",
         "best_name": "Aleksandra DE VIRION",
         "best_year": 2020
@@ -10649,6 +10654,7 @@
         "category": "SW30-34",
         "count": 33,
         "avg_time": "27:11",
+        "median_time": "26:50",
         "best_time": "22:34",
         "best_name": "Natalia PIÓRKOWSKA",
         "best_year": 2020
@@ -10657,6 +10663,7 @@
         "category": "SW25-29",
         "count": 23,
         "avg_time": "32:09",
+        "median_time": "32:52",
         "best_time": "22:56",
         "best_name": "Magdalena JASZEWSKA",
         "best_year": 2020
@@ -10665,6 +10672,7 @@
         "category": "JW11-14",
         "count": 14,
         "avg_time": "36:17",
+        "median_time": "36:32",
         "best_time": "25:53",
         "best_name": "Antonina KANIA",
         "best_year": 2020
@@ -10673,6 +10681,7 @@
         "category": "JW10",
         "count": 6,
         "avg_time": "36:46",
+        "median_time": "36:14",
         "best_time": "32:50",
         "best_name": "Katarzyna Maria LISOWSKA",
         "best_year": 2020
@@ -10681,6 +10690,7 @@
         "category": "JW15-17",
         "count": 6,
         "avg_time": "37:54",
+        "median_time": "38:00",
         "best_time": "35:58",
         "best_name": "Julia Amilia SMUCZYNSKA",
         "best_year": 2020
@@ -10689,6 +10699,7 @@
         "category": "VW50-54",
         "count": 3,
         "avg_time": "32:41",
+        "median_time": "30:37",
         "best_time": "30:19",
         "best_name": "Magdalena KIEDROWICZ-KOPEĆ",
         "best_year": 2020
@@ -10697,6 +10708,7 @@
         "category": "VW55-59",
         "count": 3,
         "avg_time": "29:24",
+        "median_time": "25:33",
         "best_time": "25:15",
         "best_name": "Aleksandra ŚNIEG",
         "best_year": 2020
@@ -10705,6 +10717,7 @@
         "category": "SW20-24",
         "count": 2,
         "avg_time": "25:34",
+        "median_time": "25:34",
         "best_time": "23:55",
         "best_name": "Kinga TUSK",
         "best_year": 2020
@@ -10713,6 +10726,7 @@
         "category": "VW65-69",
         "count": 1,
         "avg_time": "29:14",
+        "median_time": "29:14",
         "best_time": "29:14",
         "best_name": "Timi  Selon VEERASAMY",
         "best_year": 2020
@@ -10723,6 +10737,7 @@
         "category": "VM40-44",
         "count": 190,
         "avg_time": "24:33",
+        "median_time": "24:14",
         "best_time": "18:01",
         "best_name": "Damian DINO",
         "best_year": 2020
@@ -10731,6 +10746,7 @@
         "category": "VM35-39",
         "count": 178,
         "avg_time": "24:02",
+        "median_time": "22:38",
         "best_time": "16:51",
         "best_name": "Tomasz Henryk BAGROWSKI",
         "best_year": 2020
@@ -10739,6 +10755,7 @@
         "category": "SM30-34",
         "count": 109,
         "avg_time": "22:42",
+        "median_time": "22:00",
         "best_time": "17:18",
         "best_name": "Bartosz BANACH",
         "best_year": 2020
@@ -10747,6 +10764,7 @@
         "category": "VM45-49",
         "count": 92,
         "avg_time": "25:01",
+        "median_time": "24:46",
         "best_time": "20:23",
         "best_name": "Peter Adrian BROUER",
         "best_year": 2020
@@ -10755,6 +10773,7 @@
         "category": "SM25-29",
         "count": 47,
         "avg_time": "23:09",
+        "median_time": "22:53",
         "best_time": "17:48",
         "best_name": "Arkadiusz OSTASZEWSKI",
         "best_year": 2020
@@ -10763,6 +10782,7 @@
         "category": "VM50-54",
         "count": 39,
         "avg_time": "26:23",
+        "median_time": "25:13",
         "best_time": "20:57",
         "best_name": "Artur SZYMAŃSKI",
         "best_year": 2020
@@ -10771,6 +10791,7 @@
         "category": "JM11-14",
         "count": 21,
         "avg_time": "27:08",
+        "median_time": "28:20",
         "best_time": "20:57",
         "best_name": "Adam PAPROCKI",
         "best_year": 2020
@@ -10779,6 +10800,7 @@
         "category": "VM55-59",
         "count": 21,
         "avg_time": "29:41",
+        "median_time": "27:06",
         "best_time": "25:35",
         "best_name": "Zdzisław KOPEĆ",
         "best_year": 2020
@@ -10787,6 +10809,7 @@
         "category": "JM10",
         "count": 13,
         "avg_time": "31:34",
+        "median_time": "31:40",
         "best_time": "25:48",
         "best_name": "Maciej RORZKOWSKI",
         "best_year": 2020
@@ -10795,6 +10818,7 @@
         "category": "VM60-64",
         "count": 10,
         "avg_time": "25:51",
+        "median_time": "24:04",
         "best_time": "22:54",
         "best_name": "Jacek WIELIŃSKI",
         "best_year": 2020
@@ -10803,6 +10827,7 @@
         "category": "SM20-24",
         "count": 9,
         "avg_time": "25:37",
+        "median_time": "25:38",
         "best_time": "22:15",
         "best_name": "Gracjan ŻYLIŃSKI",
         "best_year": 2020
@@ -10811,6 +10836,7 @@
         "category": "JM15-17",
         "count": 5,
         "avg_time": "25:50",
+        "median_time": "25:31",
         "best_time": "24:38",
         "best_name": "Cezary MARCINKIEWICZ",
         "best_year": 2020
@@ -10819,6 +10845,7 @@
         "category": "VM70-74",
         "count": 5,
         "avg_time": "31:26",
+        "median_time": "29:55",
         "best_time": "27:26",
         "best_name": "Henryk KIERSNOWSKI",
         "best_year": 2020
@@ -10827,6 +10854,7 @@
         "category": "SM18-19",
         "count": 4,
         "avg_time": "18:36",
+        "median_time": "18:27",
         "best_time": "17:41",
         "best_name": "Piotr FOBKE",
         "best_year": 2020
@@ -10835,6 +10863,7 @@
         "category": "VM65-69",
         "count": 3,
         "avg_time": "25:56",
+        "median_time": "26:05",
         "best_time": "25:23",
         "best_name": "Janusz PIECHOTA",
         "best_year": 2020
@@ -10843,6 +10872,7 @@
         "category": "VM80-84",
         "count": 2,
         "avg_time": "29:46",
+        "median_time": "29:46",
         "best_time": "29:13",
         "best_name": "Henryk URTNOWSKI",
         "best_year": 2020
@@ -10851,6 +10881,7 @@
         "category": "VM75-79",
         "count": 1,
         "avg_time": "22:38",
+        "median_time": "22:38",
         "best_time": "22:38",
         "best_name": "Zygfryd LIBAN",
         "best_year": 2020
@@ -30409,6 +30440,7 @@
     ]
   },
   "unique_runners_count": 349,
+  "unique_volunteers_count": 33,
   "year_narrative": {
     "title": "Raport tekstowy — Rok 2020",
     "sections": [

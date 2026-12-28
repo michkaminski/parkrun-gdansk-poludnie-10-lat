@@ -116,6 +116,7 @@ Metryka jak w miesiącu: **suma slotów** na edycjach w roku (ta sama osoba na d
 
 | Sekcja | JSON / elementy |
 |--------|-----------------|
+| Wolontariat w roku — KPI | `#volunteer-kpi-grid` z `year_summary` + `top_volunteers_year` + `perfect_attendance_volunteers` |
 | Top wolontariusze | `top_volunteers_year` → `#table-top-volunteers-year` |
 | Komplet roku | `perfect_attendance_volunteers` → `#table-perfect-volunteers` |
 | Wolontariat w roku (wykres) | `volunteer_monthly_in_year` → `#chart-vol-months-in-year` (combo jak na historii) |

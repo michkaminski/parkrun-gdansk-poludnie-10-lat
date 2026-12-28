@@ -1754,14 +1754,39 @@
   function renderVolunteers(data) {
     const s = data.year_summary;
     if (document.getElementById("volunteer-kpi-grid") && s) {
-      const avg = s.editions_count ? (s.volunteers_count / s.editions_count).toFixed(1) : "–";
+      const avg = s.editions_count
+        ? (s.volunteers_count / s.editions_count).toLocaleString("pl-PL", {
+            minimumFractionDigits: 1,
+            maximumFractionDigits: 1,
+          })
+        : "–";
+      const perfect = data.perfect_attendance_volunteers || [];
+      const topList = data.top_volunteers_year || [];
+      const topSlots = topList.length
+        ? Math.max(...topList.map((r) => r.editions_count || 0))
+        : null;
       const tiles = [
-        { label: "Slotów w roku", value: numberFmt.format(s.volunteers_count) },
-        { label: "Edycji", value: numberFmt.format(s.editions_count) },
-        { label: "Średnio slotów na edycję", value: avg },
+        { label: "Wolontariuszy w roku", value: numberFmt.format(s.volunteers_count) },
         {
-          label: "Unikalni w rankingu",
-          value: numberFmt.format((data.top_volunteers_year || []).length),
+          label: "Unikalnych wolontariuszy",
+          value:
+            data.unique_volunteers_count != null
+              ? numberFmt.format(data.unique_volunteers_count)
+              : "–",
+        },
+        { label: "Edycji w roku", value: numberFmt.format(s.editions_count) },
+        { label: "Średnio na edycję", value: avg },
+        {
+          label: "W rankingu (osób)",
+          value: numberFmt.format(topList.length),
+        },
+        {
+          label: "Pełny rok na zmianie",
+          value: numberFmt.format(perfect.length),
+        },
+        {
+          label: "Najwięcej zmian w roku",
+          value: topSlots != null ? numberFmt.format(topSlots) : "–",
         },
       ];
       setHtml(
