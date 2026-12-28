@@ -1023,11 +1023,28 @@ body.page-wide .container { max-width: 1440px; }
 .month-banner .container {
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
 }
 .month-banner span {
   font-weight: 700;
   font-size: 0.9rem;
   color: var(--text-primary);
+}
+.cross-report-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent, var(--link-color, #0d6e6e));
+  text-decoration: none;
+  white-space: nowrap;
+}
+.cross-report-link:hover {
+  text-decoration: underline;
+}
+.site-nav .cross-report-link.nav-cross-link {
+  margin-left: var(--space-2);
+  margin-right: auto;
 }
 
 /* Zakladka "Rekordy" - karty z obowiazujacym rekordem w danym zasiegu; tag NEW

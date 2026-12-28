@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-28",
+  "locations": [
+    {
+      "id": "gdanskpoludnie",
+      "name": "Gdańsk Południe",
+      "years": [
+        {
+          "year": 2026,
+          "year_label": "Rok 2026",
+          "editions_count": 52,
+          "total_participants": 7691
+        },
+        {
+          "year": 2025,
+          "year_label": "Rok 2025",
+          "editions_count": 54,
+          "total_participants": 6950
+        },
+        {
+          "year": 2024,
+          "year_label": "Rok 2024",
+          "editions_count": 54,
+          "total_participants": 6273
+        },
+        {
+          "year": 2023,
+          "year_label": "Rok 2023",
+          "editions_count": 54,
+          "total_participants": 5367
+        },
+        {
+          "year": 2022,
+          "year_label": "Rok 2022",
+          "editions_count": 54,
+          "total_participants": 3846
+        },
+        {
+          "year": 2021,
+          "year_label": "Rok 2021",
+          "editions_count": 29,
+          "total_participants": 2015
+        },
+        {
+          "year": 2020,
+          "year_label": "Rok 2020",
+          "editions_count": 11,
+          "total_participants": 1062
+        },
+        {
+          "year": 2019,
+          "year_label": "Rok 2019",
+          "editions_count": 53,
+          "total_participants": 4180
+        },
+        {
+          "year": 2018,
+          "year_label": "Rok 2018",
+          "editions_count": 54,
+          "total_participants": 3596
+        },
+        {
+          "year": 2017,
+          "year_label": "Rok 2017",
+          "editions_count": 53,
+          "total_participants": 3562
+        },
+        {
+          "year": 2016,
+          "year_label": "Rok 2016",
+          "editions_count": 22,
+          "total_participants": 1810
+        }
+      ]
+    }
+  ]
+}

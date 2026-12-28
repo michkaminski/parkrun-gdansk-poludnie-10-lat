@@ -1,8 +1,10 @@
 # Zarządzanie raportem miesięcznym (`doc_months/`)
 
-Operacyjny przewodnik po zakładkach, menu i generowaniu **raportów miesiąca**. Architektura, JSON i historia projektu: [`../PROJEKT_DOC_MONTHS.md`](../PROJEKT_DOC_MONTHS.md). Odpowiednik dla raportu **rocznego** (gdy powstanie): `doc_years/ZARZADZANIE_RAPORTEM_ROCZNYM.md`.
+Operacyjny przewodnik po zakładkach, menu i generowaniu **raportów miesiąca**. Architektura, JSON i historia projektu: [`../PROJEKT_DOC_MONTHS.md`](../PROJEKT_DOC_MONTHS.md). Odpowiednik dla raportu **rocznego**: [`../doc_years/ZARZADZANIE_RAPORTEM_ROCZNYM.md`](../doc_years/ZARZADZANIE_RAPORTEM_ROCZNYM.md).
 
 Przykład gotowych raportów: [`gdanskpoludnie/`](gdanskpoludnie/) → `<rok>/<miesiąc>/`.
+
+**Skrzyżowanie z rocznikami:** katalog (`index.html` → lokalizacja → rok) ma kafel **Rocznik** do `../../doc_years/<lokacja>/<rok>/`. W każdym raporcie miesiąca `month-report.js` dodaje link **Rocznik &lt;rok&gt;** w pasku (podstrony) lub w menu (hub). Odwrotnie na roczniku: **Raporty miesięczne** → katalog miesięcy tego roku.
 
 ---
 
@@ -165,4 +167,4 @@ Nie są częścią standardowego `MONTH_PAGES` (nie ruszają menu raportu):
 
 ---
 
-*Ostatnia zgodność z kodem: lista 8 zakładek, menu z `_month-nav.html`, `edition_rankings`, wykres ostatnich 12 miesięcy na `historia.html`.*
+*Ostatnia zgodność z kodem: lista 8 zakładek, menu z `_month-nav.html`, `edition_rankings`, wykres ostatnich 12 miesięcy na `historia.html`, KPI `month_summary` na `historia.html`, panel heatmapy po kliknięciu.*

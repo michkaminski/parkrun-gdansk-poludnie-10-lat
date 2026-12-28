@@ -8,15 +8,52 @@
  * "location_context"/"monthly_cumulative" - kontekst calej historii
  * lokalizacji, ale juz obciety po stronie Pythona do konca TEGO miesiaca,
  * zeby raport za czerwiec nigdy nie pokazal danych z lipca). Zadna strona
- * nie linkuje do katalogow (lokalizacja/rok) ani do innych miesiecy - raport
- * ma wygladac samodzielnie, nawigacja tylko miedzy tymi 7 podstronami tego
- * samego miesiaca.
+ * nie linkuje do innych miesiecy ani poziomow katalogu - nawigacja miedzy
+ * podstronami tego miesiaca. Jeden link do rocznika (doc_years) tego samego roku.
  */
 
 (function () {
   "use strict";
 
   const numberFmt = new Intl.NumberFormat("pl-PL");
+
+  function hrefToSiblingModule(targetModule, tailParts) {
+    const parts = window.location.pathname.split("/").filter(Boolean);
+    const last = parts[parts.length - 1] || "";
+    const dirParts = last.includes(".") ? parts.slice(0, -1) : parts;
+    const prefix = dirParts.length ? "../".repeat(dirParts.length) : "";
+    const tail = (tailParts || []).filter(Boolean).join("/");
+    return tail ? `${prefix}${targetModule}/${tail}/` : `${prefix}${targetModule}/`;
+  }
+
+  function wireCrossYearLink(meta) {
+    if (!meta || !meta.location_id || !meta.year) return;
+    const href = hrefToSiblingModule("doc_years", [meta.location_id, meta.year]);
+    let link = document.getElementById("cross-year-link");
+    if (!link) {
+      const banner = document.querySelector(".month-banner .container");
+      if (banner) {
+        link = document.createElement("a");
+        link.id = "cross-year-link";
+        link.className = "cross-report-link";
+        banner.appendChild(link);
+      } else {
+        const nav = document.querySelector(".site-nav");
+        const themeBtn = nav && nav.querySelector(".theme-toggle");
+        if (nav && themeBtn) {
+          link = document.createElement("a");
+          link.id = "cross-year-link";
+          link.className = "cross-report-link nav-cross-link";
+          nav.insertBefore(link, themeBtn);
+        }
+      }
+    }
+    if (!link) return;
+    link.href = href;
+    link.textContent = `Rocznik ${meta.year}`;
+    link.title = `Cały sezon ${meta.year} — doc_years`;
+    link.hidden = false;
+  }
   const dateFmt = (iso) => {
     if (!iso) return "–";
     const [y, m, d] = iso.split("-");
@@ -1654,6 +1691,7 @@
     // jest juz w hero) - element moze nie istniec na danej stronie,
     // setText bezpiecznie nic wtedy nie robi.
     setText("month-banner-label", `Statystyki — ${meta.month_label}`);
+    wireCrossYearLink(meta);
     renderFrekwencjaHeadings(meta);
     renderDemografiaHeadings(meta);
     renderRankingiHeadings(meta);

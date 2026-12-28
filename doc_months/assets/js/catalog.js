@@ -13,6 +13,15 @@
 
   const numberFmt = new Intl.NumberFormat("pl-PL");
 
+  function hrefToSiblingModule(targetModule, tailParts) {
+    const parts = window.location.pathname.split("/").filter(Boolean);
+    const last = parts[parts.length - 1] || "";
+    const dirParts = last.includes(".") ? parts.slice(0, -1) : parts;
+    const prefix = dirParts.length ? "../".repeat(dirParts.length) : "";
+    const tail = (tailParts || []).filter(Boolean).join("/");
+    return tail ? `${prefix}${targetModule}/${tail}/` : `${prefix}${targetModule}/`;
+  }
+
   function pathSegments() {
     return window.location.pathname
       .split("/")
@@ -78,6 +87,15 @@
         subtitle: `${loc.years.length} lat, ${monthsCount} wygenerowanych miesięcy`,
       };
     });
+    const yearBooks = hrefToSiblingModule("doc_years", []);
+    if (yearBooks) {
+      rows.unshift({
+        href: yearBooks,
+        kicker: "Roczniki",
+        title: "Raporty roczne",
+        subtitle: "Książka sezonu — cały rok kalendarzowy w jednym linku",
+      });
+    }
     renderCards(rows);
   }
 
@@ -112,7 +130,7 @@
     }
     document.getElementById("page-heading").textContent = `${location.name} — ${year}`;
     document.getElementById("page-subheading").textContent = "Wybierz miesiąc.";
-    const rows = yearEntry.months
+    const monthRows = yearEntry.months
       .slice()
       .sort((a, b) => a.month - b.month)
       .map((m) => ({
@@ -121,6 +139,18 @@
         title: m.label,
         subtitle: `${m.editions_count} edycje, ${numberFmt.format(m.total_participants)} uczestnictw`,
       }));
+    const yearBookHref = hrefToSiblingModule("doc_years", [locationId, year]);
+    const rows = yearBookHref
+      ? [
+          {
+            href: yearBookHref,
+            kicker: "Rocznik",
+            title: `Cały sezon ${year}`,
+            subtitle: "Podsumowanie roku — jak raport miesięczny, zakres: cały rok",
+          },
+          ...monthRows,
+        ]
+      : monthRows;
     renderCards(rows);
   }
 
