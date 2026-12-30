@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statystyki — parkrun Polska</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%8A%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="{assets}css/style.css">
+<link rel="stylesheet" href="{assets}css/parkrun-years.css">
+</head>
+<body data-scope="poland-year" data-page="historia" class="page-wide">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand-badge" id="brand-year">…</span><span>parkrun Polska</span></a>
+    <nav class="site-nav">
+      <a href="podsumowanie.html">Raport tekstowy</a>
+      <a href="historia.html">Statystyki</a>
+      <a href="edycje.html">Edycje</a>
+      <a href="lokalizacje.html">Lokalizacje</a>
+      <a href="wolontariusze.html">Wolontariusze</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Przełącz motyw">🌙</button>
+    </nav>
+  </div>
+</header>
+<div class="month-banner"><div class="container"><span id="year-banner-label">Statystyki — …</span><a class="cross-report-link" href="index.html">Hub roku</a></div></div>
+<main id="top">
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Statystyki ogólne</span>
+        <h2 id="page-title">Rok w liczbach</h2>
+        <p id="page-lede"></p>
+      </div>
+      <div class="kpi-grid" id="kpi-grid"></div>
+    </div>
+  </section>
+
+  <section class="page-section" id="months-in-year">
+    <div class="container">
+      <div class="section-head">
+        <h2>Frekwencja miesiąc po miesiącu w tym roku</h2>
+        <p>Słupki: suma ukończonych biegów we wszystkich edycjach danego miesiąca; linia: średnia na edycję. Najwyższy miesiąc wyróżniony kolorem.</p>
+      </div>
+      <div class="chart-card">
+        <div class="chart-canvas-wrap medium"><canvas id="chart-months-in-year"></canvas></div>
+      </div>
+      <details class="heatmap-table-disclosure">
+        <summary>Tabela — miesiące tego roku</summary>
+        <div class="table-card table-card-nested heatmap-table-card">
+          <div class="table-scroll">
+            <table class="data-table" id="table-months-in-year" data-default-sort="month" data-default-dir="asc">
+              <thead>
+                <tr>
+                  <th data-key="full_label">Miesiąc</th>
+                  <th data-key="starts">Suma</th>
+                  <th data-key="editions">Edycje</th>
+                  <th data-key="avg">Śr. na edycję</th>
+                  <th data-key="median">Mediana na edycję</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="page-section" id="yearly-attendance">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Lata kalendarzowe</span>
+        <h2>Frekwencja roczna</h2>
+        <p>Słupki: suma ukończonych biegów we wszystkich edycjach danego roku; linie: średnia i mediana na edycję. Rok tego rocznika wyróżniony kolorem.</p>
+      </div>
+      <div class="chart-card">
+        <div class="chart-canvas-wrap medium"><canvas id="chart-yearly-attendance"></canvas></div>
+      </div>
+      <details class="heatmap-table-disclosure">
+        <summary>Tabela — frekwencja wg lat (porównanie r/r)</summary>
+        <div class="table-card table-card-nested heatmap-table-card">
+          <div class="table-scroll">
+            <table class="data-table" id="table-yearly-attendance" data-default-sort="year" data-default-dir="desc">
+              <thead>
+                <tr>
+                  <th data-key="year">Rok</th>
+                  <th data-key="starts">Suma</th>
+                  <th data-key="editions">Edycje</th>
+                  <th data-key="avg">Śr. na edycję</th>
+                  <th data-key="median">Mediana na edycję</th>
+                  <th data-key="starts_yoy">Zmiana r/r (suma)</th>
+                  <th data-key="avg_yoy">Zmiana r/r (śr.)</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <div class="section-head cumulative-trend-section-head">
+        <h3>Średnia narastająca frekwencji — miesięcznie i na edycję</h3>
+        <p>Zielona linia: średnia sumy ukończonych biegów w miesiącu. Niebieska: średnia na edycję od pierwszej edycji w danych do wskazanego miesiąca. Przerywane odcinki — dłuższa przerwa między miesiącami.</p>
+      </div>
+      <div class="chart-card chart-card--cumulative-trend">
+        <div class="cumulative-trend-explorer" id="cumulative-trend-explorer">
+          <div class="cumulative-trend-hero">
+            <div class="cumulative-trend-kpi" aria-live="polite">
+              <div class="cumulative-trend-kpi-row">
+                <span class="cumulative-trend-kpi-tag cumulative-trend-kpi-tag--monthly">Suma w miesiącu</span>
+                <strong class="cumulative-trend-kpi-value" id="cumulative-trend-kpi-value">…</strong>
+                <span class="cumulative-trend-kpi-pct" id="cumulative-trend-kpi-pct"></span>
+              </div>
+              <div class="cumulative-trend-kpi-row cumulative-trend-kpi-row--edition">
+                <span class="cumulative-trend-kpi-tag cumulative-trend-kpi-tag--edition">Na edycję</span>
+                <strong class="cumulative-trend-kpi-value cumulative-trend-kpi-value--edition" id="cumulative-trend-kpi-value-edition">…</strong>
+                <span class="cumulative-trend-kpi-pct cumulative-trend-kpi-pct--edition" id="cumulative-trend-kpi-pct-edition"></span>
+              </div>
+              <small class="cumulative-trend-kpi-desc" id="cumulative-trend-kpi-desc"></small>
+            </div>
+            <div class="cumulative-trend-toolbar">
+              <button type="button" class="cumulative-trend-range-btn is-active" data-cumulative-range="all" aria-pressed="true">Cała historia</button>
+              <button type="button" class="cumulative-trend-range-btn" data-cumulative-range="recent" aria-pressed="false">Od 2023</button>
+              <button type="button" class="cumulative-trend-zero-btn" aria-pressed="false">Oś od zera</button>
+            </div>
+          </div>
+          <svg class="cumulative-trend-svg" role="img" aria-label="Wykres średniej narastającej frekwencji miesięcznej i na edycję"></svg>
+          <div class="cumulative-trend-scrubber">
+            <button type="button" class="cumulative-trend-play" id="cumulative-trend-play">▶ Odtwórz</button>
+            <input type="range" class="cumulative-trend-slider" id="cumulative-trend-slider" aria-label="Wybierz miesiąc">
+            <output class="cumulative-trend-date" id="cumulative-trend-date" for="cumulative-trend-slider"></output>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section">
+    <div class="container">
+      <div class="chart-grid">
+        <article class="chart-card full-width">
+          <h3>Ukończone biegi w dzień parkrunu</h3>
+          <p class="chart-caption">Suma osób ze wszystkich lokalizacji w danym dniu.</p>
+          <div class="chart-canvas-wrap tall"><canvas id="chart-days"></canvas></div>
+        </article>
+        <article class="chart-card full-width">
+          <h3>Porównanie z poprzednim rokiem</h3>
+          <p class="chart-caption">Suma biegów w miesiącu: ten rok i rok wcześniej.</p>
+          <div class="chart-canvas-wrap"><canvas id="chart-months-yoy"></canvas></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section" id="attendance-heatmaps">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Cała historia do końca rocznika</span>
+        <h2>Frekwencja miesiąc po miesiącu</h2>
+        <p>Mapy od pierwszego miesiąca w danych do ostatniego miesiąca tego rocznika. Kliknij komórkę mapy lub wiersz tabeli — poniżej szczegóły miesiąca.</p>
+      </div>
+      <div class="heatmap-block">
+        <h3 class="heatmap-title">Frekwencja miesiąc po miesiącu — suma uczestników</h3>
+        <p class="heatmap-sub">Suma ukończonych biegów ze wszystkich edycji w danym miesiącu.</p>
+        <div class="heatmap-scroll">
+          <div class="heatmap-grid-wrap" id="heatmap-total" role="grid" aria-label="Mapa sumy uczestników"></div>
+        </div>
+        <div class="heatmap-legend" id="heatmap-legend-total"></div>
+        <details class="heatmap-table-disclosure">
+          <summary>Tabela — wszystkie miesiące z edycjami</summary>
+          <div class="table-card table-card-nested heatmap-table-card">
+            <div class="table-scroll">
+              <table class="data-table" id="table-heatmap-total" data-default-sort="sort_period" data-default-dir="desc">
+                <thead>
+                  <tr>
+                    <th data-key="month_label">Miesiąc</th>
+                    <th data-key="year">Rok</th>
+                    <th data-key="starts">Suma</th>
+                    <th data-key="editions">Edycje</th>
+                    <th data-key="avg">Śr. na edycję</th>
+                    <th data-key="rank_total">Miejsce (suma)</th>
+                    <th data-key="yoy_total">Zmiana r/r</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+      <div class="heatmap-block">
+        <h3 class="heatmap-title">Średnia frekwencja miesiąc po miesiącu</h3>
+        <p class="heatmap-sub">Średnia liczba osób na edycję w danym miesiącu.</p>
+        <div class="heatmap-scroll">
+          <div class="heatmap-grid-wrap" id="heatmap-avg" role="grid" aria-label="Mapa średniej na edycję"></div>
+        </div>
+        <div class="heatmap-legend" id="heatmap-legend-avg"></div>
+        <details class="heatmap-table-disclosure">
+          <summary>Tabela — wszystkie miesiące z edycjami</summary>
+          <div class="table-card table-card-nested heatmap-table-card">
+            <div class="table-scroll">
+              <table class="data-table" id="table-heatmap-avg" data-default-sort="sort_period" data-default-dir="desc">
+                <thead>
+                  <tr>
+                    <th data-key="month_label">Miesiąc</th>
+                    <th data-key="year">Rok</th>
+                    <th data-key="avg">Śr. na edycję</th>
+                    <th data-key="starts">Suma</th>
+                    <th data-key="editions">Edycje</th>
+                    <th data-key="rank_avg">Miejsce (śr.)</th>
+                    <th data-key="yoy_avg">Zmiana r/r</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+      <div class="heatmap-detail-card" id="heatmap-detail" aria-live="polite"></div>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Rok do roku</span>
+        <h2>Porównanie z poprzednim sezonem</h2>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="yoy-table">
+          <thead>
+            <tr>
+              <th>Metryka</th>
+              <th>Poprzedni rok</th>
+              <th>Ten rok</th>
+              <th>Zmiana</th>
+              <th>Ocena</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Wróć na górę strony">↑</button>
+<footer class="site-footer"><div class="container"><p>Dane z app.db.</p></div></footer>
+<script src="{assets}js/vendor/chart.umd.min.js"></script>
+<script src="{assets}js/cumulative-trend-chart.js"></script>
+<script src="{assets}js/attendance-charts.js"></script>
+<script src="{assets}js/site.js"></script>
+</body>
+</html>

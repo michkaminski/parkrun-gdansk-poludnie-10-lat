@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edycje lokalizacji — parkrun</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%85%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/parkrun-years.css">
+</head>
+<body data-scope="location-year" data-page="edycje" class="page-wide">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand-badge" id="brand-year">…</span><span id="brand-label">parkrun</span></a>
+    <nav class="site-nav">
+      <a href="podsumowanie.html">Raport tekstowy</a>
+      <a href="historia.html">Statystyki</a>
+      <a href="edycje.html">Edycje</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Przełącz motyw">🌙</button>
+    </nav>
+  </div>
+</header>
+<div class="month-banner"><div class="container"><span id="year-banner-label">Edycje — …</span><a class="cross-report-link" href="index.html">Hub roku</a></div></div>
+<main id="top">
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Edycje</span>
+        <h2 id="page-title">Wszystkie edycje w roku</h2>
+        <p id="page-lede"></p>
+      </div>
+      <div class="chart-card editions-year-chart-card">
+        <p class="chart-caption editions-year-chart-legend">
+          <span class="editions-legend-swatch editions-legend-peak">Najwyższa frekwencja w roku</span>
+          <span class="editions-legend-swatch editions-legend-best-m">Najlepszy czas mężczyzn na edycji</span>
+          <span class="editions-legend-swatch editions-legend-best-f">Najlepszy czas kobiet na edycji</span>
+          <span class="editions-legend-swatch editions-legend-avg">Średnia frekwencja w roku (linia)</span>
+        </p>
+        <div class="chart-canvas-wrap editions-year-chart-wrap"><canvas id="chart-editions-in-year" aria-label="Frekwencja na edycjach w roku"></canvas></div>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="editions-table" data-default-sort="date" data-default-dir="asc">
+          <thead>
+            <tr>
+              <th data-key="date">Data</th>
+              <th data-key="edition">Nr</th>
+              <th data-key="finishers">Osoby</th>
+              <th data-key="volunteers">Wol.</th>
+              <th data-key="first_male">1. M</th>
+              <th data-key="first_male_seconds">Czas M</th>
+              <th data-key="first_female">1. K</th>
+              <th data-key="first_female_seconds">Czas K</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="editions-table-summary" id="editions-table-summary" hidden aria-live="polite">
+        <h3 class="editions-table-summary-title">Podsumowanie tabeli</h3>
+        <div class="kpi-grid editions-table-summary-kpi" id="editions-table-summary-kpi"></div>
+        <ul class="editions-table-summary-notes" id="editions-table-summary-notes"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Wróć na górę strony">↑</button>
+<footer class="site-footer"><div class="container"><p>Dane z app.db.</p></div></footer>
+<script src="../../../assets/js/vendor/chart.umd.min.js"></script>
+<script src="../../../assets/js/editions-year-chart.js"></script>
+<script src="../../../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lokalizacje — parkrun Polska</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%8D%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="{assets}css/style.css">
+<link rel="stylesheet" href="{assets}css/parkrun-years.css">
+</head>
+<body data-scope="poland-year" data-page="lokalizacje" class="page-wide">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand-badge" id="brand-year">…</span><span>parkrun Polska</span></a>
+    <nav class="site-nav">
+      <a href="podsumowanie.html">Raport tekstowy</a>
+      <a href="historia.html">Statystyki</a>
+      <a href="edycje.html">Edycje</a>
+      <a href="lokalizacje.html">Lokalizacje</a>
+      <a href="wolontariusze.html">Wolontariusze</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Przełącz motyw">🌙</button>
+    </nav>
+  </div>
+</header>
+<div class="month-banner"><div class="container"><span id="year-banner-label">Lokalizacje — …</span><a class="cross-report-link" href="index.html">Hub roku</a></div></div>
+<main id="top">
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Lokalizacje</span>
+        <h2>Ranking parkrunów w roku</h2>
+        <p id="page-lede"></p>
+      </div>
+      <div class="kpi-grid" id="kpi-grid"></div>
+      <ul class="highlight-list" id="highlights-list"></ul>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <article class="chart-card full-width">
+        <h3>Czołówka według ukończonych biegów</h3>
+        <div class="chart-canvas-wrap tall"><canvas id="chart-top-locations"></canvas></div>
+      </article>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <p class="chart-caption editions-year-chart-legend">
+        <span class="editions-legend-swatch editions-legend-peak">Najliczniejsza lokalizacja i najliczniejsza edycja</span>
+        <span class="editions-legend-swatch editions-legend-best-m">Najlepszy czas mężczyzn w roku</span>
+        <span class="editions-legend-swatch editions-legend-best-f">Najlepszy czas kobiet w roku</span>
+      </p>
+      <div class="table-toolbar">
+        <input class="catalog-search" id="location-search" type="search" placeholder="Szukaj lokalizacji">
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="ranking-table" data-default-sort="starts" data-default-dir="desc">
+          <thead>
+            <tr>
+              <th data-key="rank">#</th>
+              <th data-key="name">Lokalizacja</th>
+              <th data-key="editions">Edycje</th>
+              <th data-key="starts">Starty</th>
+              <th data-key="avg">Śr./ed.</th>
+              <th data-key="avg_yoy">r/r śr.</th>
+              <th data-key="max_p">Max ed.</th>
+              <th data-key="best_m_seconds">Najl. M</th>
+              <th data-key="best_f_seconds">Najl. K</th>
+              <th data-key="volunteers">Wol.</th>
+              <th data-key="starts_yoy">r/r starty</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="heatmap-block">
+        <h3 class="heatmap-title">Miejsce lokalizacji miesiąc po miesiącu</h3>
+        <p class="heatmap-sub">Miejsce według sumy ukończonych biegów w danym miesiącu. Puste pole oznacza brak edycji. Wyróżniona jest pierwsza trójka.</p>
+        <p class="chart-caption editions-year-chart-legend rank-legend">
+          <span class="rank-legend-swatch rank-cell--1">1. miejsce</span>
+          <span class="rank-legend-swatch rank-cell--2">2. miejsce</span>
+          <span class="rank-legend-swatch rank-cell--3">3. miejsce</span>
+        </p>
+        <div class="table-toolbar">
+          <input class="catalog-search" id="rank-month-search" type="search" placeholder="Szukaj lokalizacji">
+        </div>
+        <div class="table-scroll rank-grid-scroll">
+          <table class="rank-grid-table" id="rank-month-table"></table>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="heatmap-block">
+        <h3 class="heatmap-title">Miejsce lokalizacji w kolejnych dniach parkrunu</h3>
+        <p class="heatmap-sub">Miejsce według liczby osób na edycji danego dnia. Puste pole oznacza, że parkrun tego dnia się nie odbył. Wyróżniona jest pierwsza trójka.</p>
+        <p class="chart-caption editions-year-chart-legend rank-legend">
+          <span class="rank-legend-swatch rank-cell--1">1. miejsce</span>
+          <span class="rank-legend-swatch rank-cell--2">2. miejsce</span>
+          <span class="rank-legend-swatch rank-cell--3">3. miejsce</span>
+        </p>
+        <div class="table-toolbar">
+          <input class="catalog-search" id="rank-day-search" type="search" placeholder="Szukaj lokalizacji">
+        </div>
+        <div class="table-scroll rank-grid-scroll">
+          <table class="rank-grid-table rank-grid-table--days" id="rank-day-table"></table>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Wróć na górę strony">↑</button>
+<footer class="site-footer"><div class="container"><p>Dane z app.db.</p></div></footer>
+<script src="{assets}js/vendor/chart.umd.min.js"></script>
+<script src="{assets}js/editions-year-chart.js"></script>
+<script src="{assets}js/location-rank-grid.js"></script>
+<script src="{assets}js/site.js"></script>
+</body>
+</html>

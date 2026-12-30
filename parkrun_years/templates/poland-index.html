@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>parkrun Polska — lata 2011–2026</title>
+<meta name="description" content="Historia parkrunu w Polsce rok po roku: ukończone biegi, średnia, lokalizacje i wolontariusze.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%83%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="{assets}css/style.css">
+<link rel="stylesheet" href="{assets}css/parkrun-years.css">
+</head>
+<body data-scope="poland" data-page="index" class="page-wide">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="{home}index.html">
+      <span class="brand-badge">PL</span>
+      <span>parkrun Polska</span>
+    </a>
+    <nav class="site-nav">
+      <a href="{home}index.html">Start</a>
+      <a href="index.html">Polska</a>
+      <a href="{lokalizacje}index.html">Lokalizacje</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Przełącz motyw jasny/ciemny">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="hero-confetti" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <span class="hero-eyebrow" id="hero-eyebrow">2011-10-15 → …</span>
+      <h1>Polska w liczbach</h1>
+      <p class="lede" id="hero-lede"></p>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="kpi-grid" id="kpi-grid"></div>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Lata kalendarzowe</span>
+        <h2>Frekwencja roczna</h2>
+        <p>Słupki: suma ukończonych biegów we wszystkich edycjach danego roku; linie: średnia i mediana na edycję.</p>
+      </div>
+      <div class="chart-card">
+        <div class="chart-canvas-wrap medium"><canvas id="chart-yearly-attendance"></canvas></div>
+      </div>
+      <div class="chart-grid">
+        <article class="chart-card">
+          <h3>Aktywne lokalizacje</h3>
+          <p class="chart-caption">Parkruny z co najmniej jedną edycją w roku.</p>
+          <div class="chart-canvas-wrap"><canvas id="chart-yearly-locations"></canvas></div>
+        </article>
+        <article class="chart-card">
+          <h3>Dyżury wolontariackie</h3>
+          <p class="chart-caption">Średnia i mediana liczby wolontariuszy na edycję.</p>
+          <div class="chart-canvas-wrap"><canvas id="chart-yearly-volunteers"></canvas></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="page-section" id="attendance-heatmaps">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Cała historia</span>
+        <h2>Frekwencja miesiąc po miesiącu</h2>
+        <p>Każda komórka to jeden miesiąc w Polsce. Kliknij komórkę — poniżej szczegóły miesiąca.</p>
+      </div>
+      <div class="heatmap-block">
+        <h3 class="heatmap-title">Frekwencja miesiąc po miesiącu — suma uczestników</h3>
+        <p class="heatmap-sub">Suma ukończonych biegów ze wszystkich edycji w danym miesiącu.</p>
+        <div class="heatmap-scroll">
+          <div class="heatmap-grid-wrap" id="heatmap-total" role="grid" aria-label="Mapa sumy uczestników"></div>
+        </div>
+        <div class="heatmap-legend" id="heatmap-legend-total"></div>
+        <details class="heatmap-table-disclosure">
+          <summary>Tabela — wszystkie miesiące z edycjami</summary>
+          <div class="table-card table-card-nested heatmap-table-card">
+            <div class="table-scroll">
+              <table class="data-table" id="table-heatmap-total" data-default-sort="sort_period" data-default-dir="desc">
+                <thead>
+                  <tr>
+                    <th data-key="month_label">Miesiąc</th>
+                    <th data-key="year">Rok</th>
+                    <th data-key="starts">Suma</th>
+                    <th data-key="editions">Edycje</th>
+                    <th data-key="avg">Śr. na edycję</th>
+                    <th data-key="rank_total">Miejsce (suma)</th>
+                    <th data-key="yoy_total">Zmiana r/r</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+      <div class="heatmap-block">
+        <h3 class="heatmap-title">Średnia frekwencja miesiąc po miesiącu</h3>
+        <p class="heatmap-sub">Średnia liczba osób na edycję w danym miesiącu.</p>
+        <div class="heatmap-scroll">
+          <div class="heatmap-grid-wrap" id="heatmap-avg" role="grid" aria-label="Mapa średniej na edycję"></div>
+        </div>
+        <div class="heatmap-legend" id="heatmap-legend-avg"></div>
+        <details class="heatmap-table-disclosure">
+          <summary>Tabela — wszystkie miesiące z edycjami</summary>
+          <div class="table-card table-card-nested heatmap-table-card">
+            <div class="table-scroll">
+              <table class="data-table" id="table-heatmap-avg" data-default-sort="sort_period" data-default-dir="desc">
+                <thead>
+                  <tr>
+                    <th data-key="month_label">Miesiąc</th>
+                    <th data-key="year">Rok</th>
+                    <th data-key="avg">Śr. na edycję</th>
+                    <th data-key="starts">Suma</th>
+                    <th data-key="editions">Edycje</th>
+                    <th data-key="rank_avg">Miejsce (śr.)</th>
+                    <th data-key="yoy_avg">Zmiana r/r</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+      <div class="heatmap-detail-card" id="heatmap-detail" aria-live="polite"></div>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Rok do roku</span>
+        <h2>Jak zmieniały się średnia i mediana</h2>
+        <p>Średnia i mediana frekwencji na edycję oraz zmiana względem poprzedniego roku.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="avg-median-table" data-default-sort="year" data-default-dir="desc">
+          <thead>
+            <tr>
+              <th data-key="year">Rok</th>
+              <th data-key="avg">Średnia</th>
+              <th data-key="avg_yoy">r/r średnia</th>
+              <th data-key="median">Mediana</th>
+              <th data-key="median_yoy">r/r mediana</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Roczniki</span>
+        <h2>Tabela lat</h2>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="years-table" data-default-sort="year" data-default-dir="desc">
+          <thead>
+            <tr>
+              <th data-key="year">Rok</th>
+              <th data-key="editions">Edycje</th>
+              <th data-key="locations">Lokalizacje</th>
+              <th data-key="starts">Ukończone biegi</th>
+              <th data-key="avg">Śr./edycję</th>
+              <th data-key="median">Mediana</th>
+              <th data-key="starts_yoy">r/r biegi</th>
+              <th data-key="report">Raport</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Wróć na górę strony">↑</button>
+<footer class="site-footer">
+  <div class="container"><p>Źródło: app.db. Lata 2020–2021 obejmują przerwę pandemiczną.</p></div>
+</footer>
+<script src="{assets}js/vendor/chart.umd.min.js"></script>
+<script src="{assets}js/attendance-charts.js"></script>
+<script src="{assets}js/site.js"></script>
+</body>
+</html>

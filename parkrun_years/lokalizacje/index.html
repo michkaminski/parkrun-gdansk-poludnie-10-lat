@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lokalizacje — parkrun Polska</title>
+<meta name="description" content="Katalog parkrunów w Polsce z rocznymi raportami frekwencji, edycji i wolontariatu.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%8D%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/parkrun-years.css">
+</head>
+<body data-scope="locations" data-manifest="catalog.json" class="page-wide">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="../index.html">
+      <span class="brand-badge">PL</span>
+      <span>parkrun Polska</span>
+    </a>
+    <nav class="site-nav">
+      <a href="../index.html">Start</a>
+      <a href="../polska/index.html">Polska</a>
+      <a href="index.html">Lokalizacje</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Przełącz motyw jasny/ciemny">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Katalog</span>
+        <h2>Lokalizacje parkrun w Polsce</h2>
+        <p id="page-lede"></p>
+      </div>
+      <input class="catalog-search" id="location-search" type="search" placeholder="Szukaj parkrunu">
+      <div class="table-scroll">
+        <table class="data-table" id="locations-table" data-default-sort="name" data-default-dir="asc">
+          <thead>
+            <tr>
+              <th data-key="name">Lokalizacja</th>
+              <th data-key="first_date">Pierwsza edycja</th>
+              <th data-key="last_date">Ostatnia edycja</th>
+              <th data-key="editions">Edycje</th>
+              <th data-key="starts">Ukończone biegi</th>
+              <th data-key="report">Raport</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Wróć na górę strony">↑</button>
+<footer class="site-footer"><div class="container"><p>Dane z app.db.</p></div></footer>
+<script src="../assets/js/vendor/chart.umd.min.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

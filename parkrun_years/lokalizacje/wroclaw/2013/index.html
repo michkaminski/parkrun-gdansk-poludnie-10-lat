@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rocznik lokalizacji — parkrun</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%98%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<link rel="stylesheet" href="../../../assets/css/parkrun-years.css">
+</head>
+<body data-scope="location-year" data-page="index" class="page-wide">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand-badge" id="brand-year">…</span><span id="brand-label">parkrun</span></a>
+    <nav class="site-nav">
+      <a href="podsumowanie.html">Raport tekstowy</a>
+      <a href="historia.html">Statystyki</a>
+      <a href="edycje.html">Edycje</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Przełącz motyw">🌙</button>
+    </nav>
+  </div>
+</header>
+<div class="month-banner"><div class="container"><span id="year-banner-label">Rocznik — …</span><a class="cross-report-link" href="../index.html">Wszystkie lata</a></div></div>
+<main id="top">
+  <section class="hero year-hero">
+    <div class="hero-confetti" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <span class="hero-eyebrow" id="hero-eyebrow">Książka sezonu</span>
+      <h1><span class="hero-ten" id="hero-year">…</span> <span id="hero-name"></span></h1>
+      <p class="lede" id="hero-lede"></p>
+      <div class="year-chips" id="year-chips"></div>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="kpi-grid" id="kpi-grid"></div>
+      <ul class="highlight-list" id="highlights-list"></ul>
+      <p class="note-box" id="covid-note" hidden></p>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="hub-grid">
+        <a class="hub-card" href="podsumowanie.html"><span class="hub-kicker">Raport tekstowy</span><h3>Rok w skrócie</h3><p>Frekwencja, porównanie r/r i jubileusze.</p><span class="hub-arrow">Zobacz →</span></a>
+        <a class="hub-card" href="historia.html"><span class="hub-kicker">Statystyki</span><h3>Miesiąc po miesiącu</h3><p>Frekwencja miesięczna i roczna, średnia narastająca i mapy ciepła.</p><span class="hub-arrow">Zobacz →</span></a>
+        <a class="hub-card" href="edycje.html"><span class="hub-kicker">Edycje</span><h3>Wszystkie soboty roku</h3><p>Wykres frekwencji, szczyt roku i najlepsze czasy zwycięzców.</p><span class="hub-arrow">Zobacz →</span></a>
+        <a class="hub-card" href="../../polska/2013/index.html" id="poland-year-link"><span class="hub-kicker">Polska</span><h3>Rocznik kraju</h3><p>Jak ten parkrun wygląda na tle całej Polski.</p><span class="hub-arrow">Zobacz →</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Wróć na górę strony">↑</button>
+<footer class="site-footer"><div class="container"><p>Dane z app.db.</p></div></footer>
+<script src="../../../assets/js/vendor/chart.umd.min.js"></script>
+<script src="../../../assets/js/site.js"></script>
+</body>
+</html>

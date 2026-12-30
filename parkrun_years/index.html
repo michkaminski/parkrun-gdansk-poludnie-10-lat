@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>parkrun Polska — podsumowania roczne</title>
+<meta name="description" content="Roczne statystyki parkrun w Polsce: frekwencja, lokalizacje, edycje, wolontariusze i porównania rok do roku.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%83%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/parkrun-years.css">
+</head>
+<body data-scope="root" data-manifest="manifest.json">
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">PL</span>
+      <span>parkrun Polska — lata</span>
+    </a>
+    <nav class="site-nav">
+      <a href="polska/index.html">Polska</a>
+      <a href="lokalizacje/index.html">Lokalizacje</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Przełącz motyw jasny/ciemny">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="hero-confetti" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <span class="hero-eyebrow" id="hero-eyebrow">2011 → …</span>
+      <h1>parkrun w Polsce <span class="hero-ten">rok po roku</span></h1>
+      <p class="lede" id="hero-lede">Roczne podsumowania z bazy aplikacji: edycje, ukończone biegi, lokalizacje i wolontariusze.</p>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Dashboard</span>
+        <h2>Ostatni pełny obraz kraju</h2>
+        <p id="kpi-caption"></p>
+      </div>
+      <div class="kpi-grid" id="kpi-grid"></div>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Zobacz szczegóły</span>
+        <h2>Dwa poziomy raportów</h2>
+      </div>
+      <div class="hub-grid">
+        <a class="hub-card" href="polska/index.html">
+          <span class="hub-kicker">Polska</span>
+          <h3>Kraj rok po roku</h3>
+          <p>Suma ukończonych biegów, mediana, nowe parkruny, rekordowe dni i porównania r/r.</p>
+          <span class="hub-arrow">Zobacz →</span>
+        </a>
+        <a class="hub-card" href="lokalizacje/index.html">
+          <span class="hub-kicker">Lokalizacje</span>
+          <h3>Każdy parkrun osobno</h3>
+          <p>113 lokalizacji z własnymi latami, edycjami, jubileuszami i wykresami frekwencji.</p>
+          <span class="hub-arrow">Zobacz →</span>
+        </a>
+        <a class="hub-card" href="polska/2026/index.html" id="latest-year-card">
+          <span class="hub-kicker">Najnowszy rok</span>
+          <h3 id="latest-year-title">Rok 2026</h3>
+          <p>Hub sezonu: KPI, raport tekstowy, wykresy, tabela lokalizacji i lista edycji.</p>
+          <span class="hub-arrow">Zobacz →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Lata</span>
+        <h2>Roczniki Polski</h2>
+      </div>
+      <div class="year-chips" id="year-chips"></div>
+    </div>
+  </section>
+</main>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Wróć na górę strony">↑</button>
+<footer class="site-footer">
+  <div class="container">
+    <p>Dane z <code>app.db</code> aplikacji parkrun. Jednostka krajowa to ukończony bieg, nie unikalna osoba.</p>
+  </div>
+</footer>
+<script src="assets/js/vendor/chart.umd.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
