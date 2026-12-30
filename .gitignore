@@ -1,0 +1,3 @@
+parkrun_years/*.md
+parkrun_years/**/*.md
+parkrun_years/__pycache__/
